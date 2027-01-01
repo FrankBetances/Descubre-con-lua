@@ -52,6 +52,7 @@ import '../../criancas/crianza_da_casa.dart';
 import '../../criancas/marcar_palabras_screen.dart';
 import '../../criancas/textos_rexistro.dart';
 import '../../criancas/criancas_store.dart';
+import '../../criancas/escaleira_entrada.dart';
 import '../../criancas/proba_entrada.dart';
 import '../../criancas/proba_entrada_screen.dart';
 import '../../criancas/reto_irmans.dart';
@@ -233,6 +234,11 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
     Leccions.cargar().then<Leccions?>((l) => l, onError: (_) => null).then((l) {
       if (mounted && l != null) setState(() => _leccions = l);
     });
+    if (CatalogoProbaEntrada.lido == null) {
+      CatalogoProbaEntrada.cargar().then((_) {
+        if (mounted) setState(() {});
+      }, onError: (_) {});
+    }
     if (CatalogoRetoIrmans.lido == null) {
       CatalogoRetoIrmans.cargar().then((_) {
         if (mounted) setState(() {});
@@ -326,6 +332,9 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
         de: context,
         builder: (_) => CuentoViewerScreen(
           cuento: conto,
+          altura: EscaleiraEntrada.alturaDasPreguntas(
+              CrianzaDaCasa.maybeOf(context)?.store.activa),
+          nomeNeno: CrianzaDaCasa.maybeOf(context)?.store.activa?.nome,
           language: widget.language,
           onLanguageChanged: widget.onLanguageChanged,
           audioService: widget.audioService,
@@ -910,8 +919,8 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                           children: [
                             Text(
                               lang == AppLanguage.gl
-                                  ? 'Xogo de Lúa pendente para ${neno.nome} (${neno.probaRespostas.length}/18)'
-                                  : 'Juego de Lúa pendiente para ${neno.nome} (${neno.probaRespostas.length}/18)',
+                                  ? 'Xogo de Lúa pendente para ${neno.nome}'
+                                  : 'Juego de Lúa pendiente para ${neno.nome}',
                               style: const TextStyle(
                                 fontSize: 15,
                                 fontWeight: FontWeight.w800,
@@ -921,8 +930,8 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                             const SizedBox(height: 6),
                             Text(
                               lang == AppLanguage.gl
-                                  ? 'Mentres non remate, ${neno.nome} empeza polo comezo do seu curso.'
-                                  : 'Mientras no acabe, ${neno.nome} empieza por el principio de su curso.',
+                                  ? 'Son doce preguntas como moito e serven para saber por que palabras empezar.'
+                                  : 'Son doce preguntas como mucho y sirven para saber por qué palabras empezar.',
                               style: const TextStyle(
                                 fontSize: 14,
                                 color: AppTheme.textSecondary,
@@ -959,7 +968,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                                   key: const Key('saltar_proba_desde_hoxe'),
                                   onPressed: () => casa.store.completarProba(
                                     neno.id,
-                                    peldano: 1,
+                                    peldano: neno.peldano,
                                     agora: agora,
                                   ),
                                   child: const Text('Saltar'),
@@ -1531,7 +1540,21 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                       profile: childProfile,
                       dia: PlanificadorFranxas.dia(agora),
                       foco: foco,
+                      arranque: [
+                        if (programaTpr != null && nenoActivo != null)
+                          if (CatalogoProbaEntrada.lido case final cat?)
+                            ...EscaleiraEntrada.palabrasDeArranque(
+                              cat: cat,
+                              programa: programaTpr,
+                              crianza: nenoActivo,
+                              profile: childProfile,
+                            ),
+                      ],
                       palabra: programaTpr?.palabra,
+                      semana: (
+                        mes: _toca.dia.mesCalendario,
+                        semana: _toca.dia.semana,
+                      ),
                     )
                   : null;
               final activeWords =

@@ -79,20 +79,45 @@ class ItemProba {
       );
 }
 
+/// De 0 a 2 años no hay toques: la familia ve diez palabras con su gesto
+/// (O-20270101-1).
+@immutable
+class PrimeiraPalabra {
+  const PrimeiraPalabra({
+    required this.en,
+    required this.significado,
+    required this.xesto,
+    required this.lamina,
+  });
+
+  final String en;
+  final LocalizedString significado;
+  final LocalizedString xesto;
+  final String lamina;
+
+  factory PrimeiraPalabra.fromJson(Map<String, dynamic> j) => PrimeiraPalabra(
+        en: j['en']?.toString() ?? '',
+        significado: LocalizedString.fromJson(j['significado']),
+        xesto: LocalizedString.fromJson(j['xesto']),
+        lamina: j['lamina']?.toString() ?? '',
+      );
+}
+
 @immutable
 class ResultadoProbaEntrada {
   const ResultadoProbaEntrada({
     required this.peldano,
-    required this.terminada,
-    required this.parouPorTresFallos,
-    required this.acertosPorPeldano,
-    required this.semente,
+    this.entende,
+    this.di,
+    this.semente = const {},
   });
 
+  /// De 1 a 6, dentro de su curso.
   final int peldano;
-  final bool terminada;
-  final bool parouPorTresFallos;
-  final Map<int, int> acertosPorPeldano;
+
+  /// Escalones de `EscaleiraEntrada`; nulos de 0 a 2 años o si se salta.
+  final int? entende;
+  final int? di;
   final Map<String, Observacion> semente;
 }
 
@@ -100,6 +125,7 @@ class CatalogoProbaEntrada {
   CatalogoProbaEntrada({
     required this.peldanos,
     required this.cursos,
+    this.primeiras = const [],
   });
 
   static const assetPath = 'assets/content/nivel/proba_entrada.json';
@@ -110,6 +136,7 @@ class CatalogoProbaEntrada {
 
   final List<DescricionPeldano> peldanos;
   final Map<String, List<ItemProba>> cursos;
+  final List<PrimeiraPalabra> primeiras;
 
   static Future<CatalogoProbaEntrada> cargar({AssetBundle? bundle}) async {
     if (_cache != null && bundle == null) return _cache!;
@@ -136,6 +163,10 @@ class CatalogoProbaEntrada {
     return CatalogoProbaEntrada(
       peldanos: List.unmodifiable(pels),
       cursos: Map.unmodifiable(cursosMap),
+      primeiras: List.unmodifiable([
+        for (final p in (doc['primeirasPalabras'] as List? ?? const []))
+          PrimeiraPalabra.fromJson(p as Map<String, dynamic>),
+      ]),
     );
   }
 
@@ -149,9 +180,8 @@ class CatalogoProbaEntrada {
     return null;
   }
 
-  /// True si el niño tiene 2 años o más y aún no completó su prueba de alta.
-  static bool debeFacerProba(Crianza c) =>
-      c.idade >= 2 && c.curso != 'curso_0_2' && !c.probaCompletada;
+  /// Las cinco edades lo tienen: de 0 a 2 años, con las diez palabras.
+  static bool debeFacerProba(Crianza c) => !c.probaCompletada;
 
   static String textoPeldano(int peldano, AppLanguage lang) {
     final p = peldano.clamp(1, 6);
@@ -168,61 +198,5 @@ class CatalogoProbaEntrada {
       5 => isGl ? 'Paso 5: xunta dúas palabras' : 'Paso 5: junta dos palabras',
       _ => isGl ? 'Paso 6: di frases curtas' : 'Paso 6: dice frases cortas',
     };
-  }
-
-  /// Regla de decisión (P11.3):
-  /// - se detiene tras 3 fallos seguidos (`parouPorTresFallos = true`);
-  /// - el peldaño de partida es el último con al menos 2 aciertos de 3 (mín. 1);
-  /// - lo que entiende o dice entra para sembrar el repaso FSRS.
-  static ResultadoProbaEntrada avaliar(
-    List<ItemProba> items,
-    List<Observacion> respostas,
-  ) {
-    final acertos = <int, int>{for (var p = 1; p <= 6; p++) p: 0};
-    final semente = <String, Observacion>{};
-    var fallosSeguidos = 0;
-    var parou = false;
-
-    final limite =
-        respostas.length < items.length ? respostas.length : items.length;
-    for (var i = 0; i < limite; i++) {
-      final item = items[i];
-      final o = respostas[i];
-      if (item.contaAcerto(o)) {
-        acertos[item.peldano] = (acertos[item.peldano] ?? 0) + 1;
-        fallosSeguidos = 0;
-      } else {
-        fallosSeguidos++;
-      }
-      if (o != Observacion.aindaNon) {
-        for (final raw in item.palabrasSemente) {
-          final w = CriancasStore.claveRepaso(raw);
-          if (w.isEmpty) continue;
-          final previa = semente[w];
-          if (previa == null || o == Observacion.di) {
-            semente[w] = o;
-          }
-        }
-      }
-      if (fallosSeguidos >= 3) {
-        parou = true;
-        break;
-      }
-    }
-
-    var mellorPeldano = 1;
-    for (var p = 1; p <= 6; p++) {
-      if ((acertos[p] ?? 0) >= 2) {
-        mellorPeldano = p;
-      }
-    }
-
-    return ResultadoProbaEntrada(
-      peldano: mellorPeldano,
-      terminada: parou || limite >= items.length,
-      parouPorTresFallos: parou,
-      acertosPorPeldano: Map.unmodifiable(acertos),
-      semente: Map.unmodifiable(semente),
-    );
   }
 }

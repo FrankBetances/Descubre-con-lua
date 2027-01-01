@@ -15,6 +15,7 @@ import 'package:descubre_con_lua/features/criancas/criancas_store.dart';
 import 'package:descubre_con_lua/features/criancas/marcar_palabras_screen.dart';
 import 'package:descubre_con_lua/features/criancas/resultados_crianza_screen.dart';
 import 'package:descubre_con_lua/features/docentes/widgets/hoxe_na_aula.dart';
+import 'package:descubre_con_lua/features/rutinas/widgets/daily_micro_capsules_planner.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -44,8 +45,8 @@ void main() {
   });
 
   test(
-      'con elección, las elegidas se repiten hasta dominarlas y las demás '
-      'solo entran como apoyo, en todas las edades', () {
+      'con elección, la elegida se repite hasta dominarla y las demás '
+      'conservan su nivel, en todas las edades', () {
     for (final c in programa.cursos) {
       final todas = [
         for (final m in c.meses)
@@ -64,8 +65,8 @@ void main() {
       );
       expect(
         TprImportanceRepetitionEngine.paraFamilia(otra, perfil).nivel,
-        'complementaria',
-        reason: '${c.id}: la no elegida no se exige dominar',
+        otra.nivel,
+        reason: '${c.id}: una elección solo cambia esa palabra',
       );
     }
   });
@@ -110,8 +111,8 @@ void main() {
   });
 
   testWidgets(
-      'en la tarjeta de la palabra, tocar «Marcar como importante» la marca, '
-      'se ve marcada y vuelve a desmarcarse', (tester) async {
+      'en la tarjeta de la palabra, «Se repite», «No se repite» y «Al ritmo '
+      'de Lúa» cambian la elección y se ven marcadas', (tester) async {
     final store = CriancasStore.enMemoria(const [
       Crianza(id: 'n1', nome: 'Noa', idade: 4, curso: 'curso_4_5'),
     ]);
@@ -141,14 +142,19 @@ void main() {
     );
     await Pasarela.asentar(tester);
 
-    final boton = find.byKey(const ValueKey('marcar10_Tree_importante'));
-    expect(boton, findsOneWidget);
-    expect(find.text('Marcar como importante'), findsOneWidget);
+    Finder opcion(String o) => find.byKey(ValueKey('marcar10_Tree_$o'));
+    bool marcada(String o) =>
+        tester.widget<Material>(opcion(o)).color != Colors.white;
+    expect(find.text('Se repite'), findsOneWidget);
+    expect(find.text('Al ritmo de Lúa'), findsOneWidget);
+    expect(find.text('No se repite'), findsOneWidget);
+    expect(marcada('lua'), isTrue);
 
-    await tester.tap(boton);
+    await tester.tap(opcion('repite'));
     await Pasarela.asentar(tester);
     expect(store.eImportante('n1', 'Tree'), isTrue);
-    expect(find.text('Importante para nosotros'), findsOneWidget);
+    expect(marcada('repite'), isTrue);
+    expect(marcada('lua'), isFalse);
     expect(
       TprImportanceRepetitionEngine.paraFamilia(
         const TprWord(
@@ -164,15 +170,91 @@ void main() {
       isTrue,
     );
 
-    await tester.tap(boton);
+    await tester.tap(opcion('nonRepite'));
     await Pasarela.asentar(tester);
+    expect(store.eleccionDe('n1', 'Tree'), EleccionPalabra.nonRepite);
+    expect(marcada('nonRepite'), isTrue);
     expect(store.eImportante('n1', 'Tree'), isFalse);
-    expect(find.text('Marcar como importante'), findsOneWidget);
+
+    await tester.tap(opcion('lua'));
+    await Pasarela.asentar(tester);
+    expect(store.eleccionDe('n1', 'Tree'), EleccionPalabra.lua);
+    expect(marcada('lua'), isTrue);
   });
+
+  for (final (lang, boton, titulo) in const [
+    (AppLanguage.gl, 'Elixir que se repite', 'Que palabras se repiten?'),
+    (AppLanguage.es, 'Elegir qué se repite', '¿Qué palabras se repiten?'),
+  ]) {
+    testWidgets(
+        'O-20270101-1: en Hoy, «$boton» abre la hoja con las palabras de hoy, '
+        'y lo que se toca en ella queda elegido', (tester) async {
+      tester.view.physicalSize = const Size(390, 2400);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.reset);
+      final store = CriancasStore.enMemoria(const [
+        Crianza(id: 'n1', nome: 'Noa', idade: 3, curso: 'curso_3_4'),
+      ]);
+      final curso = programa.curso('curso_3_4')!;
+      final plan = TprImportanceRepetitionEngine.buildDailySession(
+        curso: curso,
+        profile: const ChildRepetitionProfile(),
+      );
+      final palabras = [for (final e in plan.allEntries) e.word.toWordItem()];
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.temaFamilias,
+          home: Scaffold(
+            body: SingleChildScrollView(
+              child: DailyMicroCapsulesPlanner(
+                cursoId: 'curso_3_4',
+                cursoTpr: curso,
+                homeSessionPlan: plan,
+                activeDailyWords: palabras,
+                language: lang,
+                criancasStore: store,
+                crianzaId: 'n1',
+                agora: DateTime(2027, 1, 4, 10),
+              ),
+            ),
+          ),
+        ),
+      );
+      await Pasarela.asentar(tester);
+
+      expect(find.byKey(const Key('eleccion_hoxe')), findsNothing);
+      expect(find.text(boton), findsOneWidget);
+      await tester.ensureVisible(find.byKey(const Key('hoxe_elixir_palabras')));
+      await tester.tap(find.byKey(const Key('hoxe_elixir_palabras')));
+      await Pasarela.asentar(tester);
+      expect(
+          find.byKey(const Key('eleccion_hoxe')).hitTestable(), findsOneWidget);
+      expect(find.text(titulo).hitTestable(), findsOneWidget);
+
+      final en = palabras.first.word;
+      await tester.tap(find.byKey(ValueKey('hoxe_${en}_nonRepite')));
+      await Pasarela.asentar(tester);
+      expect(store.eleccionDe('n1', en), EleccionPalabra.nonRepite);
+
+      final listo = find.byKey(const Key('eleccion_hoxe_listo'));
+      await tester.scrollUntilVisible(
+        listo,
+        300,
+        scrollable: find.descendant(
+          of: find.byKey(const Key('eleccion_hoxe')),
+          matching: find.byType(Scrollable),
+        ),
+      );
+      await tester.tap(listo);
+      await Pasarela.asentar(tester);
+      expect(find.byKey(const Key('eleccion_hoxe')), findsNothing);
+      expect(tester.takeException(), isNull);
+    });
+  }
 
   testWidgets(
       'tarea 3: en Academy, Resultados del niño, salen TODAS las palabras de '
-      'la semana con su estrella; tocar una la hace importante y la sesión '
+      'la semana con sus tres opciones; «Se repite» la marca y la sesión '
       'de casa la repite como prioritaria', (tester) async {
     tester.view.physicalSize = const Size(412, 30000);
     tester.view.devicePixelRatio = 1.0;
@@ -212,37 +294,43 @@ void main() {
       expect(
         find.descendant(
           of: tarxeta,
-          matching: find.byKey(ValueKey('todas_${w.en}_importante')),
+          matching: find.byKey(ValueKey('todas_${w.en}_repite')),
         ),
         findsOneWidget,
         reason: w.id,
       );
     }
     expect(
-      find.text('Importantes: 0 de ${semana.palabras.length}'),
+      find.text('Se repiten: 0 · No se repiten: 0'),
       findsOneWidget,
     );
 
     final ultima = semana.palabras.last;
-    final boton = find.byKey(ValueKey('todas_${ultima.en}_importante'));
+    final boton = find.byKey(ValueKey('todas_${ultima.en}_repite'));
+    final fila = find.byKey(ValueKey('todas_${ultima.en}'));
     await tester.ensureVisible(boton);
     await tester.tap(boton);
     await Pasarela.asentar(tester);
     expect(store.eImportante('n1', ultima.en), isTrue);
     expect(
-      find.text('Importantes: 1 de ${semana.palabras.length}'),
+      find.text('Se repiten: 1 · No se repiten: 0'),
       findsOneWidget,
     );
     expect(
-      find.descendant(of: boton, matching: find.byIcon(Icons.star_rounded)),
+      find.descendant(of: fila, matching: find.text('Por conocer')),
       findsOneWidget,
     );
-    // Tarea 4: el motor, a la vista. La elegida pasa a la meta de 30 a 40.
+    // Más nuevas de las que caben: Lúa lo dice.
+    expect(find.byKey(const Key('todas_semana_quenda')), findsNothing);
+    for (final w in semana.palabras.take(3)) {
+      final b = find.byKey(ValueKey('todas_${w.en}_repite'));
+      await tester.ensureVisible(b);
+      await tester.tap(b);
+      await Pasarela.asentar(tester);
+    }
     expect(
-      find.descendant(
-        of: boton,
-        matching: find.text('Lleva 0 de 30 a 40 veces'),
-      ),
+      find.text('Hoy entran 2 de las que has elegido; las otras 2, desde '
+          'mañana.'),
       findsOneWidget,
     );
     final enCasa = TprImportanceRepetitionEngine.orderedHomeEligibleWords(
@@ -256,8 +344,8 @@ void main() {
   });
 
   test(
-      'tarea 4: lo que la familia lee de cada palabra sale del motor: '
-      '30 a 40, 20 a 29, apoyo hasta 12 o dominada', () {
+      'tarea 4: lo que la familia lee de cada palabra sale del motor: por '
+      'conocer, en práctica, en comprobación, guardada o apartada', () {
     const base = TprWord(
       id: 'x',
       en: 'tree',
@@ -269,15 +357,15 @@ void main() {
     const lleva = WordImportanceProgress(exposureCount: 7);
     expect(
       textoRepeticions(base.conNivel('prioritaria'), lleva, AppLanguage.es),
-      'Lleva 7 de 30 a 40 veces',
+      'En práctica: lleva 7 veces. Hasta 40, o menos si la aprende antes.',
     );
     expect(
       textoRepeticions(base.conNivel('frecuente'), lleva, AppLanguage.es),
-      'Lleva 7 de 20 a 29 veces',
+      'En práctica: lleva 7 veces. Hasta 29, o menos si la aprende antes.',
     );
     expect(
       textoRepeticions(base.conNivel('complementaria'), lleva, AppLanguage.gl),
-      'Apoio coa escena: 7 de ata 12 veces',
+      'En práctica coa escena: leva 7 veces. Ata 12.',
     );
     expect(
       textoRepeticions(
@@ -288,15 +376,33 @@ void main() {
         ),
         AppLanguage.es,
       ),
-      'Dominada: 32 veces. Vuelve una vez al mes mientras tenga la estrella; '
-      'quítasela cuando ya la sepa.',
+      'Guardada: ya la sabe. Lúa solo la saluda de vez en cuando.',
+    );
+    expect(
+      textoRepeticions(
+        base,
+        const WordImportanceProgress(
+          exposureCount: 4,
+          masteryStage: WordMasteryStage.checking,
+        ),
+        AppLanguage.es,
+      ),
+      'En comprobación: Lúa se la pregunta 2 veces más.',
+    );
+    expect(
+      textoRepeticions(base, const WordImportanceProgress(), AppLanguage.es),
+      'Por conocer',
+    );
+    expect(
+      textoRepeticions(base, lleva, AppLanguage.gl, apartada: true),
+      'Non se repite. Segue no seu conto e na súa escena.',
     );
     // O-20261221-8: la elegida que espera turno por el tope de 40 lo dice.
     expect(
       textoRepeticions(base.conNivel('prioritaria'),
           const WordImportanceProgress(), AppLanguage.es,
           enEspera: true),
-      'En espera: entra cuando domine una de las 40 que ya aprende.',
+      'En espera: entra cuando guarde una de las 40 que ya aprende.',
     );
     expect(
       TprImportanceRepetitionEngine.elegidaEnEspera(

@@ -50,6 +50,11 @@ class CuentoViewerScreen extends StatefulWidget {
   /// os tests pásano.
   final PonteAoDia? ponteAoDia;
 
+  /// La pregunta por la que empezar con el niño de casa: 1 señalar, 2 explicar,
+  /// 3 imaginar. `null` en el aula, en la biblioteca y sin juego de entrada.
+  final int? altura;
+  final String? nomeNeno;
+
   const CuentoViewerScreen({
     super.key,
     required this.cuento,
@@ -60,6 +65,8 @@ class CuentoViewerScreen extends StatefulWidget {
     this.dia,
     this.comoFunciona,
     this.ponteAoDia,
+    this.altura,
+    this.nomeNeno,
   });
 
   /// «Como funciona», plegado. Sale desplegado la primera vez que se abre un
@@ -130,6 +137,32 @@ class _CuentoViewerScreenState extends State<CuentoViewerScreen> {
   /// El cuento rehecho (O-20270101-2): dice qué enseña, pregunta en dos
   /// alturas, lleva sus misiones y deja el reto y las preguntas para el final.
   bool get _refeito => widget.cuento.ensina != null;
+
+  /// O-20270101-1: la pregunta a la altura de este niño, sin quitar las otras.
+  String get _empezaPorEsta {
+    final gl = widget.language == AppLanguage.gl;
+    final nome = widget.nomeNeno;
+    if (nome == null) return gl ? 'Empezade por esta' : 'Empezad por esta';
+    return gl ? 'Con $nome, empezade por esta' : 'Con $nome, empezad por esta';
+  }
+
+  Widget _suaPregunta(String cal) {
+    final gl = widget.language == AppLanguage.gl;
+    final quen = widget.nomeNeno == null ? '' : 'Con ${widget.nomeNeno}, ';
+    final frase = gl ? 'empezade por $cal.' : 'empezad por $cal.';
+    return Padding(
+      padding: const EdgeInsets.only(top: 8),
+      child: Text(
+        quen.isEmpty ? 'E${frase.substring(1)}' : '$quen$frase',
+        key: const ValueKey('paxina_altura'),
+        style: const TextStyle(
+          fontSize: 14,
+          fontWeight: FontWeight.w800,
+          color: AppTheme.textPrimary,
+        ),
+      ),
+    );
+  }
 
   @override
   void initState() {
@@ -611,6 +644,17 @@ class _CuentoViewerScreenState extends State<CuentoViewerScreen> {
                                                     ),
                                                   ),
                                                 ],
+                                                if (paginaActual
+                                                            .preguntaExplicar !=
+                                                        null &&
+                                                    widget.altura != null)
+                                                  _suaPregunta(
+                                                    widget.altura == 1
+                                                        ? (isGl
+                                                            ? 'sinalar'
+                                                            : 'señalar')
+                                                        : 'explicar',
+                                                  ),
                                                 // Tras la pregunta, la espera
                                                 // del cuento: vista y en
                                                 // silencio (M4.2).
@@ -767,11 +811,24 @@ class _CuentoViewerScreenState extends State<CuentoViewerScreen> {
                                 decoration: BoxDecoration(
                                   color: Colors.white,
                                   borderRadius: BorderRadius.circular(8),
-                                  border: Border.all(color: AppTheme.border),
+                                  border: preg.nivel == widget.altura
+                                      ? Border.all(
+                                          color: context.acento, width: 2)
+                                      : Border.all(color: AppTheme.border),
                                 ),
                                 child: Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
+                                    if (preg.nivel == widget.altura)
+                                      Text(
+                                        _empezaPorEsta,
+                                        key: const ValueKey('pregunta_altura'),
+                                        style: const TextStyle(
+                                          fontSize: 13,
+                                          fontWeight: FontWeight.w800,
+                                          color: AppTheme.textPrimary,
+                                        ),
+                                      ),
                                     Text(
                                       preg.tipo != null
                                           ? 'Nivel ${preg.nivel}: ${preg.tipo!.resolve(lang)}'

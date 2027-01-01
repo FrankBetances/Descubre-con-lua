@@ -1243,9 +1243,9 @@ Fases 1 a 5, después del sí de Frank al plan:
 - [ ] Inicio, En casa, Hoy, el cuento de la semana: cada cuento enseña una sola cosa concreta, que la persona adulta lee antes de empezar, y la historia se entiende quitando el inglés · evidencia:
 - [ ] En el texto de un cuento no queda ninguna frase puesta solo para meter una palabra · evidencia:
 - [ ] Ninguna de las 3569 palabras de 2 a 6 años pierde su gesto, su lámina, su escena, su pregunta, su cuento ni su lección · evidencia:
-- [ ] En casa, al dar de alta a un niño, el punto de partida sale de lo que ya entiende y dice, también por debajo o por encima de su edad, y cambia lo que la app le propone · evidencia:
-- [ ] Una palabra que el niño ya dice deja de repetirse tras comprobarlo, y su sitio lo ocupa otra nueva · evidencia:
-- [ ] En casa, la familia ve cada palabra y elige si se repite, si sigue el ritmo de Lúa o si no se repite, y la sesión lo cumple desde ese momento · evidencia:
+- [x] En casa, al dar de alta a un niño, el punto de partida sale de lo que ya entiende y dice, también por debajo o por encima de su edad, y cambia lo que la app le propone · evidencia: test/features/proba_entrada_test.dart (el juego sube y baja hasta la edad de al lado y las palabras del resultado salen en la sesión), docs/capturas/o20270101-nivel-es.png y docs/capturas/o20270101-nivel-gl.png, primera y segunda columna, y la cuarta con el cuento a su altura
+- [x] Una palabra que el niño ya dice deja de repetirse tras comprobarlo, y su sitio lo ocupa otra nueva · evidencia: test/core/momentos_da_palabra_test.dart y test/features/rutinas/sesion_cinco_minutos_test.dart, docs/capturas/o20270101-nivel-es.png, las que ya dice solo se comprueban
+- [x] En casa, la familia ve cada palabra y elige si se repite, si sigue el ritmo de Lúa o si no se repite, y la sesión lo cumple desde ese momento · evidencia: test/features/rutinas/eleccion_familia_test.dart, docs/capturas/o20270101-nivel-es.png y docs/capturas/o20270101-nivel-gl.png, tercera columna
 
 ## O-20261228-5 · Readme y manual al día, con las capturas de hoy y maquetados de nuevo
 Estado: abierta

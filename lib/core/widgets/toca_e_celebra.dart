@@ -138,6 +138,7 @@ class TocaECelebra extends StatefulWidget {
     this.conPalabra = false,
     this.soar,
     this.onSenAcerto,
+    this.onPrimeiroToque,
     this.senAvaliar,
     this.debaixo,
     this.senMarco,
@@ -176,6 +177,10 @@ class TocaECelebra extends StatefulWidget {
 
   /// Cada toque que no acierta. O-20261224-1: no se guarda ni se enseña.
   final VoidCallback? onSenAcerto;
+
+  /// O-20270101-1: si la primera imagen que toca es la buena. Una sola vez por
+  /// pregunta, y solo si hay [respuesta]: con eso sabe Lúa si hay que repetir.
+  final ValueChanged<bool>? onPrimeiroToque;
 
   /// Si está, tocar una imagen no se evalúa: solo llama a esto.
   final VoidCallback? senAvaliar;
@@ -272,6 +277,9 @@ class _TocaECelebraState extends State<TocaECelebra>
     if (widget.segundoToque?.call(o) ?? false) return;
     final quieto = movimientoQuieto(context);
     final libre = widget.respuesta == null;
+    if (!libre && !_acertado && _probas == 0) {
+      widget.onPrimeiroToque?.call(o.id == widget.respuesta);
+    }
     if (libre || o.id == widget.respuesta) {
       final primeira = libre ? !_tocadas.contains(o.id) : !_acertado;
       setState(() {

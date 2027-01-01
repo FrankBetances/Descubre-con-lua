@@ -114,6 +114,9 @@ class DailySessionStep {
   /// la sesión, hasta 2 minutos más.
   final bool isExtension;
 
+  /// O-20270101-1: la única pregunta de una palabra que ya sabe.
+  final bool isCheck;
+
   /// Solo en [DailySessionStepKind.sceneQuestion]: la escena y su pregunta.
   final EscenaSemana? escena;
   final PreguntaEscena? pregunta;
@@ -130,6 +133,7 @@ class DailySessionStep {
     this.pageIndex = 0,
     this.isReview = false,
     this.isExtension = false,
+    this.isCheck = false,
     this.escena,
     this.pregunta,
     this.numeroPregunta = 0,
@@ -155,6 +159,8 @@ class DailySessionStep {
 class DailySessionBuilder {
   DailySessionBuilder._();
 
+  /// [senRepetir]: las que la familia ha apartado y las que ya están guardadas.
+  /// No se presentan ni rellenan huecos; su escena sigue entera.
   static List<DailySessionStep> build({
     required String cursoId,
     required List<WordItem> activeDailyWords,
@@ -162,6 +168,7 @@ class DailySessionBuilder {
     HomeDailySessionPlan? homePlan,
     EscenaSemana? escena,
     List<EscenaSemana> escenasPrevias = const [],
+    Set<String> senRepetir = const {},
   }) {
     final steps = <DailySessionStep>[];
     var totalSeconds = 0;
@@ -182,6 +189,7 @@ class DailySessionBuilder {
     final newEntries = <({WordItem item, TprWord? tpr})>[];
     final reviewEntries = <({WordItem item, TprWord? tpr})>[];
     final extensionEntries = <({WordItem item, TprWord? tpr})>[];
+    final checkEntries = <({WordItem item, TprWord? tpr})>[];
     final usedIds = <String>{};
 
     TprWord? tprDe(String id) {
@@ -203,10 +211,12 @@ class DailySessionBuilder {
     final centroEscena = escena?.palabras[escena.centro];
     if (centroEscena != null) {
       usedIds.add(centroEscena.id);
-      final banco = tprDe(centroEscena.id);
-      final tpr = banco == null ? null : centroEscena.noSeuSentido(banco);
-      newEntries.add(
-          (item: tpr?.toWordItem() ?? centroEscena.toWordItem(), tpr: tpr));
+      if (!senRepetir.contains(centroEscena.id)) {
+        final banco = tprDe(centroEscena.id);
+        final tpr = banco == null ? null : centroEscena.noSeuSentido(banco);
+        newEntries.add(
+            (item: tpr?.toWordItem() ?? centroEscena.toWordItem(), tpr: tpr));
+      }
       for (final p in escena!.palabras.values) {
         usedIds.add(p.id);
       }
@@ -214,13 +224,17 @@ class DailySessionBuilder {
 
     if (homePlan != null) {
       for (final e in homePlan.newWords) {
-        if (centroEscena != null) break;
         if (usedIds.add(e.word.id)) {
-          newEntries.add((item: e.word.toWordItem(), tpr: e.word));
+          // Con escena, las que ocupan un hueco libre entran en corto.
+          (centroEscena != null ? reviewEntries : newEntries)
+              .add((item: e.word.toWordItem(), tpr: e.word));
         }
       }
       for (final e in homePlan.reviewWords) {
-        if (e.isExtension) {
+        if (e.isCheck) {
+          usedIds.add(e.word.id);
+          checkEntries.add((item: e.word.toWordItem(), tpr: e.word));
+        } else if (e.isExtension) {
           if (usedIds.add(e.word.id)) {
             extensionEntries.add((item: e.word.toWordItem(), tpr: e.word));
           }
@@ -290,6 +304,19 @@ class DailySessionBuilder {
         ];
       }
       return picked;
+    }
+
+    // 1b. O-20270101-1: lo que ya sabe, con una sola pregunta cada palabra.
+    for (var i = 0; i < checkEntries.length; i++) {
+      addStep(DailySessionStep(
+        kind: DailySessionStepKind.reviewRecognition,
+        minSeconds: DailySessionTimings.reviewRecognitionSeconds,
+        word: checkEntries[i].item,
+        tprWord: checkEntries[i].tpr,
+        options: buildOptions(checkEntries[i].item, i + 5),
+        isReview: true,
+        isCheck: true,
+      ));
     }
 
     // 2. Palabras nuevas: audio + visema/fonética + gesto TPR + pausa >=5s + reconocimiento
@@ -410,7 +437,8 @@ class DailySessionBuilder {
           for (final s in m.semanas)
             for (final w in s.palabras)
               if ((w.nivel == 'prioritaria' || w.nivel == 'frecuente') &&
-                  !usedIds.contains(w.id))
+                  !usedIds.contains(w.id) &&
+                  !senRepetir.contains(w.id))
                 w,
       ]..sort((a, b) {
           final na = a.nivel == 'prioritaria' ? 0 : 1;
@@ -576,9 +604,53 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
   bool _ratingSubmitted = false;
   final Set<String> _completedWordIds = <String>{};
 
-  /// O-20261224-1: las imágenes encontradas, solo para felicitar al final. No
-  /// se guardan: el repaso lo decide la valoración de la persona adulta.
+  /// O-20261224-1: las imágenes encontradas, para felicitar al final.
   final List<OpcionToca> _acertos = [];
+
+  /// O-20270101-1: por palabra, si hoy la encontró a la primera. Decide si
+  /// hace falta repetirla; de cada toque no se guarda nada más.
+  final Map<String, bool> _aPrimeira = {};
+
+  /// Entre tres imágenes o más; entre dos, el azar pesa demasiado.
+  ValueChanged<bool>? _anotarToque(String? id, int opcions) =>
+      id == null || opcions < 3
+          ? null
+          : (ben) => _aPrimeira[id] = (_aPrimeira[id] ?? true) && ben;
+
+  /// Las que han salido en la sesión: solo esas cuentan como repetidas.
+  Set<String> get _mostradas => {
+        for (final s in _steps) ...[
+          if (s.word case final w?
+              when s.kind != DailySessionStepKind.storyOrSongPage)
+            w.id,
+          if (s.escena case final e? when !s.isReview)
+            for (final p in e.palabras.values) p.id,
+        ],
+      };
+
+  Set<String> get _senRepetir {
+    final id = widget.crianzaId;
+    final perfil = id == null ? null : widget.criancasStore?.repeticionDe(id);
+    if (perfil == null) return const {};
+    bool fora(String en, String wid) =>
+        perfil.eApartada(en) ||
+        switch (perfil.marcas[ChildRepetitionProfile.clave(en)]) {
+          2 => true,
+          0 => false,
+          _ => switch (perfil.progressFor(wid).masteryStage) {
+              WordMasteryStage.checking || WordMasteryStage.mastered => true,
+              _ => false,
+            },
+        };
+    return {
+      for (final m in widget.cursoTpr?.meses ?? const <MesTpr>[])
+        for (final s in m.semanas)
+          for (final w in s.palabras)
+            if (fora(w.en, w.id)) w.id,
+      for (final p in widget.escena?.palabras.values ?? const <PalabraEscena>[])
+        if (fora(p.en, p.id)) p.id,
+    };
+  }
 
   @override
   void initState() {
@@ -601,6 +673,7 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
       // R-3569: cada día de lunes a jueves, la escena con las palabras de ese día.
       escena: widget.escena?.paraElDia((widget.now ?? DateTime.now()).weekday),
       escenasPrevias: widget.escenasPrevias,
+      senRepetir: _senRepetir,
     );
     // O-20261221-8: con repasos de dominadas que no caben, la sesión se amplía.
     if (_steps.any((s) => s.isExtension)) {
@@ -929,7 +1002,7 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                     final completadas =
                         _timedOut && _completedWordIds.isNotEmpty
                             ? {..._completedWordIds}
-                            : null;
+                            : _mostradas;
                     final needsHelp = comp <= 2;
                     cStore.rexistrarSesionRepeticion(
                       cId,
@@ -937,9 +1010,12 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                       completadas: completadas,
                       needsHelpByWordId: {
                         for (final e in fullPlan.allEntries)
-                          if (completadas?.contains(e.word.id) ?? true)
-                            e.word.id: needsHelp,
+                          if (completadas.contains(e.word.id))
+                            // Lo que hoy encontró solo no pide ayuda.
+                            e.word.id:
+                                needsHelp && _aPrimeira[e.word.id] != true,
                       },
+                      acertos: {..._aPrimeira},
                       franxa: switch (widget.type) {
                         MicroCapsuleType.activeTpr => Franxa.libre,
                         MicroCapsuleType.dailyRoutine => Franxa.comida,
@@ -1071,6 +1147,8 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
               language: lang,
               audioService: widget.audioService,
               onAcerto: _acertos.add,
+              onPrimeiroToque: _anotarToque(
+                  escena.palabras[p.respuesta]?.id, opciones.length),
               onRepetir: widget.audioService == null
                   ? null
                   : () => repetirEnIngles(widget.audioService, p.en),
@@ -1182,8 +1260,8 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                 const SizedBox(height: 8),
                 Text(
                   isGl
-                      ? 'Hoxe volven $_dominadasAmpliadas palabras que xa domina: a sesión amplíase ata 2 minutos. Cando xa as saiba, quítalles a estrela en Resultados.'
-                      : 'Hoy vuelven $_dominadasAmpliadas palabras que ya domina: la sesión se amplía hasta 2 minutos. Cuando ya las sepa, quítales la estrella en Resultados.',
+                      ? 'Hoxe saúdan $_dominadasAmpliadas palabras gardadas: a sesión amplíase ata 2 minutos.'
+                      : 'Hoy saludan $_dominadasAmpliadas palabras guardadas: la sesión se amplía hasta 2 minutos.',
                   key: const Key('sesion_ampliada'),
                   textAlign: TextAlign.center,
                   style: const TextStyle(
@@ -1420,13 +1498,17 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               Text(
-                step.isReview
+                step.isCheck
                     ? (isGl
-                        ? 'REPASO · 2. PAUSA E RECOÑECEMENTO'
-                        : 'REPASO · 2. PAUSA Y RECONOCIMIENTO')
-                    : (isGl
-                        ? 'PALABRA NOVA · 5. XOGO CON LÚA'
-                        : 'PALABRA NUEVA · 5. JUEGO CON LÚA'),
+                        ? 'LÚA PREGUNTA · SÁBEA XA?'
+                        : 'LÚA PREGUNTA · ¿YA LA SABE?')
+                    : step.isReview
+                        ? (isGl
+                            ? 'REPASO · 2. PAUSA E RECOÑECEMENTO'
+                            : 'REPASO · 2. PAUSA Y RECONOCIMIENTO')
+                        : (isGl
+                            ? 'PALABRA NOVA · 5. XOGO CON LÚA'
+                            : 'PALABRA NUEVA · 5. JUEGO CON LÚA'),
                 style: TextStyle(
                   fontSize: 12,
                   fontWeight: FontWeight.w800,
@@ -1457,6 +1539,7 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                   language: lang,
                   audioService: widget.audioService,
                   onAcerto: _acertos.add,
+                  onPrimeiroToque: _anotarToque(target.id, step.options.length),
                   onRepetir: widget.audioService == null
                       ? null
                       : () => playWordItemAudio(

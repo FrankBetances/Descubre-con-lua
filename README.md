@@ -424,11 +424,14 @@ el móvil.
 - **solo en casa**, de cada niño el nombre o apodo que escribe la familia, el
   mes y año de nacimiento (sin día), la edad, el curso y el año de revisión de
   septiembre, las rutinas del hogar elegidas, su peldaño, cupo y estado del
-  juego inicial de Lúa más la tasa, capa por semana del curso y retos semanales
+  juego inicial de Lúa, con su punto de partida (hasta qué escalón entiende y
+  hasta cuál dice), más la tasa, capa por semana del curso y retos semanales
   de hermanos por pareja de cursos y semana del curso (sin fecha ni hora), cuántas
   semanas lleva con marcas (sin fecha ni hora), cuántas veces ha oído cada
   palabra (sin hora), lo que la persona adulta marca de sus
-  palabras por semana (sin fecha ni hora), su ficha de repaso espaciado por
+  palabras por semana (sin fecha ni hora), cuáles elige la familia para que se
+  repitan o no se repitan y en qué momento de aprendizaje está cada una (sin
+  fecha ni hora), su ficha de repaso espaciado por
   palabra (fechas en día, sin hora) y sus premios con Lúa; del último día
   jugado, ese día sin hora, las palabras que tocaban, los momentos del día
   hechos y el camino de cada palabra. Se borra desde la app o al

@@ -21,6 +21,7 @@ import 'package:descubre_con_lua/data/models/word_item_model.dart';
 import 'package:descubre_con_lua/features/calendario/widgets/palabras_do_dia.dart';
 import 'package:descubre_con_lua/features/criancas/criancas_store.dart';
 import 'package:descubre_con_lua/features/criancas/marcar_palabras_screen.dart';
+import 'package:descubre_con_lua/features/criancas/escaleira_entrada.dart';
 import 'package:descubre_con_lua/features/criancas/proba_entrada.dart';
 import 'package:descubre_con_lua/features/criancas/proba_entrada_screen.dart';
 import 'package:descubre_con_lua/features/criancas/xogo_lua.dart';
@@ -797,8 +798,8 @@ void main() {
             probaCompletada: false,
           ),
         ]);
-        final firstItem =
-            CatalogoProbaEntrada.lido!.itemsDoCurso('curso_3_4').first;
+        final firstItem = EscaleiraEntrada.xogar(
+            CatalogoProbaEntrada.lido!, 'curso_3_4', const []).seguinte!.item;
         final expectedPhonetic = PhoneticVisemeLexicon.resolve(firstItem.en)
             .phoneticFor(AppLanguage.es);
 

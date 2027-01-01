@@ -131,4 +131,45 @@ void main() {
       expect(find.byKey(const ValueKey('mision_2')), findsNothing);
     });
   }
+
+  testWidgets('a pregunta á altura do neno vai marcada, e seguen todas',
+      (tester) async {
+    CuentoViewerScreen.pregarExplicacion();
+    final c = refeitos.firstWhere((c) => c.cursoId == 'curso_3_4');
+    for (final (lang, altura, frase) in [
+      (AppLanguage.gl, 1, 'Con Noa, empezade por sinalar.'),
+      (AppLanguage.es, 1, 'Con Noa, empezad por señalar.'),
+      (AppLanguage.gl, 2, 'Con Noa, empezade por explicar.'),
+      (AppLanguage.es, 3, 'Con Noa, empezad por explicar.'),
+    ]) {
+      tester.view.physicalSize = const Size(412, 2400);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(MaterialApp(
+        key: ValueKey('$lang $altura'),
+        theme: AppTheme.temaFamilias,
+        home: CuentoViewerScreen(
+          cuento: c,
+          language: lang,
+          altura: altura,
+          nomeNeno: 'Noa',
+        ),
+      ));
+      await tester.pumpAndSettle();
+      expect(find.text(frase), findsOneWidget);
+      expect(find.byKey(const ValueKey('pregunta_explicar')), findsOneWidget);
+      for (var i = 1; i < c.paginas.length; i++) {
+        await tester.tap(find.byKey(const ValueKey('conto_seguinte')));
+        await tester.pumpAndSettle();
+      }
+      final preguntas = find.textContaining('Preguntas graduadas');
+      await tester.ensureVisible(preguntas);
+      await tester.tap(preguntas);
+      await tester.pumpAndSettle();
+      expect(find.byKey(const ValueKey('pregunta_altura')), findsOneWidget);
+      for (final q in c.preguntasGraduadas) {
+        expect(find.text(q.enunciado.resolve(lang)), findsOneWidget);
+      }
+    }
+  });
 }

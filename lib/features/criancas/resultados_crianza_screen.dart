@@ -17,6 +17,8 @@ import 'criancas_store.dart';
 import 'marcar_palabras_screen.dart';
 import 'textos_rexistro.dart';
 import 'tarxeta_lua.dart';
+import '../../core/brand/lua_valeria.dart';
+import 'selector_repeticion.dart';
 import '../leccions/widgets/proxecto_0_2.dart';
 
 /// Los resultados de un niño de la casa (O-20261109-1).
@@ -709,45 +711,50 @@ class _BarraSemana extends StatelessWidget {
   }
 }
 
-/// O-20261218-1 (tarea 3): todas las palabras TPR de la semana del niño, con
-/// su lámina y su estrella. La familia marca como importantes las que quiera;
-/// esas pasan a prioritarias en la sesión de casa y se repiten hasta
-/// dominarlas. Las demás siguen entrando con la escena de su semana.
-/// Tarea 4 (O-20261215-1, O-20261218-1): lo que el motor de repetición hace
-/// con una palabra, dicho a la familia. Prioritaria: de 30 a 40 veces;
-/// frecuente: de 20 a 29; complementaria: apoyo con la escena, hasta 12.
+/// O-20270101-1: el momento de una palabra, dicho a la familia: por conocer,
+/// en práctica, en comprobación o guardada.
 String textoRepeticions(
   TprWord w,
   WordImportanceProgress st,
   AppLanguage lang, {
   bool enEspera = false,
+  bool apartada = false,
 }) {
   final isGl = lang == AppLanguage.gl;
   final n = st.exposureCount;
+  final veces = n == 1 ? '1 vez' : '$n veces';
+  if (apartada) {
+    return isGl
+        ? 'Non se repite. Segue no seu conto e na súa escena.'
+        : 'No se repite. Sigue en su cuento y en su escena.';
+  }
   // O-20261221-8, Frank: «Tope de elegidas».
   if (enEspera) {
     return isGl
-        ? 'En espera: entra cando domine unha das 40 que xa aprende.'
-        : 'En espera: entra cuando domine una de las 40 que ya aprende.';
+        ? 'En espera: entra cando garde unha das 40 que xa aprende.'
+        : 'En espera: entra cuando guarde una de las 40 que ya aprende.';
   }
-  if (st.masteryStage == WordMasteryStage.mastered) {
-    return isGl
-        // O-20261221-8: vuelve mientras tenga la estrella; la familia la
-        // quita cuando lo considere.
-        ? 'Dominada: $n veces. Volve unha vez ao mes mentres teña a estrela; quítalla cando xa a saiba.'
-        : 'Dominada: $n veces. Vuelve una vez al mes mientras tenga la estrella; quítasela cuando ya la sepa.';
-  }
-  if (w.esPrioritaria) {
-    return isGl ? 'Leva $n de 30 a 40 veces' : 'Lleva $n de 30 a 40 veces';
-  }
-  if (w.esFrecuente) {
-    return isGl ? 'Leva $n de 20 a 29 veces' : 'Lleva $n de 20 a 29 veces';
-  }
-  return isGl
-      ? 'Apoio coa escena: $n de ata 12 veces'
-      : 'Apoyo con la escena: $n de hasta 12 veces';
+  final faltan =
+      TprImportanceRepetitionEngine.comprobacionsParaGardar - st.acertos;
+  return switch (st.masteryStage) {
+    WordMasteryStage.mastered => isGl
+        ? 'Gardada: xa a sabe. Lúa só a saúda de cando en cando.'
+        : 'Guardada: ya la sabe. Lúa solo la saluda de vez en cuando.',
+    WordMasteryStage.checking => isGl
+        ? 'En comprobación: Lúa pregúntalla ${faltan <= 1 ? '1 vez' : '$faltan veces'} máis.'
+        : 'En comprobación: Lúa se la pregunta ${faltan <= 1 ? '1 vez' : '$faltan veces'} más.',
+    _ when n == 0 => isGl ? 'Por coñecer' : 'Por conocer',
+    _ when w.esPrioritaria || w.esFrecuente => isGl
+        ? 'En práctica: leva $veces. Ata ${w.esPrioritaria ? 40 : 29}, ou menos se a aprende antes.'
+        : 'En práctica: lleva $veces. Hasta ${w.esPrioritaria ? 40 : 29}, o menos si la aprende antes.',
+    _ => isGl
+        ? 'En práctica coa escena: leva $veces. Ata 12.'
+        : 'En práctica con la escena: lleva $veces. Hasta 12.',
+  };
 }
 
+/// O-20261218-1 (tarea 3): todas las palabras de la semana del niño, con su
+/// lámina, el momento en que está cada una y lo que decide la familia.
 class _TodasDaSemana extends StatelessWidget {
   const _TodasDaSemana({
     super.key,
@@ -772,6 +779,16 @@ class _TodasDaSemana extends StatelessWidget {
     final acento = context.acento;
     final elixidas =
         palabras.where((w) => store.eImportante(crianzaId, w.en)).length;
+    final perfil = store.repeticionDe(crianzaId);
+    final apartadas = palabras.where((w) => perfil.eApartada(w.en)).length;
+    final novas = {
+      for (final m in curso?.meses ?? const <MesTpr>[])
+        for (final s in m.semanas)
+          for (final w in s.palabras)
+            if (perfil.eElegida(w.en) &&
+                perfil.estadoDe(w).masteryStage == WordMasteryStage.newWord)
+              w.id,
+    }.length;
     return Container(
       margin: const EdgeInsets.only(bottom: 14),
       padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
@@ -796,8 +813,8 @@ class _TodasDaSemana extends StatelessWidget {
           const SizedBox(height: 4),
           Text(
             isGl
-                ? 'Entran as ${palabras.length}. Marca coa estrela as máis importantes para vós: esas repítense ata dominalas.'
-                : 'Entran las ${palabras.length}. Marca con la estrella las más importantes para vosotros: esas se repiten hasta dominarlas.',
+                ? 'Entran as ${palabras.length}. Vós decidides cales se repiten. Se non tocas nada, Lúa repite o que aínda non sabe.'
+                : 'Entran las ${palabras.length}. Vosotros decidís cuáles se repiten. Si no tocas nada, Lúa repite lo que aún no sabe.',
             style: const TextStyle(
               fontSize: 14,
               height: 1.35,
@@ -807,8 +824,8 @@ class _TodasDaSemana extends StatelessWidget {
           const SizedBox(height: 6),
           Text(
             isGl
-                ? 'Importantes: $elixidas de ${palabras.length}'
-                : 'Importantes: $elixidas de ${palabras.length}',
+                ? 'Repítense: $elixidas · Non se repiten: $apartadas'
+                : 'Se repiten: $elixidas · No se repiten: $apartadas',
             key: const Key('todas_semana_contador'),
             style: TextStyle(
               fontSize: 14,
@@ -816,116 +833,112 @@ class _TodasDaSemana extends StatelessWidget {
               color: acento,
             ),
           ),
+          if (avisoDeQuenda(perfil, lang, novasElixidas: novas)
+              case final aviso?)
+            Padding(
+              key: const Key('todas_semana_quenda'),
+              padding: const EdgeInsets.only(top: 6),
+              child: Row(
+                children: [
+                  const LuaValeria(ancho: 26, cara: CaraLua.love),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      aviso,
+                      style: const TextStyle(
+                        fontSize: 14,
+                        height: 1.3,
+                        fontWeight: FontWeight.w700,
+                        color: AppTheme.textPrimary,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
           const SizedBox(height: 8),
           for (final w in palabras)
             Builder(builder: (context) {
-              final importante = store.eImportante(crianzaId, w.en);
               final significado = isGl ? w.gl : w.es;
-              final perfil = store.repeticionDe(crianzaId);
               final aprendiendo = curso == null
                   ? 0
                   : TprImportanceRepetitionEngine.elegidasAprendiendo(
                       curso!, perfil);
               final repeticions = textoRepeticions(
                 TprImportanceRepetitionEngine.paraFamilia(w, perfil),
-                perfil.progressFor(w.id),
+                perfil.estadoDe(w),
                 lang,
+                apartada: perfil.eApartada(w.en),
                 enEspera: TprImportanceRepetitionEngine.elegidaEnEspera(
                     w, perfil, aprendiendo),
               );
-              return Padding(
-                padding: const EdgeInsets.only(bottom: 6),
-                child: Semantics(
-                  button: true,
-                  toggled: importante,
-                  label: '${w.en}: $significado',
-                  child: Material(
-                    key: ValueKey('todas_${w.en}_importante'),
-                    color: importante
-                        ? acento.withValues(alpha: 0.12)
-                        : Colors.white,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(12),
-                      side: BorderSide(
-                        color: importante ? acento : AppTheme.border,
-                        width: importante ? 1.8 : 1,
-                      ),
-                    ),
-                    child: InkWell(
-                      borderRadius: BorderRadius.circular(12),
-                      onTap: () => store.marcarImportante(
-                        crianzaId,
-                        w.en,
-                        !importante,
-                      ),
-                      child: ConstrainedBox(
-                        constraints: const BoxConstraints(minHeight: 56),
-                        child: Padding(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 10,
-                            vertical: 6,
+              return Container(
+                key: ValueKey('todas_${w.en}'),
+                margin: const EdgeInsets.only(bottom: 8),
+                padding: const EdgeInsets.all(8),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(12),
+                  border: Border.all(color: AppTheme.border),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Row(
+                      children: [
+                        if (w.lamina case final lam?) ...[
+                          LaminaPalabra(
+                            clave: lam,
+                            significado: significado,
+                            lang: lang,
+                            ancho: 56,
                           ),
-                          child: Row(
+                          const SizedBox(width: 10),
+                        ],
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              if (w.lamina case final lam?) ...[
-                                LaminaPalabra(
-                                  clave: lam,
-                                  significado: significado,
-                                  lang: lang,
-                                  ancho: 56,
-                                ),
-                                const SizedBox(width: 10),
-                              ],
-                              Expanded(
-                                child: Column(
-                                  crossAxisAlignment: CrossAxisAlignment.start,
-                                  children: [
-                                    Text(
-                                      w.en,
-                                      style: const TextStyle(
-                                        fontSize: 16,
-                                        fontWeight: FontWeight.w800,
-                                        color: AppTheme.textPrimary,
-                                      ),
-                                    ),
-                                    Text(
-                                      significado,
-                                      style: const TextStyle(
-                                        fontSize: 13.5,
-                                        height: 1.3,
-                                        color: AppTheme.textSecondary,
-                                      ),
-                                    ),
-                                    // Tarea 4: el motor de repetición, a
-                                    // la vista: cuántas veces lleva y su meta.
-                                    Text(
-                                      repeticions,
-                                      key: ValueKey('repeticions_${w.en}'),
-                                      style: TextStyle(
-                                        fontSize: 13,
-                                        height: 1.3,
-                                        fontWeight: FontWeight.w700,
-                                        color: acento,
-                                      ),
-                                    ),
-                                  ],
+                              Text(
+                                w.en,
+                                style: const TextStyle(
+                                  fontSize: 16,
+                                  fontWeight: FontWeight.w800,
+                                  color: AppTheme.textPrimary,
                                 ),
                               ),
-                              Icon(
-                                importante
-                                    ? Icons.star_rounded
-                                    : Icons.star_outline_rounded,
-                                color: importante
-                                    ? acento
-                                    : AppTheme.textSecondary,
-                                size: 26,
+                              Text(
+                                significado,
+                                style: const TextStyle(
+                                  fontSize: 13.5,
+                                  height: 1.3,
+                                  color: AppTheme.textSecondary,
+                                ),
+                              ),
+                              Text(
+                                repeticions,
+                                key: ValueKey('repeticions_${w.en}'),
+                                style: TextStyle(
+                                  fontSize: 13,
+                                  height: 1.3,
+                                  fontWeight: FontWeight.w700,
+                                  color: acento,
+                                ),
                               ),
                             ],
                           ),
                         ),
-                      ),
+                      ],
                     ),
-                  ),
+                    const SizedBox(height: 4),
+                    SelectorRepeticion(
+                      store: store,
+                      crianzaId: crianzaId,
+                      palabra: w.en,
+                      language: lang,
+                      prefixoBoton: 'todas',
+                    ),
+                  ],
                 ),
               );
             }),

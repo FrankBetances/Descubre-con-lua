@@ -181,7 +181,7 @@ void main() {
       expect(hoxe['dia'], '2026-10-06');
       expect(hoxe['curso'], 'curso_2_3');
       expect(hoxe['sesion'], isA<int>());
-      for (final k in ['novas', 'repaso', 'mantemento', 'axuda']) {
+      for (final k in ['novas', 'repaso', 'mantemento', 'axuda', 'vistas']) {
         for (final v in (hoxe[k] as List? ?? const [])) {
           expect(v, sampleWord.id, reason: k);
         }
@@ -196,6 +196,15 @@ void main() {
         expect(e.key, sampleWord.id);
         expect(e.value, inInclusiveRange(1, 4));
       }
+      // O-20270101-1: solo la palabra y una marca de 0 a 2.
+      for (final e in (m['marcas'] as Map).entries) {
+        expect(e.key, isA<String>());
+        expect(e.value, inInclusiveRange(0, 2));
+      }
+      for (final k in ['elegidas', 'apartadas']) {
+        expect((m[k] as List? ?? const []).whereType<String>().length,
+            (m[k] as List? ?? const []).length);
+      }
       for (final w in (m['palabras'] as Map).values) {
         final wm = w as Map;
         expect(
@@ -208,7 +217,7 @@ void main() {
         expect(wm['needs_help_count'], isA<int>());
         expect(
           wm['mastery_stage'],
-          anyOf('new', 'learning', 'consolidating', 'mastered'),
+          anyOf('new', 'learning', 'consolidating', 'checking', 'mastered'),
         );
       }
     }
@@ -236,7 +245,9 @@ void main() {
       'semanaAlta',
       'peldano',
       'probaCompletada',
-      'probaRespostas',
+      'xogoRespostas',
+      'nivelEntende',
+      'nivelDi',
       'cupo',
       'semanasBaixas',
       'semanasDiAlto',
@@ -270,8 +281,11 @@ void main() {
       if (m['probaCompletada'] != null) {
         expect(m['probaCompletada'], isA<bool>());
       }
-      if (m['probaRespostas'] != null) {
-        expect(m['probaRespostas'], isA<List>());
+      if (m['xogoRespostas'] != null) {
+        expect(m['xogoRespostas'], everyElement(inInclusiveRange(0, 2)));
+      }
+      for (final k in ['nivelEntende', 'nivelDi']) {
+        if (m[k] != null) expect(m[k], inInclusiveRange(-1, 11));
       }
       if (m['cupo'] != null) {
         expect(m['cupo'], inInclusiveRange(1, 7));

@@ -7,6 +7,7 @@ import '../../core/theme/app_theme.dart';
 import '../../data/models/leccion_model.dart';
 import '../familias/nomes_familias.dart';
 import 'criancas_store.dart';
+import 'proba_entrada_screen.dart';
 import 'rexistro_crianza_screen.dart';
 import 'tarxeta_escola_screen.dart';
 
@@ -172,6 +173,14 @@ Future<void> abrirFollaCrianza(
                     isGl ? 'Tarxeta para a escola' : 'Tarjeta para la escuela',
                 onTap: () => Navigator.of(ctx).pop('tarxeta_escola'),
               ),
+              fila(
+                key: const Key('crianza_xogo_entrada'),
+                icono: Icons.stairs_rounded,
+                texto: isGl
+                    ? 'Xogo para saber por onde empezar'
+                    : 'Juego para saber por dónde empezar',
+                onTap: () => Navigator.of(ctx).pop('xogo_entrada'),
+              ),
               const SizedBox(height: 8),
               seccion(isGl ? 'NENOS DA CASA' : 'NIÑOS DE LA CASA'),
               const SizedBox(height: 8),
@@ -235,6 +244,22 @@ Future<void> abrirFollaCrianza(
       await store.escoller(id);
     case ['resultados']:
       casa.abrirResultados(context);
+    case ['xogo_entrada']:
+      // Si lo había dejado a medias, sigue donde estaba.
+      if (activa.probaCompletada) await store.repetirProba(activa.id);
+      if (!context.mounted) return;
+      await Navigator.of(context).push(
+        RutaLua(
+          de: context,
+          builder: (_) => ProbaEntradaScreen(
+            store: store,
+            crianza: store.criancas.firstWhere((c) => c.id == activa.id),
+            language: language,
+            audioService: casa.audioService,
+            agora: casa.agora,
+          ),
+        ),
+      );
     case ['tarxeta_escola']:
       final lec = Leccions.lidas;
       final laminas = <String, String>{};

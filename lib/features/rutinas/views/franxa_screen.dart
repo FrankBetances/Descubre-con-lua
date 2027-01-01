@@ -144,6 +144,13 @@ class _FranxaScreenState extends State<FranxaScreen> {
         franxa: widget.franxa,
         retos: _retos,
         needsHelp: comprension <= 2,
+        // «Lo entiende solo», o lo señaló cuando se le preguntó por ello.
+        acertos: {
+          for (final r in _retos)
+            if (comprension >= 4 ||
+                (comprension == 3 && r.canal == Canal.miniReto))
+              r.palabra.id: true,
+        },
         agora: _agora,
       );
     }

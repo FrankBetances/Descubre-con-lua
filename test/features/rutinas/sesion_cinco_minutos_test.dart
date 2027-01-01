@@ -197,7 +197,7 @@ void main() {
 
   test(
       'as dominadas que non caben amplían a sesión ata 2 minutos, e ao '
-      'quitarlles a estrela a familia sácaas do repaso', () {
+      'dicir que non se repiten a familia sácaas do repaso', () {
     final curso = programa.curso('curso_2_3')!;
     final r = ampliada(curso);
     final ext = [
@@ -213,12 +213,12 @@ void main() {
     expect(r.plan.fitsInFiveMinutes, isTrue);
     expect(r.plan.extensionSeconds,
         lessThanOrEqualTo(TprImportanceRepetitionEngine.maxExtensionSeconds));
-    var sinEstrela = r.profile;
+    var senRepetir = r.profile;
     for (final e in ext) {
-      sinEstrela = sinEstrela.conElegida(e.word.en, false);
+      senRepetir = senRepetir.conEleccion(e.word.en, EleccionPalabra.nonRepite);
     }
     final despois = TprImportanceRepetitionEngine.buildDailySession(
-        curso: curso, profile: sinEstrela, sessionIndex: r.plan.sessionIndex);
+        curso: curso, profile: senRepetir, sessionIndex: r.plan.sessionIndex);
     final ids = {for (final e in despois.allEntries) e.word.id};
     for (final e in ext) {
       expect(ids, isNot(contains(e.word.id)), reason: e.word.en);
@@ -269,7 +269,7 @@ void main() {
     expect(ctrl.remainingSeconds, greaterThan(300));
     expect(ctrl.remainingSeconds, lessThanOrEqualTo(420));
     expect(find.byKey(const Key('sesion_ampliada')), findsOneWidget);
-    expect(find.textContaining('quítales la estrella'), findsOneWidget);
+    expect(find.textContaining('palabras guardadas'), findsOneWidget);
     final total = pasos.fold<int>(0, (a, p) => a + p.minSeconds);
     expect(total, lessThanOrEqualTo(420));
     await tester.pumpWidget(const SizedBox());

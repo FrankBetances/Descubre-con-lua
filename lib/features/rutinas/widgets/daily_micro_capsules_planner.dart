@@ -17,6 +17,7 @@ import '../../../data/models/tpr_curriculum_scheduler.dart';
 import '../../../data/models/actividad_model.dart';
 import '../../../data/models/word_item_model.dart';
 import '../../criancas/criancas_store.dart';
+import '../../criancas/selector_repeticion.dart';
 import '../views/franxa_screen.dart';
 import '../views/micro_capsule_session_screen.dart';
 
@@ -352,6 +353,36 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
                     },
                   ),
               ],
+            ),
+          ],
+          if (rexistro != null && activeDailyWords.isNotEmpty) ...[
+            const SizedBox(height: 8),
+            // O-20270101-1: la familia decide antes de empezar.
+            OutlinedButton.icon(
+              key: const Key('hoxe_elixir_palabras'),
+              style: OutlinedButton.styleFrom(
+                minimumSize: const Size.fromHeight(48),
+                foregroundColor: AppTheme.textPrimary,
+                side: BorderSide(color: acento, width: 1.4),
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(12),
+                ),
+              ),
+              icon: Icon(Icons.star_rounded, color: acento),
+              label: Text(
+                isGl ? 'Elixir que se repite' : 'Elegir qué se repite',
+                style: const TextStyle(
+                  fontSize: 15,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              onPressed: () => abrirEleccionDeHoxe(
+                context,
+                store: casa!,
+                crianzaId: id!,
+                palabras: activeDailyWords,
+                language: language,
+              ),
             ),
           ],
           const SizedBox(height: 8),

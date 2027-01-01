@@ -166,7 +166,13 @@ void main() {
     });
     await Pasarela.asentar(tester);
 
-    // 0-2 (1 año) no hace prueba de entrada.
+    // O-20270101-1: de 0 a 2 años, las diez palabras en vez del juego.
+    expect(find.byKey(const Key('proba_primeiras')), findsOneWidget);
+    await tester.runAsync(() async {
+      await tester.tap(find.byKey(const Key('proba_saltar')));
+      await Future<void>.delayed(const Duration(milliseconds: 50));
+    });
+    await Pasarela.asentar(tester);
     expect(find.text('¿Hay otro niño o niña en casa?'), findsOneWidget);
     await tester.tap(find.byKey(const Key('rexistro_outro_si')));
     await Pasarela.asentar(tester);

@@ -2255,5 +2255,137 @@
         ]
       }
     ]
-  }
+  },
+  "primeirasPalabras": [
+    {
+      "en": "Hello",
+      "significado": {
+        "gl": "Ola",
+        "es": "Hola"
+      },
+      "xesto": {
+        "gl": "Saudar coa man aberta",
+        "es": "Saludar con la mano abierta"
+      },
+      "lamina": "pal_hello",
+      "steam": "maths"
+    },
+    {
+      "en": "Baby",
+      "significado": {
+        "gl": "Bebé",
+        "es": "Bebé"
+      },
+      "xesto": {
+        "gl": "Arrolar un bebé imaxinario nos brazos",
+        "es": "Acunar un bebé imaginario en los brazos"
+      },
+      "lamina": "pal_baby",
+      "steam": "core_language"
+    },
+    {
+      "en": "Water",
+      "significado": {
+        "gl": "Auga",
+        "es": "Agua"
+      },
+      "xesto": {
+        "gl": "Mover as mans coma se tocasen auga",
+        "es": "Mover las manos como si tocaran agua"
+      },
+      "lamina": "auga",
+      "steam": "science"
+    },
+    {
+      "en": "Light",
+      "significado": {
+        "gl": "Luz",
+        "es": "Luz"
+      },
+      "xesto": {
+        "gl": "Abrir de golpe as mans coma unha luz que se acende",
+        "es": "Abrir de golpe las manos como una luz que se enciende"
+      },
+      "lamina": "pal_light",
+      "steam": "science"
+    },
+    {
+      "en": "Ball",
+      "significado": {
+        "gl": "Pelota",
+        "es": "Pelota"
+      },
+      "xesto": {
+        "gl": "Facer unha bóla grande coas mans e rodala",
+        "es": "Hacer una pelota grande con las manos y hacerla rodar"
+      },
+      "lamina": "vocab_45",
+      "steam": "maths"
+    },
+    {
+      "en": "Cup",
+      "significado": {
+        "gl": "Vaso",
+        "es": "Vaso"
+      },
+      "xesto": {
+        "gl": "Beber dun vaso imaxinario a pequenos grolos",
+        "es": "Beber de un vaso imaginario a pequeños sorbos"
+      },
+      "lamina": "pal_cup",
+      "steam": "engineering"
+    },
+    {
+      "en": "Book",
+      "significado": {
+        "gl": "Libro",
+        "es": "Libro"
+      },
+      "xesto": {
+        "gl": "Abrir e pechar as mans xuntas coma un libro",
+        "es": "Abrir y cerrar las manos juntas como un libro"
+      },
+      "lamina": "pal_book",
+      "steam": "arts"
+    },
+    {
+      "en": "Drum",
+      "significado": {
+        "gl": "Tambor",
+        "es": "Tambor"
+      },
+      "xesto": {
+        "gl": "Tocar un tambor imaxinario nas pernas",
+        "es": "Tocar un tambor imaginario en las piernas"
+      },
+      "lamina": "pal_drum",
+      "steam": "arts"
+    },
+    {
+      "en": "Nose",
+      "significado": {
+        "gl": "Nariz",
+        "es": "Nariz"
+      },
+      "xesto": {
+        "gl": "Tocar a punta do nariz",
+        "es": "Tocar la punta de la nariz"
+      },
+      "lamina": "pal_nose",
+      "steam": "science"
+    },
+    {
+      "en": "Sleep",
+      "significado": {
+        "gl": "Durmir",
+        "es": "Dormir"
+      },
+      "xesto": {
+        "gl": "Tombar no chan e pechar os ollos",
+        "es": "Tumbarse en el suelo y cerrar los ojos"
+      },
+      "lamina": "pal_sleep",
+      "steam": "core_language"
+    }
+  ]
 }

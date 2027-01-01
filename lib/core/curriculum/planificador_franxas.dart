@@ -85,7 +85,8 @@ class EstadoDia {
   /// De [repaso], las que van en la ampliación de la sesión entera.
   final Set<String> ampliacion;
 
-  /// Exposiciones que la sesión entera da a cada palabra (3 o 4).
+  /// Exposiciones que la sesión entera da a cada palabra (3 o 4; 1 si solo se
+  /// comprueba).
   final Map<String, int> previstas;
 
   final Set<Franxa> franxas;
@@ -93,6 +94,9 @@ class EstadoDia {
 
   /// Las que ya recibieron hoy la regla de ayuda.
   final Set<String> axuda;
+
+  /// Las que hoy ya enseñaron si las sabe: cuentan una vez al día.
+  final Set<String> vistas;
 
   static const Set<String> clavesJson = {
     'dia',
@@ -106,6 +110,7 @@ class EstadoDia {
     'franxas',
     'canles',
     'axuda',
+    'vistas',
   };
 
   const EstadoDia({
@@ -120,6 +125,7 @@ class EstadoDia {
     this.franxas = const {},
     this.canles = const {},
     this.axuda = const {},
+    this.vistas = const {},
   });
 
   factory EstadoDia.doPlan(HomeDailySessionPlan plan, String dia) => EstadoDia(
@@ -182,6 +188,7 @@ class EstadoDia {
             },
       },
       axuda: lista(raw['axuda']).toSet(),
+      vistas: lista(raw['vistas']).toSet(),
     );
   }
 
@@ -200,6 +207,7 @@ class EstadoDia {
             e.key: [for (final c in e.value) c.code],
         },
         if (axuda.isNotEmpty) 'axuda': axuda.toList()..sort(),
+        if (vistas.isNotEmpty) 'vistas': vistas.toList()..sort(),
       };
 }
 
@@ -259,7 +267,9 @@ class PlanificadorFranxas {
     required ChildRepetitionProfile profile,
     required String dia,
     List<TprWord> foco = const [],
+    List<TprWord> arranque = const [],
     TprWord? Function(String id)? palabra,
+    ({int mes, int semana})? semana,
   }) {
     final estado = vixente(profile, dia, curso.id);
     if (estado == null) {
@@ -267,6 +277,8 @@ class PlanificadorFranxas {
         curso: curso,
         profile: profile,
         foco: foco,
+        arranque: arranque,
+        semana: semana,
       );
     }
     final porId = <String, TprWord>{
@@ -279,15 +291,20 @@ class PlanificadorFranxas {
             {bool nova = false}) =>
         [
           for (final id in ids)
-            if (porId[id] ?? palabra?.call(id) case final w?)
+            if (porId[id] ?? palabra?.call(id) case final w?
+                // O-20270101-1: «No se repite» vale desde que se toca.
+                when !profile.eApartada(w.en))
               HomeSessionWordEntry(
                 word: TprImportanceRepetitionEngine.paraFamilia(w, profile),
                 isNew: nova,
                 isMaintenance: estado.mantemento.contains(id),
                 isExtension: estado.ampliacion.contains(id),
-                interactions: (estado.previstas[id] ?? 3) >= 4
-                    ? TprImportanceRepetitionEngine.fourInteractions
-                    : TprImportanceRepetitionEngine.threeInteractions,
+                isCheck: estado.previstas[id] == 1,
+                interactions: switch (estado.previstas[id] ?? 3) {
+                  >= 4 => TprImportanceRepetitionEngine.fourInteractions,
+                  1 => TprImportanceRepetitionEngine.checkInteractions,
+                  _ => TprImportanceRepetitionEngine.threeInteractions,
+                },
                 previousState: profile.progressFor(id),
               ),
         ];
@@ -319,7 +336,8 @@ class PlanificadorFranxas {
     final entradas = plan.allEntries;
     final libres = [
       for (var i = 0; i < entradas.length; i++)
-        if (feitos(entradas[i].word.id).length < maxExposicionsPorDia)
+        if (feitos(entradas[i].word.id).length <
+            (entradas[i].isCheck ? 1 : maxExposicionsPorDia))
           (entradas[i], i),
     ];
 
@@ -356,8 +374,10 @@ class PlanificadorFranxas {
       for (final (e, _) in libres.take(tope))
         RetoDeFranxa(
           e,
-          // Cada día empieza por un canal distinto.
+          // Cada día empieza por un canal distinto; lo que ya sabe solo se
+          // pregunta.
           [
+            if (e.isCheck) Canal.miniReto,
             for (var i = 0; i < Canal.values.length; i++)
               Canal.values[(sesion - 1 + i) % Canal.values.length],
           ].firstWhere((c) => !feitos(e.word.id).contains(c)),
@@ -384,6 +404,7 @@ class PlanificadorFranxas {
     required Franxa franxa,
     required Map<String, Canal?> traballadas,
     Set<String> axuda = const {},
+    Map<String, bool> acertos = const {},
   }) {
     final gardado = vixente(profile, dia, plan.cursoId);
     final estado = gardado ?? EstadoDia.doPlan(plan, dia);
@@ -393,6 +414,8 @@ class PlanificadorFranxas {
       for (final e in estado.canles.entries) e.key: {...e.value},
     };
     final axudadas = {...estado.axuda};
+    final vistas = {...estado.vistas};
+    final marcas = {...profile.marcas};
     final entregadas = <String, int>{};
     var avanza = false;
 
@@ -416,7 +439,10 @@ class PlanificadorFranxas {
       final pideAxuda = axuda.contains(id) && !axudadas.contains(id);
       final word =
           TprImportanceRepetitionEngine.paraFamilia(entrada.word, profile);
-      final actual = profile.progressFor(id);
+      final actual = profile.estadoDe(entrada.word);
+      marcas.remove(ChildRepetitionProfile.clave(entrada.word.en));
+      final acertou = vistas.contains(id) ? null : acertos[id];
+      if (acertou != null || pideAxuda) vistas.add(id);
       if (feitos.isEmpty) {
         palabras[id] = TprImportanceRepetitionEngine.computeNextProgress(
           word: word,
@@ -424,17 +450,23 @@ class PlanificadorFranxas {
           sessionIndex: estado.sesion,
           exposuresDelivered: exposicions,
           needsHelp: pideAxuda,
+          acertou: acertou,
         );
         avanza = true;
       } else {
-        palabras[id] = TprImportanceRepetitionEngine.addSameDayExposures(
-          word: word,
-          current: actual,
+        palabras[id] = TprImportanceRepetitionEngine.conEvidencia(
+          antes: actual,
+          despois: TprImportanceRepetitionEngine.addSameDayExposures(
+            word: word,
+            current: actual,
+            sessionIndex: estado.sesion,
+            exposures: exposicions,
+            needsHelp: pideAxuda,
+            helpedToday: axudadas.contains(id),
+            masteredBefore: estado.mantemento.contains(id),
+          ),
           sessionIndex: estado.sesion,
-          exposures: exposicions,
-          needsHelp: pideAxuda,
-          helpedToday: axudadas.contains(id),
-          masteredBefore: estado.mantemento.contains(id),
+          acertou: pideAxuda ? false : acertou,
         );
       }
       if (pideAxuda) axudadas.add(id);
@@ -443,11 +475,11 @@ class PlanificadorFranxas {
     }
 
     return ResultadoFranxa(
-      ChildRepetitionProfile(
+      profile.copyWith(
         sesion:
             avanza ? math.max(profile.sesion, estado.sesion) : profile.sesion,
-        palabras: Map.unmodifiable(palabras),
-        elegidas: profile.elegidas,
+        palabras: palabras,
+        marcas: marcas,
         hoxe: EstadoDia(
           dia: estado.dia,
           curso: estado.curso,
@@ -460,6 +492,7 @@ class PlanificadorFranxas {
           franxas: {...estado.franxas, franxa},
           canles: canles,
           axuda: axudadas,
+          vistas: vistas,
         ),
       ),
       entregadas,

@@ -47,6 +47,11 @@ class Crianza {
   /// Peldaño de inicio/progresión dentro de su curso (1..6, P11.3/P11.4).
   final int peldano;
 
+  /// O-20270101-1: el último escalón que entiende y el último que dice en el
+  /// juego de entrada (de -1 a 11, de 2 a 6 años). Nulos si no lo ha hecho.
+  final int? nivelEntende;
+  final int? nivelDi;
+
   /// Si ya se completó o saltó el juego de entrada de Lúa (ALTA P11.3).
   final bool probaCompletada;
 
@@ -82,6 +87,8 @@ class Crianza {
     this.ultimaSemanaMarca,
     this.semanaAlta,
     this.peldano = 1,
+    this.nivelEntende,
+    this.nivelDi,
     this.probaCompletada = true,
     this.probaRespostas = const [],
     this.cupo,
@@ -121,6 +128,8 @@ class Crianza {
     String? ultimaSemanaMarca,
     String? semanaAlta,
     int? peldano,
+    int? nivelEntende,
+    int? nivelDi,
     bool? probaCompletada,
     List<int>? probaRespostas,
     int? cupo,
@@ -140,6 +149,8 @@ class Crianza {
         ultimaSemanaMarca: ultimaSemanaMarca ?? this.ultimaSemanaMarca,
         semanaAlta: semanaAlta ?? this.semanaAlta,
         peldano: (peldano ?? this.peldano).clamp(1, 6),
+        nivelEntende: nivelEntende ?? this.nivelEntende,
+        nivelDi: nivelDi ?? this.nivelDi,
         probaCompletada: probaCompletada ?? this.probaCompletada,
         probaRespostas: probaRespostas ?? this.probaRespostas,
         cupo: cupo ?? this.cupo,
@@ -161,7 +172,9 @@ class Crianza {
         if (semanaAlta != null) 'semanaAlta': semanaAlta,
         if (peldano != 1) 'peldano': peldano,
         if (!probaCompletada) 'probaCompletada': false,
-        if (probaRespostas.isNotEmpty) 'probaRespostas': probaRespostas,
+        if (nivelEntende != null) 'nivelEntende': nivelEntende,
+        if (nivelDi != null) 'nivelDi': nivelDi,
+        if (probaRespostas.isNotEmpty) 'xogoRespostas': probaRespostas,
         if (cupo != null) 'cupo': cupo,
         if (semanasBaixas > 0) 'semanasBaixas': semanasBaixas,
         if (semanasDiAlto > 0) 'semanasDiAlto': semanasDiAlto,
@@ -195,12 +208,15 @@ class Crianza {
     final pel = j['peldano'] is int ? j['peldano'] as int : 1;
     final comp =
         j['probaCompletada'] is bool ? j['probaCompletada'] as bool : true;
-    final respRaw = j['probaRespostas'] is List
+    // Las del juego de antes («probaRespostas») iban en otro orden: un juego
+    // a medias de entonces empieza de nuevo.
+    final respRaw = j['xogoRespostas'] is List
         ? [
-            for (final x in j['probaRespostas'] as List)
+            for (final x in j['xogoRespostas'] as List)
               if (x is int && x >= 0 && x <= 2) x,
           ]
         : const <int>[];
+    int? nivel(String k) => j[k] is int ? (j[k] as int).clamp(-1, 11) : null;
     final cupo = j['cupo'] is int ? j['cupo'] as int : null;
     final baixas = j['semanasBaixas'] is int ? j['semanasBaixas'] as int : 0;
     final diAlto = j['semanasDiAlto'] is int ? j['semanasDiAlto'] as int : 0;
@@ -218,6 +234,8 @@ class Crianza {
       ultimaSemanaMarca: ultSem,
       semanaAlta: semAlta,
       peldano: pel.clamp(1, 6),
+      nivelEntende: nivel('nivelEntende'),
+      nivelDi: nivel('nivelDi'),
       probaCompletada: comp,
       probaRespostas: List.unmodifiable(respRaw),
       cupo: cupo,
@@ -429,10 +447,30 @@ class CriancasStore extends ChangeNotifier {
           if (parsed.sesion > 0 ||
               parsed.palabras.isNotEmpty ||
               parsed.elegidas.isNotEmpty ||
+              parsed.apartadas.isNotEmpty ||
+              parsed.marcas.isNotEmpty ||
               parsed.hoxe != null) {
             _repeticion[porNeno.key.toString()] = parsed;
           }
         }
+      }
+      // O-20270101-1: lo que la familia marcó antes de que hubiera un solo
+      // sistema entra en él una vez, para que lo sabido deje de repetirse.
+      for (final e in _obs.entries) {
+        final gardado = rep is Map ? rep[e.key] : null;
+        if (gardado is Map && gardado.containsKey('marcas')) continue;
+        final mellor = <String, int>{};
+        for (final sem in e.value.values) {
+          for (final w in sem.entries) {
+            if (w.value > (mellor[w.key] ?? 0)) mellor[w.key] = w.value;
+          }
+        }
+        if (mellor.isEmpty) continue;
+        var perfil = repeticionDe(e.key);
+        for (final w in mellor.entries) {
+          perfil = perfil.conMarca(w.key, w.value);
+        }
+        _repeticion[e.key] = perfil;
       }
     }
     _cargado = true;
@@ -508,6 +546,7 @@ class CriancasStore extends ChangeNotifier {
     String id,
     HomeDailySessionPlan plan, {
     Map<String, bool> needsHelpByWordId = const {},
+    Map<String, bool> acertos = const {},
     Franxa franxa = Franxa.libre,
     Set<String>? completadas,
     DateTime? agora,
@@ -524,6 +563,7 @@ class CriancasStore extends ChangeNotifier {
           for (final e in needsHelpByWordId.entries)
             if (e.value) e.key,
         },
+        acertos: acertos,
         agora: agora,
       );
 
@@ -534,6 +574,7 @@ class CriancasStore extends ChangeNotifier {
     required Franxa franxa,
     required List<RetoDeFranxa> retos,
     bool needsHelp = false,
+    Map<String, bool> acertos = const {},
     DateTime? agora,
   }) =>
       _rexistrarFranxa(
@@ -549,6 +590,7 @@ class CriancasStore extends ChangeNotifier {
             for (final r in retos)
               if (r.canal != null) r.palabra.id,
         },
+        acertos: acertos,
         agora: agora,
       );
 
@@ -558,8 +600,11 @@ class CriancasStore extends ChangeNotifier {
     required Franxa franxa,
     required Map<String, Canal?> traballadas,
     Set<String> axuda = const {},
+    Map<String, bool> acertos = const {},
     DateTime? agora,
   }) async {
+    final hoxe = _soloDia(agora ?? DateTime.now());
+    final antes = repeticionDe(id);
     final resultado = PlanificadorFranxas.rexistrar(
       profile: repeticionDe(id),
       plan: plan,
@@ -567,8 +612,18 @@ class CriancasStore extends ChangeNotifier {
       franxa: franxa,
       traballadas: traballadas,
       axuda: axuda,
+      acertos: acertos,
     );
     _repeticion[id] = resultado.perfil;
+    for (final entry in plan.allEntries) {
+      _acompasarTarxeta(
+        id,
+        entry.word.en,
+        antes: antes.estadoDe(entry.word).masteryStage,
+        agora: resultado.perfil.estadoDe(entry.word),
+        dia: hoxe,
+      );
+    }
     // Mantiene sincronizado el contador de escuchas sin duplicar lógica.
     final esc = _escoitas.putIfAbsent(id, () => {});
     for (final entry in plan.allEntries) {
@@ -580,6 +635,58 @@ class CriancasStore extends ChangeNotifier {
     }
     await _gardar();
     return resultado.perfil;
+  }
+
+  /// O-20270101-1: un solo sistema. Lo que la sesión ya comprueba o ha
+  /// guardado no vuelve además en «Vuelven hoy»; si duda, vuelve.
+  void _acompasarTarxeta(
+    String id,
+    String palabra, {
+    required WordMasteryStage antes,
+    required WordImportanceProgress agora,
+    required DateTime dia,
+  }) {
+    final clave = claveRepaso(palabra);
+    final tarxeta = _repaso[id]?[clave];
+    if (tarxeta == null || antes == agora.masteryStage) return;
+    final dias = switch (agora.masteryStage) {
+      WordMasteryStage.checking => 30,
+      WordMasteryStage.mastered => 90,
+      _
+          when antes == WordMasteryStage.checking ||
+              antes == WordMasteryStage.mastered =>
+        0,
+      _ => null,
+    };
+    if (dias == null) return;
+    _repaso[id]![clave] = tarxeta.copyWith(
+      nextDueDate: DateTime(dia.year, dia.month, dia.day + dias),
+    );
+  }
+
+  /// O-20270101-1: lo que la familia decide de una palabra, a un toque.
+  EleccionPalabra eleccionDe(String id, String palabra) =>
+      repeticionDe(id).eleccionDe(palabra);
+
+  Future<void> elixir(
+    String id,
+    String palabra,
+    EleccionPalabra eleccion,
+  ) async {
+    _repeticion[id] = repeticionDe(id).conEleccion(palabra, eleccion);
+    await _gardar();
+  }
+
+  /// Lo que se ha visto de una palabra entra en el sistema de repetición.
+  void _marcar(String id, String palabra, Observacion o) {
+    _repeticion[id] = repeticionDe(id).conMarca(
+      palabra,
+      switch (o) {
+        Observacion.di => 2,
+        Observacion.entende => 1,
+        Observacion.aindaNon => 0,
+      },
+    );
   }
 
   /// O-20261218-1: la familia marca o desmarca una palabra como importante.
@@ -675,7 +782,7 @@ class CriancasStore extends ChangeNotifier {
     String? semanaAlta,
     bool? probaCompletada,
   }) async {
-    final comp = probaCompletada ?? (idade < 2 || curso == 'curso_0_2');
+    final comp = probaCompletada ?? false;
     final c = Crianza(
       id: _novoId(),
       nome: nome.trim(),
@@ -722,10 +829,24 @@ class CriancasStore extends ChangeNotifier {
     await _gardar();
   }
 
+  /// O-20270101-1: la familia vuelve a hacer el juego cuando quiere. Hasta que
+  /// lo acabe, todo sigue como estaba.
+  Future<void> repetirProba(String id) async {
+    final i = _criancas.indexWhere((c) => c.id == id);
+    if (i < 0) return;
+    _criancas[i] = _criancas[i].copyWith(
+      probaCompletada: false,
+      probaRespostas: const [],
+    );
+    await _gardar();
+  }
+
   /// Cierra la prueba de entrada, fija el peldaño de partida y siembra el repaso.
   Future<void> completarProba(
     String id, {
     required int peldano,
+    int? entende,
+    int? di,
     Map<String, Observacion> semente = const {},
     DateTime? agora,
   }) async {
@@ -734,12 +855,15 @@ class CriancasStore extends ChangeNotifier {
     final c = _criancas[i];
     _criancas[i] = c.copyWith(
       peldano: peldano.clamp(1, 6),
+      nivelEntende: entende,
+      nivelDi: di,
       probaCompletada: true,
       probaRespostas: const [],
     );
     final dia = _soloDia(agora ?? DateTime.now());
     final mapa = _repaso.putIfAbsent(id, () => {});
     for (final e in semente.entries) {
+      _marcar(id, e.key, e.value);
       if (e.value == Observacion.aindaNon) continue;
       final clave = claveRepaso(e.key);
       if (clave.isEmpty || mapa.containsKey(clave)) continue;
@@ -1060,6 +1184,7 @@ class CriancasStore extends ChangeNotifier {
       palabras[palabra] = o == Observacion.di ? 2 : 1;
     }
     _actualizarTarxeta(id, palabra, o, _soloDia(agora ?? DateTime.now()));
+    _marcar(id, palabra, o);
     _incrementarEscoita(id, palabra);
     _marcarSemana(id, semana);
     await _gardar();
@@ -1094,6 +1219,7 @@ class CriancasStore extends ChangeNotifier {
         mapa[pal] = o == Observacion.di ? 2 : 1;
       }
       _actualizarTarxeta(id, pal, o, dia);
+      _marcar(id, pal, o);
       _incrementarEscoita(id, pal);
       _marcarSemana(id, sem);
     }
@@ -1114,6 +1240,7 @@ class CriancasStore extends ChangeNotifier {
   }) async {
     final dia = _soloDia(agora ?? DateTime.now());
     _actualizarTarxeta(id, palabra, o, dia);
+    _marcar(id, palabra, o);
     _incrementarEscoita(id, palabra);
     if (semana != null) {
       final porSemana = _obs.putIfAbsent(id, () => {});
@@ -1172,7 +1299,11 @@ class CriancasStore extends ChangeNotifier {
     final mapa = _repaso[id];
     if (mapa == null || mapa.isEmpty) return const [];
     final hoxe = _soloDia(agora ?? DateTime.now());
-    final excl = {for (final w in excluir) claveRepaso(w)};
+    final excl = {
+      for (final w in excluir) claveRepaso(w),
+      // O-20270101-1: la familia ha dicho que no se repitan.
+      ...repeticionDe(id).apartadas,
+    };
     final lista = [
       for (final e in mapa.entries)
         if (!excl.contains(e.key) &&
