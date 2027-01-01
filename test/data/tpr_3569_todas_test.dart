@@ -72,6 +72,11 @@ void main() {
       contos['${h['cursoId']}.${h['mesNumero']}.${h['semanaSugerida']}'] = {
         for (final pg in h['paginas'] as List)
           for (final w in (pg['palabras'] as List?) ?? []) k(w as String),
+        // Los rehechos (O-20270101-2, «Si a todo» de Frank, 1/1/2027): el texto
+        // lleva las palabras que mueven la historia y las demás van en las
+        // misiones de ese mismo cuento.
+        for (final m in (h['misions'] as List?) ?? [])
+          for (final w in m['palabras'] as List) k(w as String),
       };
     }
     final leccions = lee('assets/content/leccions/leccions.json')['cursos'];

@@ -283,6 +283,24 @@
           "curriculum_order": 106
         },
         {
+          "id": "5_6.outubro.s1.sharp-eyed",
+          "en": "Sharp-eyed",
+          "gl": "De vista aguda",
+          "es": "De vista aguda",
+          "tprAction": {
+            "gl": "Mirar moi atento",
+            "es": "Mirar muy atento"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 33.05,
+          "nivel": "prioritaria",
+          "curriculum_order": 107,
+          "lamina": "pal_xesto_sharp_eyed"
+        },
+        {
           "id": "5_6.outubro.s1.aromatic",
           "en": "Aromatic",
           "gl": "Aromático",
@@ -297,7 +315,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 15.0,
           "nivel": "frecuente",
-          "curriculum_order": 107,
+          "curriculum_order": 108,
           "lamina": "pal_xesto_aromatic"
         },
         {
@@ -316,7 +334,7 @@
           "semantic_field": "everyday_world",
           "importancia": 15.0,
           "nivel": "frecuente",
-          "curriculum_order": 108
+          "curriculum_order": 109
         },
         {
           "id": "5_6.outubro.s1.identify",
@@ -333,7 +351,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 31.52,
           "nivel": "frecuente",
-          "curriculum_order": 109,
+          "curriculum_order": 110,
           "lamina": "pal_xesto_identify"
         },
         {
@@ -351,7 +369,7 @@
           "semantic_field": "body_care",
           "importancia": 31.38,
           "nivel": "frecuente",
-          "curriculum_order": 110,
+          "curriculum_order": 111,
           "lamina": "pal_xesto_listen_with_your_eyes_closed"
         },
         {
@@ -370,25 +388,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 21.48,
           "nivel": "frecuente",
-          "curriculum_order": 111
-        },
-        {
-          "id": "5_6.outubro.s1.sharp-eyed",
-          "en": "Sharp-eyed",
-          "gl": "De vista aguda",
-          "es": "De vista aguda",
-          "tprAction": {
-            "gl": "Mirar moi atento",
-            "es": "Mirar muy atento"
-          },
-          "category": "adjective",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 33.05,
-          "nivel": "frecuente",
-          "curriculum_order": 112,
-          "lamina": "pal_xesto_sharp_eyed"
+          "curriculum_order": 112
         },
         {
           "id": "5_6.outubro.s1.we-smell-with-our-nose-and-taste-with-our-tongue",

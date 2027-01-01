@@ -59,6 +59,10 @@ class CuentoPagina {
   final String lamina;
   final LocalizedString texto;
   final LocalizedString? preguntaImaxe;
+
+  /// La pregunta de hablar de esta página (O-20270101-2): `preguntaImaxe` se
+  /// contesta señalando; esta, explicando. Nula en los cuentos sin rehacer.
+  final LocalizedString? preguntaExplicar;
   final LocalizedString? guiaAtencion;
   final List<String> vocabularioClave;
 
@@ -84,6 +88,7 @@ class CuentoPagina {
     required this.lamina,
     required this.texto,
     this.preguntaImaxe,
+    this.preguntaExplicar,
     this.guiaAtencion,
     required this.vocabularioClave,
     this.vocabularioClaveEs = const [],
@@ -123,6 +128,11 @@ class CuentoPagina {
         ? LocalizedString.fromJson(rawPregunta)
         : null;
 
+    final rawExplicar = json['preguntaExplicar'];
+    final LocalizedString? explicar = rawExplicar is Map<String, dynamic>
+        ? LocalizedString.fromJson(rawExplicar)
+        : null;
+
     final rawGuia = json['guiaAtencion'] ?? json['guia_atencion'];
     final LocalizedString? guia = rawGuia is Map<String, dynamic>
         ? LocalizedString.fromJson(rawGuia)
@@ -138,6 +148,7 @@ class CuentoPagina {
         json['texto'] as Map<String, dynamic>? ?? const {},
       ),
       preguntaImaxe: pregunta,
+      preguntaExplicar: explicar,
       guiaAtencion: guia,
       vocabularioClave: List.unmodifiable(vocabList),
       vocabularioClaveEs: List.unmodifiable(_listaDeTexto(
@@ -152,6 +163,8 @@ class CuentoPagina {
         'lamina': lamina,
         'texto': texto.toJson(),
         if (preguntaImaxe != null) 'preguntaImaxe': preguntaImaxe!.toJson(),
+        if (preguntaExplicar != null)
+          'preguntaExplicar': preguntaExplicar!.toJson(),
         if (guiaAtencion != null) 'guiaAtencion': guiaAtencion!.toJson(),
         'vocabularioClave': vocabularioClave,
         'vocabularioClaveEs': vocabularioClaveEs,
@@ -168,6 +181,7 @@ class CuentoPagina {
           lamina == other.lamina &&
           texto == other.texto &&
           preguntaImaxe == other.preguntaImaxe &&
+          preguntaExplicar == other.preguntaExplicar &&
           guiaAtencion == other.guiaAtencion &&
           listEquals(vocabularioClave, other.vocabularioClave) &&
           listEquals(palabras, other.palabras);
@@ -179,6 +193,7 @@ class CuentoPagina {
         lamina,
         texto,
         preguntaImaxe,
+        preguntaExplicar,
         guiaAtencion,
         Object.hashAll(vocabularioClave),
         Object.hashAll(palabras),
@@ -186,6 +201,53 @@ class CuentoPagina {
 
   @override
   String toString() => 'CuentoPagina(p.$numero, lamina: $lamina)';
+}
+
+/// La misión de un día de la semana, atada a la historia (O-20270101-2): lo que
+/// hacen juntos y las palabras de la semana que se usan al hacerlo. El texto
+/// del cuento lleva solo las palabras que mueven la historia; las demás están
+/// todas aquí, y ninguna se queda fuera (R-3569).
+@immutable
+class MisionDoConto {
+  /// 2 (martes) a 5 (viernes). El lunes es la primera lectura.
+  final int dia;
+  final LocalizedString proposta;
+
+  /// Tal y como están en el curso TPR.
+  final List<String> palabras;
+
+  const MisionDoConto({
+    required this.dia,
+    required this.proposta,
+    required this.palabras,
+  });
+
+  factory MisionDoConto.fromJson(Map<String, dynamic> json) => MisionDoConto(
+        dia: (json['dia'] as num).toInt(),
+        proposta: LocalizedString.fromJson(
+            Map<String, dynamic>.from(json['proposta'] as Map)),
+        palabras: List.unmodifiable([
+          for (final p in json['palabras'] as List? ?? const [])
+            p.toString().trim(),
+        ]),
+      );
+
+  Map<String, dynamic> toJson() => {
+        'dia': dia,
+        'proposta': proposta.toJson(),
+        'palabras': palabras,
+      };
+
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is MisionDoConto &&
+          dia == other.dia &&
+          proposta == other.proposta &&
+          listEquals(palabras, other.palabras);
+
+  @override
+  int get hashCode => Object.hash(dia, proposta, Object.hashAll(palabras));
 }
 
 /// Comprehension question graduated by Bloom's cognitive taxonomy for early childhood.
@@ -303,6 +365,18 @@ class Cuento {
   final LocalizedString? centroInteres;
   final LocalizedString titulo;
   final LocalizedString sinopse;
+
+  /// Qué enseña, en una frase, para la persona adulta y antes de empezar.
+  /// Solo la llevan los cuentos rehechos (O-20270101-2).
+  final LocalizedString? ensina;
+
+  /// Las misiones de martes a viernes. Vacía en los cuentos sin rehacer.
+  final List<MisionDoConto> misions;
+
+  /// Cada palabra inglesa del cuento y de sus misiones tal y como está en el
+  /// curso TPR (significado, gesto y lámina). Hace falta porque algunas se
+  /// aprendieron otra semana y la de hoy no las trae.
+  final List<Map<String, dynamic>> dicionario;
   final int nivelLectura; // 1..5
   final String licenza;
   final String orixeOpenSource;
@@ -321,6 +395,9 @@ class Cuento {
     this.centroInteres,
     required this.titulo,
     required this.sinopse,
+    this.ensina,
+    this.misions = const [],
+    this.dicionario = const [],
     this.nivelLectura = 1,
     this.licenza = 'Creative Commons CC BY 4.0',
     this.orixeOpenSource = 'Patrimonio Galego Infantil',
@@ -411,6 +488,18 @@ class Cuento {
             json['descripcion'] as Map<String, dynamic>? ??
             const {},
       ),
+      ensina: json['ensina'] is Map
+          ? LocalizedString.fromJson(
+              Map<String, dynamic>.from(json['ensina'] as Map))
+          : null,
+      misions: List.unmodifiable([
+        for (final m in json['misions'] as List? ?? const [])
+          MisionDoConto.fromJson(Map<String, dynamic>.from(m as Map)),
+      ]),
+      dicionario: List.unmodifiable([
+        for (final p in json['dicionario'] as List? ?? const [])
+          Map<String, dynamic>.from(p as Map),
+      ]),
       nivelLectura: (json['nivelLectura'] as num?)?.toInt() ??
           (json['nivel_lectura'] as num?)?.toInt() ??
           1,
@@ -438,6 +527,10 @@ class Cuento {
         if (centroInteres != null) 'centroInteres': centroInteres!.toJson(),
         'titulo': titulo.toJson(),
         'sinopse': sinopse.toJson(),
+        if (ensina != null) 'ensina': ensina!.toJson(),
+        if (misions.isNotEmpty)
+          'misions': [for (final m in misions) m.toJson()],
+        if (dicionario.isNotEmpty) 'dicionario': dicionario,
         'nivelLectura': nivelLectura,
         'licenza': licenza,
         'orixeOpenSource': orixeOpenSource,
@@ -462,6 +555,9 @@ class Cuento {
           centroInteres == other.centroInteres &&
           titulo == other.titulo &&
           sinopse == other.sinopse &&
+          ensina == other.ensina &&
+          listEquals(misions, other.misions) &&
+          '$dicionario' == '${other.dicionario}' &&
           nivelLectura == other.nivelLectura &&
           licenza == other.licenza &&
           orixeOpenSource == other.orixeOpenSource &&
@@ -481,6 +577,8 @@ class Cuento {
         centroInteres,
         titulo,
         sinopse,
+        ensina,
+        Object.hashAll(misions),
         nivelLectura,
         licenza,
         orixeOpenSource,

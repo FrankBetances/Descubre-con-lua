@@ -99,7 +99,9 @@ def main() -> int:
             pt = f"{tag} p{p.get('numero')}"
             extra_map = novas.get((c['cursoId'], c['mesNumero'], c['semanaSugerida']), {}) if p.get('extra') else {}
             declaradas = p.get('palabras') or []
-            if not 1 <= len(declaradas) <= MAX_POR_PAXINA:
+            # El rehecho (O-20270101-2) puede tener páginas sin inglés: sus
+            # palabras las mide check_contos_refeitos.py.
+            if not (0 if c.get('ensina') else 1) <= len(declaradas) <= MAX_POR_PAXINA:
                 erros.append(f'{pt}: {len(declaradas)} palabras; van de 1 a {MAX_POR_PAXINA}')
             claves = [clave(d) for d in declaradas]
             for d, kd in zip(declaradas, claves):

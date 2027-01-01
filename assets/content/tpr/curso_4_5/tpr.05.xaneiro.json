@@ -26,7 +26,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 44.84,
+          "importancia": 44.76,
           "nivel": "prioritaria",
           "curriculum_order": 411
         },
@@ -44,7 +44,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
-          "importancia": 47.25,
+          "importancia": 46.62,
           "curriculum_order": 412,
           "lamina": "pal_cur_city"
         },
@@ -62,7 +62,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
-          "importancia": 19.61,
+          "importancia": 19.04,
           "curriculum_order": 413,
           "lamina": "pal_cur_building"
         },
@@ -80,7 +80,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
-          "importancia": 33.62,
+          "importancia": 32.36,
           "curriculum_order": 414,
           "lamina": "pal_library"
         },
@@ -98,27 +98,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "tpr_verb",
           "semantic_field": "daily_routines",
-          "importancia": 56.83,
+          "importancia": 57.01,
           "nivel": "prioritaria",
           "curriculum_order": 415
-        },
-        {
-          "id": "4_5.xaneiro.s1.find-the-way",
-          "en": "Find the way",
-          "gl": "Atopar o camiño",
-          "es": "Encontrar el camino",
-          "tprAction": {
-            "gl": "Mirar o mapa e sinalar",
-            "es": "Mirar el mapa y señalar"
-          },
-          "category": "verb",
-          "lamina": "pal_find_the_way",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 35.11,
-          "nivel": "prioritaria",
-          "curriculum_order": 416
         },
         {
           "id": "4_5.xaneiro.s1.go-straight-on",
@@ -134,9 +116,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 49.48,
+          "importancia": 48.14,
           "nivel": "prioritaria",
-          "curriculum_order": 417
+          "curriculum_order": 416
         },
         {
           "id": "4_5.xaneiro.s1.right-hand",
@@ -152,9 +134,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "body_care",
-          "importancia": 63.65,
+          "importancia": 62.31,
           "nivel": "prioritaria",
-          "curriculum_order": 418
+          "curriculum_order": 417
         },
         {
           "id": "4_5.xaneiro.s1.straight-on-then-right",
@@ -170,9 +152,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 41.04,
+          "importancia": 39.7,
           "nivel": "prioritaria",
-          "curriculum_order": 419
+          "curriculum_order": 418
         },
         {
           "id": "4_5.xaneiro.s1.street-sign",
@@ -187,28 +169,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 36.66,
+          "importancia": 38.26,
           "nivel": "prioritaria",
-          "curriculum_order": 420,
+          "curriculum_order": 419,
           "lamina": "pal_xesto_street_sign"
-        },
-        {
-          "id": "4_5.xaneiro.s1.town-hall",
-          "en": "Town hall",
-          "gl": "Concello",
-          "es": "Ayuntamiento",
-          "tprAction": {
-            "gl": "Facer unha torre coas mans",
-            "es": "Hacer una torre con las manos"
-          },
-          "category": "noun",
-          "lamina": "pal_town_hall",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 35.4,
-          "nivel": "prioritaria",
-          "curriculum_order": 421
         },
         {
           "id": "4_5.xaneiro.s1.town-square",
@@ -224,9 +188,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 53.47,
+          "importancia": 52.13,
           "nivel": "prioritaria",
-          "curriculum_order": 422
+          "curriculum_order": 420
         },
         {
           "id": "4_5.xaneiro.s1.turn-left",
@@ -242,9 +206,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 65.98,
+          "importancia": 67.03,
           "nivel": "prioritaria",
-          "curriculum_order": 423
+          "curriculum_order": 421
         },
         {
           "id": "4_5.xaneiro.s1.turn-left-at-the-square",
@@ -260,9 +224,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 35.72,
+          "importancia": 34.95,
           "nivel": "prioritaria",
-          "curriculum_order": 424
+          "curriculum_order": 422
         },
         {
           "id": "4_5.xaneiro.s1.turn-right",
@@ -278,9 +242,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 63.11,
+          "importancia": 61.77,
           "nivel": "prioritaria",
-          "curriculum_order": 425
+          "curriculum_order": 423
         },
         {
           "id": "2_3.xaneiro.s1.the-wheels-go-round",
@@ -296,9 +260,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 41.45,
+          "importancia": 40.11,
           "nivel": "prioritaria",
-          "curriculum_order": 426
+          "curriculum_order": 424
         },
         {
           "id": "3_4.xaneiro.s1.tie",
@@ -314,8 +278,44 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 38.04,
+          "importancia": 37.65,
           "nivel": "prioritaria",
+          "curriculum_order": 425
+        },
+        {
+          "id": "4_5.xaneiro.s1.find-the-way",
+          "en": "Find the way",
+          "gl": "Atopar o camiño",
+          "es": "Encontrar el camino",
+          "tprAction": {
+            "gl": "Mirar o mapa e sinalar",
+            "es": "Mirar el mapa y señalar"
+          },
+          "category": "verb",
+          "lamina": "pal_find_the_way",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 33.77,
+          "nivel": "frecuente",
+          "curriculum_order": 426
+        },
+        {
+          "id": "4_5.xaneiro.s1.town-hall",
+          "en": "Town hall",
+          "gl": "Concello",
+          "es": "Ayuntamiento",
+          "tprAction": {
+            "gl": "Facer unha torre coas mans",
+            "es": "Hacer una torre con las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_town_hall",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 34.06,
+          "nivel": "frecuente",
           "curriculum_order": 427
         },
         {
@@ -331,7 +331,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 34.47,
+          "importancia": 33.82,
           "nivel": "frecuente",
           "curriculum_order": 428,
           "lamina": "pal_first_heart_then_bandage"
@@ -350,7 +350,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 19.04,
+          "importancia": 18.42,
           "nivel": "frecuente",
           "curriculum_order": 429
         },
@@ -368,7 +368,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 19.04,
+          "importancia": 18.42,
           "nivel": "frecuente",
           "curriculum_order": 430
         },
@@ -386,7 +386,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 15.0,
+          "importancia": 13.74,
           "nivel": "frecuente",
           "curriculum_order": 431
         },
@@ -404,7 +404,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 30.07,
+          "importancia": 28.73,
           "nivel": "frecuente",
           "curriculum_order": 432
         },
@@ -422,7 +422,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 15.0,
+          "importancia": 13.74,
           "nivel": "frecuente",
           "curriculum_order": 433
         },
@@ -440,7 +440,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 20.62,
+          "importancia": 20.14,
           "nivel": "frecuente",
           "curriculum_order": 434
         },
@@ -458,7 +458,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 32.29,
+          "importancia": 31.03,
           "nivel": "frecuente",
           "curriculum_order": 435
         },
@@ -475,7 +475,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 21.48,
+          "importancia": 23.08,
           "nivel": "frecuente",
           "curriculum_order": 436,
           "lamina": "pal_xesto_we_found_it"
@@ -493,7 +493,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 30.23,
+          "importancia": 28.89,
           "nivel": "frecuente",
           "curriculum_order": 437,
           "lamina": "pal_xesto_where_are_we_on_the_map"
@@ -557,7 +557,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "spatial_logic",
-          "importancia": 58.83,
+          "importancia": 58.66,
           "nivel": "prioritaria",
           "curriculum_order": 440
         },

@@ -544,6 +544,12 @@ def main():
     conto_sem = {(h["cursoId"], int(h["mesNumero"]), int(h["semanaSugerida"])): h
                  for h in json.loads((C / "cuentos" / "historias_progresivas.json").read_text())
                  if h.get("semanaSugerida")}
+    # En los rehechos (O-20270101-2) el texto lleva solo las palabras que mueven
+    # la historia; las demás están en sus misiones y también son del cuento.
+    for h in conto_sem.values():
+        if h.get("misions"):
+            h["paginas"] = h["paginas"] + [
+                {"palabras": m["palabras"], "texto": m["proposta"]} for m in h["misions"]]
     contos = []
     for f in sorted((C / "biblioteca").glob("his_*.json")):
         contos += json.loads(f.read_text())

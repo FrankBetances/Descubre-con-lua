@@ -107,7 +107,7 @@ Pregunta: ¿qué sabe ahora Leo que antes no sabía?
 Página 6. Una niña mira la torre desde la puerta. Listen!, le dice Brais, con la mano en la oreja. Yo soy Brais y él es Leo. Name? Friend?
 Pregunta clave: ¿cómo va a saber Brais el nombre de la niña?
 
-Es una muestra para juzgar la idea. Falta la versión gallega, el dibujo y la voz, que llegan en la fase 1.
+Es una muestra para juzgar la idea. La versión gallega y los dibujos llegan en la fase 1. El cuento de la semana lo lee la persona adulta, así que su texto no lleva voz grabada.
 
 ### La semana con ese cuento
 
@@ -241,7 +241,7 @@ Los dibujos son la parte más larga, entre 1200 y 1300 con uno por página: se m
 
 Las familias pueden marcar de más: las dos comprobaciones lo corrigen solas.
 
-El peso va justo: el paquete de Android sale de unos 470 MB con un tope de 476. Las voces nuevas solo caben si salen las de los textos viejos, y los dibujos nuevos sumarían unos 4 MB, si pesan como los de la biblioteca.
+El peso va justo: el paquete de Android sale de unos 470 MB con un tope de 476. Los cuentos de la semana no suman voces, porque los lee la persona adulta y sus palabras inglesas ya están grabadas. Los de la biblioteca, el banco y los microcuentos sí: las suyas solo caben si salen las de los textos viejos. Los dibujos nuevos sumarían unos 4 MB, si pesan como los de la biblioteca.
 
 Qué se guardará de nuevo en el móvil: el momento de cada palabra, la elección de la familia y el punto de partida, con fechas en día y sin hora. Nada sale del aparato. La política de privacidad se actualiza en el mismo cambio.
 
@@ -289,3 +289,7 @@ Leonard y otros, 2024. Intervalos iguales o crecientes acaban parecidos. https:/
 De Diego Lázaro y otros, 2024. Recordar frente a solo escuchar. https://doi.org/10.1080/17549507.2024.2381465
 
 Piaget, Premack y Woodruff, y Wimmer y Perner se citan como autores clásicos de conocimiento general. Sus textos no se han consultado para este plan.
+
+## Coste medido en los primeros cinco cuentos
+
+Escribir los textos llevó unos 5 minutos de trabajo del obrero y dibujar las 32 láminas, con una vuelta de correcciones, unos 21: cerca de 5 minutos por cuento, sin contar la dirección ni las comprobaciones. Los 32 dibujos ocupan 629 KB. El juego de figuras (tools/contos_figuras.py) ya está hecho y sirve para los siguientes. Los cinco no necesitan voces nuevas.

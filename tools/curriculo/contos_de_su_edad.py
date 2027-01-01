@@ -154,7 +154,9 @@ def meter(p: dict, w: str, g: str, e: str, n: int, xesto: tuple | None = None) -
 def arreglar(contos, perm, semana):
     cambios = 0
     for c in contos:
-        if not c.get("semanaSugerida"):
+        # Los rehechos (O-20270101-2) están escritos a mano y sus palabras van
+        # en la historia y en las misiones: aquí solo se miden.
+        if not c.get("semanaSugerida") or c.get("ensina"):
             continue
         cur = c["cursoId"]
         ok = perm[cur]
@@ -248,10 +250,15 @@ def medir(contos, perm, semana):
                 for w in re.findall(r"“([^”]*)”", p["texto"][lang]):
                     if clave(w) not in ok:
                         fuera.append(f"{c['id']} p{p.get('numero')} {lang}: “{w}” no es de {c['cursoId']}")
+        for m in c.get("misions") or []:
+            for w in m["palabras"]:
+                if clave(w) not in ok | set(nov):
+                    fuera.append(f"{c['id']} misión {m['dia']}: «{w}» no es de {c['cursoId']}")
         fr = (c.get("tprOral") or {}).get("fraseEn", "")
         if fr and clave(fr) not in ok:
             fuera.append(f"{c['id']}: frase TPR «{fr}» no es de {c['cursoId']}")
         ten = {clave(w) for p in c["paginas"] for w in p.get("palabras") or []}
+        ten |= {clave(w) for m in c.get("misions") or [] for w in m["palabras"]}
         if c["cursoId"] == "curso_0_2":
             continue  # 0-2 no cambia sus listas
         for x in semana.get((c["cursoId"], c["mesNumero"], c["semanaSugerida"]), []):

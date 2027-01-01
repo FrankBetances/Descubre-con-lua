@@ -66,6 +66,9 @@ def unidad_de(rel: str, pila: list) -> str:
                     e = re.fullmatch(r"(\d_\d)\.(\w+)\.s\d", v)
                     if e and e.group(2) in MESES:
                         curso, mes = f"curso_{e.group(1)}", orden(MESES[e.group(2)])
+            # Un cuento de la semana dice su edad y su mes con estos nombres.
+            if isinstance(nodo.get("cursoId"), str) and isinstance(nodo.get("mesNumero"), int):
+                curso, mes = nodo["cursoId"], nodo["mesNumero"]
             if isinstance(nodo.get("curso"), str) and re.fullmatch(r"curso_\d_\d", nodo["curso"]):
                 curso = nodo["curso"]
             if isinstance(nodo.get("mes"), str) and nodo["mes"] in MESES:

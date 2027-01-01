@@ -12,6 +12,7 @@ import '../../../data/models/como_funciona_o_conto_model.dart';
 import '../../../data/models/cuento_model.dart';
 import '../../../data/models/ponte_ao_dia_model.dart';
 import '../../../data/models/tpr_curriculum_scheduler.dart';
+import '../widgets/misions_do_conto.dart';
 import '../widgets/palabras_do_conto.dart';
 import '../../calendario/widgets/palabras_do_dia.dart' show PalabraConXesto;
 
@@ -123,6 +124,12 @@ class _CuentoViewerScreenState extends State<CuentoViewerScreen> {
 
   late PonteAoDia? _ponte = widget.ponteAoDia;
   bool _retoAberto = false;
+
+  bool get _naUltima => _currentPageIndex >= widget.cuento.paginas.length - 1;
+
+  /// El cuento rehecho (O-20270101-2): dice qué enseña, pregunta en dos
+  /// alturas, lleva sus misiones y deja el reto y las preguntas para el final.
+  bool get _refeito => widget.cuento.ensina != null;
 
   @override
   void initState() {
@@ -242,6 +249,7 @@ class _CuentoViewerScreenState extends State<CuentoViewerScreen> {
       pasos: como.pasosPara(
         conPalabras: _palabras.levaPalabras,
         conDia: _palabras.plan != null,
+        conMisions: cuento.misions.isNotEmpty,
         conPregunta: cuento.paginas.any(
             (p) => (p.preguntaImaxe?.resolve(lang) ?? '').trim().isNotEmpty),
         conReto: cuento.tprOral != null,
@@ -373,11 +381,27 @@ class _CuentoViewerScreenState extends State<CuentoViewerScreen> {
                       _DeQueVai(
                         rotulo: _comoFunciona?.deQueVai.resolve(lang),
                         sinopse: cuento.sinopse.resolve(lang),
+                        rotuloEnsina: isGl ? 'Que ensina' : 'Qué enseña',
+                        ensina: cuento.ensina?.resolve(lang),
                       ),
                     if (_explicacion(lang) case final explicacion?) explicacion,
+                    // Abierto desde hoy, de martes a viernes: lo que toca.
+                    if (_currentPageIndex == 0 &&
+                        cuento.misions.any((m) => m.dia == widget.dia))
+                      MisionsDoConto(
+                        key: const ValueKey('mision_de_hoxe'),
+                        cuento: cuento,
+                        palabras: _palabras,
+                        language: lang,
+                        audioService: widget.audioService,
+                        soDia: widget.dia,
+                      ),
                     // Las palabras del día, dentro del cuento que se va a
-                    // leer: cuáles son y en qué página están.
-                    if (widget.semanaTpr != null && _palabras.levaPalabras)
+                    // leer: cuáles son y en qué página están. El rehecho lleva
+                    // pocas y cada página ya enseña las suyas.
+                    if (widget.semanaTpr != null &&
+                        _palabras.levaPalabras &&
+                        !_refeito)
                       CabeceiraPalabrasDoConto(
                         palabras: _palabras,
                         language: lang,
@@ -409,11 +433,15 @@ class _CuentoViewerScreenState extends State<CuentoViewerScreen> {
                             // Lámina ilustrada
                             if (paginaActual.lamina.trim().isNotEmpty)
                               LayoutBuilder(
-                                builder: (context, limites) => LaminaEscena(
-                                  clave: paginaActual.lamina.trim(),
-                                  ancho: limites.maxWidth.isFinite
-                                      ? limites.maxWidth
-                                      : MediaQuery.of(context).size.width,
+                                // Lo que el dibujo saca del marco se corta: no
+                                // pisa el texto.
+                                builder: (context, limites) => ClipRect(
+                                  child: LaminaEscena(
+                                    clave: paginaActual.lamina.trim(),
+                                    ancho: limites.maxWidth.isFinite
+                                        ? limites.maxWidth
+                                        : MediaQuery.of(context).size.width,
+                                  ),
                                 ),
                               ),
                             Padding(
@@ -535,9 +563,12 @@ class _CuentoViewerScreenState extends State<CuentoViewerScreen> {
                                                   CrossAxisAlignment.start,
                                               children: [
                                                 Text(
-                                                  isGl
+                                                  paginaActual.preguntaExplicar ==
+                                                          null
                                                       ? 'Pregunta para compartir:'
-                                                      : 'Pregunta para compartir:',
+                                                      : (isGl
+                                                          ? 'Para sinalar:'
+                                                          : 'Para señalar:'),
                                                   style: const TextStyle(
                                                     fontSize: 12,
                                                     fontWeight: FontWeight.bold,
@@ -554,6 +585,32 @@ class _CuentoViewerScreenState extends State<CuentoViewerScreen> {
                                                     fontWeight: FontWeight.w600,
                                                   ),
                                                 ),
+                                                if (paginaActual
+                                                        .preguntaExplicar
+                                                    case final p?) ...[
+                                                  const SizedBox(height: 10),
+                                                  const Text(
+                                                    'Para explicar:',
+                                                    style: TextStyle(
+                                                      fontSize: 12,
+                                                      fontWeight:
+                                                          FontWeight.bold,
+                                                      color: AppTheme.warning,
+                                                    ),
+                                                  ),
+                                                  const SizedBox(height: 2),
+                                                  Text(
+                                                    p.resolve(lang),
+                                                    key: const ValueKey(
+                                                        'pregunta_explicar'),
+                                                    style: const TextStyle(
+                                                      color: Color(0xFF2D3748),
+                                                      fontSize: 14,
+                                                      fontWeight:
+                                                          FontWeight.w600,
+                                                    ),
+                                                  ),
+                                                ],
                                                 // Tras la pregunta, la espera
                                                 // del cuento: vista y en
                                                 // silencio (M4.2).
@@ -592,8 +649,17 @@ class _CuentoViewerScreenState extends State<CuentoViewerScreen> {
 
                     const SizedBox(height: 16),
 
+                    // Rematada a historia, o que se fai con ela na semana.
+                    if (_refeito && _naUltima)
+                      MisionsDoConto(
+                        cuento: cuento,
+                        palabras: _palabras,
+                        language: lang,
+                        audioService: widget.audioService,
+                      ),
+
                     // Reto TPR Oral en Inglés
-                    if (cuento.tprOral != null)
+                    if (cuento.tprOral != null && (!_refeito || _naUltima))
                       Card(
                         color: const Color(0xFFEBF8FF),
                         shape: RoundedRectangleBorder(
@@ -664,7 +730,8 @@ class _CuentoViewerScreenState extends State<CuentoViewerScreen> {
                     const SizedBox(height: 12),
 
                     // Preguntas graduadas de comprensión (Taxonomía de Bloom)
-                    if (cuento.preguntasGraduadas.isNotEmpty) ...[
+                    if (cuento.preguntasGraduadas.isNotEmpty &&
+                        (!_refeito || _naUltima)) ...[
                       OutlinedButton.icon(
                         onPressed: () {
                           setState(() {
@@ -924,7 +991,16 @@ class _DeQueVai extends StatelessWidget {
   final String? rotulo;
   final String sinopse;
 
-  const _DeQueVai({required this.rotulo, required this.sinopse});
+  /// Que aprende a crianza, para a persoa adulta e antes de empezar.
+  final String rotuloEnsina;
+  final String? ensina;
+
+  const _DeQueVai({
+    required this.rotulo,
+    required this.sinopse,
+    required this.rotuloEnsina,
+    this.ensina,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -960,6 +1036,29 @@ class _DeQueVai extends StatelessWidget {
               color: AppTheme.textPrimary,
             ),
           ),
+          if (ensina case final que?) ...[
+            const SizedBox(height: 12),
+            Text(
+              rotuloEnsina.toUpperCase(),
+              style: TextStyle(
+                fontSize: 12,
+                fontWeight: FontWeight.w800,
+                letterSpacing: 0.8,
+                color: context.acento,
+              ),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              que,
+              key: const ValueKey('conto_que_ensina'),
+              style: const TextStyle(
+                fontSize: 15.5,
+                height: 1.4,
+                fontWeight: FontWeight.w700,
+                color: AppTheme.textPrimary,
+              ),
+            ),
+          ],
         ],
       ),
     );

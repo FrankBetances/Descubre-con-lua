@@ -1,5 +1,5 @@
 {
-  "_doc": "Como funciona o conto: a explicación breve que ve quen o abre por primeira vez, arriba da primeira páxina do visor, nas catro portas (Hoxe das familias, Explorar → Contos, Hoxe das docentes e o círculo do día no Modo Aula). Cada paso sae só se o conto ten iso: «cando» é sempre, conPalabras (leva palabras da semana), conDia (abriuse desde un día e hai palabras de hoxe), senDia (leva palabras pero abriuse sen día), conPregunta (algunha páxina trae pregunta) ou conReto (trae reto en inglés). Recolle tamén as pautas de lectura que antes ían nunha barra aparte. Describe o que fai o visor: se o visor cambia, cámbiase isto.",
+  "_doc": "Como funciona o conto: a explicación breve que ve quen o abre por primeira vez, arriba da primeira páxina do visor, nas catro portas (Hoxe das familias, Explorar → Contos, Hoxe das docentes e o círculo do día no Modo Aula). Cada paso sae só se o conto ten iso: «cando» é sempre, conPalabras (leva palabras da semana), conDia (abriuse desde un día e hai palabras de hoxe), senDia (leva palabras pero abriuse sen día), conPregunta (algunha páxina trae pregunta), conReto (trae reto en inglés) ou conMisions (conto refeito: o texto leva só as palabras que moven a historia e as demais van nas súas misións). Recolle tamén as pautas de lectura que antes ían nunha barra aparte. Describe o que fai o visor: se o visor cambia, cámbiase isto.",
   "titulo": {
     "gl": "Como funciona o conto",
     "es": "Cómo funciona el cuento"
@@ -49,6 +49,13 @@
       }
     },
     {
+      "cando": "conMisions",
+      "texto": {
+        "gl": "Cada páxina pregunta dúas cousas: unha para sinalar e outra para explicar. Se aínda non fala, abonda con sinalar. Ao final están as misións da semana, unha por día, co resto das palabras.",
+        "es": "Cada página pregunta dos cosas: una para señalar y otra para explicar. Si aún no habla, basta con señalar. Al final están las misiones de la semana, una por día, con el resto de las palabras."
+      }
+    },
+    {
       "cando": "conPregunta",
       "texto": {
         "gl": "Cada páxina trae unha pregunta para falar xuntos: faina e agarda a resposta.",
@@ -58,8 +65,8 @@
     {
       "cando": "conReto",
       "texto": {
-        "gl": "O reto en inglés, debaixo da páxina, faise co corpo e xuntos: ti tamén te moves. Se dá palabras de antes por sabidas, alí mesmo están, co seu xesto e a súa voz.",
-        "es": "El reto en inglés, debajo de la página, se hace con el cuerpo y juntos: tú también te mueves. Si da palabras de antes por sabidas, ahí mismo están, con su gesto y su voz."
+        "gl": "O reto en inglés, debaixo da última páxina, faise co corpo e xuntos: ti tamén te moves. Se dá palabras de antes por sabidas, alí mesmo están, co seu xesto e a súa voz.",
+        "es": "El reto en inglés, debajo de la última página, se hace con el cuerpo y juntos: tú también te mueves. Si da palabras de antes por sabidas, ahí mismo están, con su gesto y su voz."
       }
     }
   ]

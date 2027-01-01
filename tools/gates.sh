@@ -242,6 +242,12 @@ run_gate "written pronunciation comes from how each word sounds" python3 tools/f
 # en su página, y esto comprueba que siga siendo así.
 run_gate "every weekly story carries its week's 20 English words" \
   python3 tools/check_contos_palabras.py
+# O-20270101-2: quienes probaron los cuentos los oyeron como una lista de
+# palabras. El rehecho enseña una cosa, y esto lo mantiene así.
+run_gate "every rebuilt story teaches one thing (O-20270101-2)" \
+  python3 tools/check_contos_refeitos.py
+run_gate "the rebuilt-story gate catches every way of breaking one" \
+  python3 tools/check_contos_refeitos.py --autotest
 # Nace de otro: una criatura que llega nueva a 4-5 o 5-6 no puede seguir
 # órdenes hechas con palabras que el curso dio antes. Lo que cada orden da por
 # sabido sale del curso y de las asambleas, con la revisión a mano escrita en

@@ -71,7 +71,8 @@ void main() {
       }
 
       for (final p in c.paginas) {
-        expect(p.palabras.length, inInclusiveRange(1, 4),
+        // O refeito pode ter páxinas sen inglés (O-20270101-2).
+        expect(p.palabras.length, inInclusiveRange(c.ensina == null ? 1 : 0, 4),
             reason: '${c.id} p${p.numero}');
         for (final lang in [AppLanguage.gl, AppLanguage.es]) {
           final ingles = PalabrasNoConto.trozos(p.texto.resolve(lang))

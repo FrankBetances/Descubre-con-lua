@@ -7,7 +7,15 @@ import '../../core/localization/localized_string.dart';
 import '../loaders/content_asset_loader.dart';
 
 /// Cando sae un paso da explicación: só se o conto ten iso.
-enum CandoPaso { sempre, conPalabras, conDia, senDia, conPregunta, conReto }
+enum CandoPaso {
+  sempre,
+  conPalabras,
+  conDia,
+  senDia,
+  conPregunta,
+  conReto,
+  conMisions
+}
 
 @immutable
 class PasoDoConto {
@@ -43,16 +51,18 @@ class ComoFuncionaOConto {
     required bool conDia,
     required bool conPregunta,
     required bool conReto,
+    bool conMisions = false,
   }) =>
       [
         for (final p in pasos)
           if (switch (p.cando) {
             CandoPaso.sempre => true,
             CandoPaso.conPalabras => conPalabras,
-            CandoPaso.conDia => conPalabras && conDia,
-            CandoPaso.senDia => conPalabras && !conDia,
-            CandoPaso.conPregunta => conPregunta,
+            CandoPaso.conDia => conPalabras && conDia && !conMisions,
+            CandoPaso.senDia => conPalabras && !conDia && !conMisions,
+            CandoPaso.conPregunta => conPregunta && !conMisions,
             CandoPaso.conReto => conReto,
+            CandoPaso.conMisions => conMisions,
           })
             p.texto,
       ];

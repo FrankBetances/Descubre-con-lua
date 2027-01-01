@@ -1204,13 +1204,13 @@ Contesta a las seis preguntas del plan: el texto del cuento lleva solo las palab
 Fuente: docs/PLAN_CUENTOS_Y_NIVEL.md y docs/PLAN_CUENTOS_FICHAS.md; los cinco cuentos de la primera semana de enero en assets/content/cuentos/historias_progresivas.json (conto_017_s1, conto_057_s1, conto_097_s1, conto_137_s1 y conto_177_s1).
 
 Fase 1, los primeros cinco cuentos, uno por edad. Dónde se ve: Inicio, En casa, un niño de cada edad, Hoy, el cuento de la semana.
-- [ ] El plan está en la rama de trabajo · evidencia:
-- [ ] Los cinco cuentos están rehechos en gallego y castellano según el apartado 5 del plan: una sola enseñanza, las palabras de su ficha y nada después del final · evidencia:
-- [ ] Antes de empezar, la persona adulta lee qué enseña el cuento · evidencia:
-- [ ] Cada página lleva su propia pregunta, para señalar y para explicar · evidencia:
-- [ ] Cada página tiene un dibujo propio que cuenta lo que dice · evidencia:
-- [ ] Las demás palabras de esas cinco semanas siguen todas unidas a su cuento, en la misión de cada día, con el STEAM del mes el miércoles · evidencia:
-- [ ] Un control automático falla si en esos cuentos vuelve una frase de relleno, sobra inglés, se repite una pregunta o se queda una palabra sin sitio · evidencia:
+- [x] El plan está en la rama de trabajo · evidencia: docs/PLAN_CUENTOS_Y_NIVEL.md, en origin/claude/sharp-goldberg-rqb2qb desde el commit 7b1c5820d
+- [x] Los cinco cuentos están rehechos en gallego y castellano según el apartado 5 del plan: una sola enseñanza, las palabras de su ficha y nada después del final · evidencia: tools/check_contos_refeitos.py en verde y docs/capturas/conto-refeito-017-es.png a docs/capturas/conto-refeito-177-gl.png, página a página
+- [x] Antes de empezar, la persona adulta lee qué enseña el cuento · evidencia: test/features/cuentos/conto_refeito_test.dart, las cinco edades en gl y es y con letra doble; se ve en la primera página de cada captura docs/capturas/conto-refeito-*
+- [x] Cada página lleva su propia pregunta, para señalar y para explicar · evidencia: test/features/cuentos/conto_refeito_test.dart y tools/check_contos_refeitos.py, que falla si una pregunta se repite
+- [x] Cada página tiene un dibujo propio que cuenta lo que dice · evidencia: tools/draw_contos_refeitos.py, 32 láminas para 32 páginas, tools/check_laminas.py y docs/capturas/conto-refeito-*
+- [x] Las demás palabras de esas cinco semanas siguen todas unidas a su cuento, en la misión de cada día, con el STEAM del mes el miércoles · evidencia: tools/check_contos_refeitos.py, test/data/tpr_3569_todas_test.dart y docs/capturas/conto-refeito-097-misions-es.png
+- [x] Un control automático falla si en esos cuentos vuelve una frase de relleno, sobra inglés, se repite una pregunta o se queda una palabra sin sitio · evidencia: tools/check_contos_refeitos.py --autotest, que rompe un cuento de siete maneras y salta en todas, dentro de tools/gates.sh
 - [ ] Frank ve una captura de cada página, hecha en la app, y el coste medido de cada cuento · evidencia:
 
 ## O-20270101-1 · Cuentos que enseñan algo concreto, nivel propio de cada niño y la familia decide qué se repite

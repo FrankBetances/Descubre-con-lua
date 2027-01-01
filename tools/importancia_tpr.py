@@ -259,6 +259,10 @@ def _extraer_textos_en_json(obj) -> list[str]:
                 if isinstance(v, str) and v.strip():
                     textos.append(v)
         for k, v in obj.items():
+            # La ficha de significados de un cuento es un índice, no algo que
+            # el niño oiga: no cuenta como aparición.
+            if k == "dicionario":
+                continue
             if k in CLAVES_TEXTO_INGLES:
                 if isinstance(v, str) and v.strip():
                     textos.append(v)

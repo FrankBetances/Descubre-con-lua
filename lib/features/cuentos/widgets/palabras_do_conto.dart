@@ -37,6 +37,8 @@ class PalabrasNoConto {
 
   PalabrasNoConto({required this.cuento, this.semana, this.dia})
       : _porClave = {
+          for (final p in cuento.dicionario)
+            clave('${p['en']}'): TprWord.fromJson(p),
           for (final p in semana?.palabras ?? const <TprWord>[]) clave(p.en): p,
         };
 
@@ -111,14 +113,34 @@ class PalabrasNoConto {
     );
   }
 
+  /// Una palabra de la semana que no está en el texto sino en una misión.
+  TprWord palabraDaSemana(String en) =>
+      _porClave[clave(en)] ??
+      TprWord(
+        id: '',
+        en: en,
+        gl: '',
+        es: '',
+        tprAction: const LocalizedString(gl: '', es: ''),
+        category: '',
+      );
+
+  /// El cuento rehecho: su texto lleva solo las palabras que mueven la
+  /// historia y las demás van en sus misiones (O-20270101-2).
+  bool get refeito => cuento.ensina != null;
+
   /// Las palabras que se buscan en el cuento, cada una con la página (1..n)
   /// en que sale por primera vez: las de hoy si hay día, o las del cuento
   /// enriquecidas con el curso TPR si se abre desde la biblioteca.
   List<({TprWord palabra, int paxina})> conPaxina() {
-    final p = plan;
-    final buscadas = p == null
-        ? (semana?.palabras ?? const <TprWord>[])
-        : (p.eReto ? p.reviewWords : p.newWords);
+    // En el rehecho, las de la historia, en el orden en que salen, sea el día
+    // que sea: las del día están en su misión.
+    final p = refeito ? null : plan;
+    final buscadas = refeito
+        ? const <TprWord>[]
+        : p == null
+            ? (semana?.palabras ?? const <TprWord>[])
+            : (p.eReto ? p.reviewWords : p.newWords);
     final saida = <({TprWord palabra, int paxina})>[];
     final vistas = <String>{};
     for (final w in buscadas) {

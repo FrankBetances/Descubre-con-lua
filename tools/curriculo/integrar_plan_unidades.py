@@ -162,7 +162,7 @@ def main() -> int:
             if k(en) not in novas:
                 faltan.append(f"{curso} {mes}/{s}: «{en}» sin lección que la enseñe como nueva")
             h = contos.get((curso, MES_NUM.index(mes) + 1, s)) or {}
-            if not any(k(en) == k(w) for pg in h.get("paginas", []) for w in pg.get("palabras", [])):
+            if not any(k(en) == k(w) for pg in h.get("paginas", []) + h.get("misions", []) for w in pg.get("palabras", [])):
                 faltan.append(f"{curso} {mes}/{s}: «{en}» no sale en el cuento de su semana")
         for x in faltan:
             print(f"FALTA: {x}")

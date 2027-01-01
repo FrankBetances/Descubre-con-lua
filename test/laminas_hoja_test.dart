@@ -20,13 +20,15 @@ import 'package:descubre_con_lua/core/theme/app_theme.dart';
 ///
 /// Son DOS hojas, no una. Las del vocabulario son objetos cuadrados y las del
 /// cuento son escenas apaisadas: mezcladas en la misma rejilla no se puede
-/// juzgar ninguna de las dos.
+/// juzgar ninguna de las dos. Los dibujos por página de los cuentos rehechos
+/// (conto_017_s1_1…) se miran en su propia captura, dentro del cuento.
 List<String> _claves({required bool conto}) => Directory('assets/brand/laminas')
     .listSync()
     .whereType<File>()
     .map((f) => f.uri.pathSegments.last)
     .map((n) => n.replaceAll('.txt', '').replaceAll('.json', ''))
     .where((n) => n.startsWith('conto_') == conto)
+    .where((n) => !RegExp(r'^conto_\d+_s\d_\d+$').hasMatch(n))
     .toSet()
     .toList()
   ..sort();
