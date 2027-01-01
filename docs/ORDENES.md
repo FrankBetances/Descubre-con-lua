@@ -1196,6 +1196,19 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20270101-3 · El sí al estilo de los cuentos nuevos: los de 3 a 4 años y subir los cinco primeros
+Estado: abierta
+> (01/01/2027) «Ok continúa»
+
+Contesta a la pregunta con la que acababa el informe: si da por bueno el estilo para hacer los de 3 a 4 años y si se suben los cinco primeros cuentos a la rama de trabajo, saltando otra vez el freno de los defectos abiertos, sin tocar main ni lanzar builds. El permiso de subida vale para esos cinco cuentos y nada más.
+Fuente: docs/PLAN_CUENTOS_FICHAS.md (De 3 a 4 años) y, como modelo, conto_097_s1 en assets/content/cuentos/historias_progresivas.json.
+
+Dónde se ve: Inicio, En casa, un niño de 3 a 4 años, Hoy, el cuento de la semana.
+- [x] Los cinco primeros cuentos están en la rama claude/sharp-goldberg-rqb2qb, con la tanda completa de tests pasada antes · evidencia: assets/content/cuentos/historias_progresivas.json (conto_017_s1, conto_057_s1, conto_097_s1, conto_137_s1 y conto_177_s1); flutter test --exclude-tags capturas, pasado en una copia sin grabaciones y repetidos con ellas los ficheros que las necesitan, sin fallos; tools/check_contos_refeitos.py y tools/generadores_al_dia.sh en verde
+- [ ] Los 40 cuentos de la semana de 3 a 4 años están rehechos en gallego y castellano, con sus misiones y sus preguntas, y pasan tools/check_contos_refeitos.py · evidencia:
+- [ ] Cada página de esos 40 cuentos tiene su dibujo propio, mirado uno a uno · evidencia:
+- [ ] Frank ve capturas de la app de los 40 cuentos · evidencia:
+
 ## O-20270101-2 · El sí de Frank al plan de los cuentos, del nivel y de la repetición
 Estado: abierta
 > (01/01/2027) «Si a todo»

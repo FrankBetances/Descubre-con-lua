@@ -252,6 +252,15 @@ def _extraer_textos_en_json(obj) -> list[str]:
     if isinstance(obj, list):
         for el in obj:
             textos.extend(_extraer_textos_en_json(el))
+    elif isinstance(obj, dict) and "misions" in obj:
+        # Un cuento rehecho: sus palabras pesan lo mismo estén en el texto o en
+        # una misión (en gallego, en castellano y en la lista), y su ficha de
+        # significados no cuenta. Así rehacer un cuento no le quita
+        # importancia a ninguna palabra.
+        suyas = dict.fromkeys(
+            w for p in obj["paginas"] + obj["misions"] for w in p["palabras"]
+        )
+        textos.extend(w for w in suyas for _ in range(3))
     elif isinstance(obj, dict):
         if obj.get("lang") == "en":
             for k in ("text", "speech"):
@@ -259,10 +268,6 @@ def _extraer_textos_en_json(obj) -> list[str]:
                 if isinstance(v, str) and v.strip():
                     textos.append(v)
         for k, v in obj.items():
-            # La ficha de significados de un cuento es un índice, no algo que
-            # el niño oiga: no cuenta como aparición.
-            if k == "dicionario":
-                continue
             if k in CLAVES_TEXTO_INGLES:
                 if isinstance(v, str) and v.strip():
                     textos.append(v)

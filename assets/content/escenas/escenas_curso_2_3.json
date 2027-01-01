@@ -15532,7 +15532,7 @@
       "rain cloud",
       "rain jacket",
       "weather chart",
-      "thunder"
+      "pitter-patter"
      ],
      "conexiones": [
       {
@@ -15564,11 +15564,11 @@
        "gl": "A táboa do tempo ten un sol."
       },
       {
-       "de": "thunder",
+       "de": "pitter-patter",
        "tipo": "sonido",
-       "a": "cloud",
-       "es": "El trueno retumba en la nube.",
-       "gl": "O trono retumba na nube."
+       "a": "umbrella",
+       "es": "La lluvia repiquetea en el paraguas.",
+       "gl": "A choiva tamborila no paraugas."
       }
      ],
      "cadena": [
@@ -15603,7 +15603,7 @@
        ],
        "respuesta": "rain jacket",
        "opciones": [
-        "thunder",
+        "pitter-patter",
         "rain jacket",
         "weather chart"
        ]
@@ -15620,18 +15620,18 @@
        "respuesta": "weather chart",
        "opciones": [
         "weather chart",
-        "thunder",
+        "pitter-patter",
         "cloud"
        ]
       },
       {
        "tipo": "cuerpo",
-       "en": "Thunder booms in a cloud. Boom, boom!",
-       "es": "El trueno retumba en la nube. ¡Bum!",
-       "gl": "O trono retumba na nube. Bum!",
+       "en": "Rain can pitter-patter on your umbrella. Tap, tap!",
+       "es": "La lluvia repiquetea en el paraguas. ¡Toca así!",
+       "gl": "A choiva tamborila no paraugas. Toca así!",
        "palabras": [
-        "thunder",
-        "cloud"
+        "pitter-patter",
+        "umbrella"
        ]
       }
      ]
@@ -15639,25 +15639,25 @@
     {
      "dia": 3,
      "palabras": [
-      "pitter-patter",
       "pitter-pat",
+      "thunder",
       "dripping",
       "gloomy"
      ],
      "conexiones": [
-      {
-       "de": "pitter-patter",
-       "tipo": "sonido",
-       "a": "umbrella",
-       "es": "La lluvia repiquetea en el paraguas.",
-       "gl": "A choiva tamborila no paraugas."
-      },
       {
        "de": "pitter-pat",
        "tipo": "sonido",
        "a": "rain",
        "es": "Pim, pim, hace la lluvia.",
        "gl": "Pim, pim, fai a choiva."
+      },
+      {
+       "de": "thunder",
+       "tipo": "sonido",
+       "a": "cloud",
+       "es": "El trueno retumba en la nube.",
+       "gl": "O trono retumba na nube."
       },
       {
        "de": "dripping",
@@ -15677,22 +15677,22 @@
      "cadena": [
       {
        "tipo": "cuerpo",
-       "en": "Rain can pitter-patter on your umbrella. Tap, tap!",
-       "es": "La lluvia repiquetea en el paraguas. ¡Toca así!",
-       "gl": "A choiva tamborila no paraugas. Toca así!",
-       "palabras": [
-        "pitter-patter",
-        "umbrella"
-       ]
-      },
-      {
-       "tipo": "cuerpo",
        "en": "Pitter-pat goes the rain. Tap fingers!",
        "es": "Pim, pim, hace la lluvia. ¡Con los dedos!",
        "gl": "Pim, pim, fai a choiva. Cos dedos!",
        "palabras": [
         "pitter-pat",
         "rain"
+       ]
+      },
+      {
+       "tipo": "cuerpo",
+       "en": "Thunder booms in a cloud. Boom, boom!",
+       "es": "El trueno retumba en la nube. ¡Bum!",
+       "gl": "O trono retumba na nube. Bum!",
+       "palabras": [
+        "thunder",
+        "cloud"
        ]
       },
       {

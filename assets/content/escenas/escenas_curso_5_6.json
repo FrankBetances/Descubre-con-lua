@@ -6376,9 +6376,9 @@
       "sense of touch",
       "tune in",
       "sense of smell",
-      "sharp-eyed",
       "aromatic",
-      "hearing"
+      "hearing",
+      "identify"
      ],
      "conexiones": [
       {
@@ -6403,13 +6403,6 @@
        "gl": "O olfacto traballa no nariz."
       },
       {
-       "de": "sharp-eyed",
-       "tipo": "sensacion",
-       "a": "see",
-       "es": "Un niño de vista aguda ve un punto muy pequeño.",
-       "gl": "Un neno de vista aguda ve un punto moi pequeno."
-      },
-      {
        "de": "aromatic",
        "tipo": "sensacion",
        "a": "smell",
@@ -6422,6 +6415,13 @@
        "a": "hear",
        "es": "Con el oído oímos la lluvia en la ventana.",
        "gl": "Co oído oímos a chuvia na fiestra."
+      },
+      {
+       "de": "identify",
+       "tipo": "necesita",
+       "a": "taste",
+       "es": "Con los ojos cerrados identificamos una naranja por su sabor.",
+       "gl": "Cos ollos pechados identificamos unha laranxa polo sabor."
       }
      ],
      "cadena": [
@@ -6457,16 +6457,6 @@
       },
       {
        "tipo": "cuerpo",
-       "en": "A sharp-eyed child can see a tiny dot. Can you find a tiny thing?",
-       "es": "Un niño de vista aguda ve un punto muy pequeño. ¿Encuentras algo diminuto?",
-       "gl": "Un neno de vista aguda ve un punto moi pequeno. Atopas algo diminuto?",
-       "palabras": [
-        "sharp-eyed",
-        "see"
-       ]
-      },
-      {
-       "tipo": "cuerpo",
        "en": "A lemon is aromatic: you can smell it from far away. Which food smells nice?",
        "es": "El limón es aromático: se huele desde lejos. ¿Qué comida huele bien?",
        "gl": "O limón é aromático: cheira desde lonxe. Que comida cheira ben?",
@@ -6484,28 +6474,31 @@
         "hearing",
         "hear"
        ]
+      },
+      {
+       "tipo": "cuerpo",
+       "en": "With closed eyes, we identify an orange by its taste. Which fruit can you find?",
+       "es": "Con los ojos cerrados identificamos una naranja por su sabor. ¿Qué fruta encuentras?",
+       "gl": "Cos ollos pechados identificamos unha laranxa polo sabor. Que froita atopas?",
+       "palabras": [
+        "identify",
+        "taste"
+       ]
       }
      ]
     },
     {
      "dia": 4,
      "palabras": [
-      "identify",
       "listen with your eyes closed",
       "sensory",
+      "sharp-eyed",
       "we smell with our nose and taste with our tongue",
       "what's in the bag",
       "which sense do we use",
       "scissors"
      ],
      "conexiones": [
-      {
-       "de": "identify",
-       "tipo": "necesita",
-       "a": "taste",
-       "es": "Con los ojos cerrados identificamos una naranja por su sabor.",
-       "gl": "Cos ollos pechados identificamos unha laranxa polo sabor."
-      },
       {
        "de": "listen with your eyes closed",
        "tipo": "accion",
@@ -6519,6 +6512,13 @@
        "a": "notice",
        "es": "Un paseo sensorial ayuda a notar lo suave, áspero y frío.",
        "gl": "Un paseo sensorial axuda a notar o suave, áspero e frío."
+      },
+      {
+       "de": "sharp-eyed",
+       "tipo": "sensacion",
+       "a": "see",
+       "es": "Un niño de vista aguda ve un punto muy pequeño.",
+       "gl": "Un neno de vista aguda ve un punto moi pequeno."
       },
       {
        "de": "we smell with our nose and taste with our tongue",
@@ -6552,16 +6552,6 @@
      "cadena": [
       {
        "tipo": "cuerpo",
-       "en": "With closed eyes, we identify an orange by its taste. Which fruit can you find?",
-       "es": "Con los ojos cerrados identificamos una naranja por su sabor. ¿Qué fruta encuentras?",
-       "gl": "Cos ollos pechados identificamos unha laranxa polo sabor. Que froita atopas?",
-       "palabras": [
-        "identify",
-        "taste"
-       ]
-      },
-      {
-       "tipo": "cuerpo",
        "en": "Listen with your eyes closed and you hear more little things. What was that?",
        "es": "Cierra los ojos y escucha: oirás más cositas. ¿Qué ha sido eso?",
        "gl": "Pecha os ollos e escoita: oirás máis cousiñas. Que foi iso?",
@@ -6578,6 +6568,16 @@
        "palabras": [
         "sensory",
         "notice"
+       ]
+      },
+      {
+       "tipo": "cuerpo",
+       "en": "A sharp-eyed child can see a tiny dot. Can you find a tiny thing?",
+       "es": "Un niño de vista aguda ve un punto muy pequeño. ¿Encuentras algo diminuto?",
+       "gl": "Un neno de vista aguda ve un punto moi pequeno. Atopas algo diminuto?",
+       "palabras": [
+        "sharp-eyed",
+        "see"
        ]
       },
       {
@@ -24075,8 +24075,8 @@
       "very old",
       "visit",
       "what happened next",
-      "statue",
       "famous",
+      "statue",
       "the brush is between the cup and paper"
      ],
      "conexiones": [

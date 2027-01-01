@@ -26,7 +26,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 44.76,
+          "importancia": 44.84,
           "nivel": "prioritaria",
           "curriculum_order": 411
         },
@@ -44,7 +44,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
-          "importancia": 46.62,
+          "importancia": 47.25,
           "curriculum_order": 412,
           "lamina": "pal_cur_city"
         },
@@ -62,7 +62,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
-          "importancia": 19.04,
+          "importancia": 19.61,
           "curriculum_order": 413,
           "lamina": "pal_cur_building"
         },
@@ -80,7 +80,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
-          "importancia": 32.36,
+          "importancia": 33.62,
           "curriculum_order": 414,
           "lamina": "pal_library"
         },
@@ -98,189 +98,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "tpr_verb",
           "semantic_field": "daily_routines",
-          "importancia": 57.01,
+          "importancia": 56.83,
           "nivel": "prioritaria",
           "curriculum_order": 415
-        },
-        {
-          "id": "4_5.xaneiro.s1.go-straight-on",
-          "en": "Go straight on",
-          "gl": "Seguir recto",
-          "es": "Seguir recto",
-          "tprAction": {
-            "gl": "Camiñar recto sen xirar",
-            "es": "Caminar recto sin girar"
-          },
-          "category": "verb",
-          "lamina": "pal_go_straight_on",
-          "steam_pillar": "technology",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 48.14,
-          "nivel": "prioritaria",
-          "curriculum_order": 416
-        },
-        {
-          "id": "4_5.xaneiro.s1.right-hand",
-          "en": "Right-hand",
-          "gl": "Dereito",
-          "es": "Derecho",
-          "tprAction": {
-            "gl": "Levantar a man dereita",
-            "es": "Levantar la mano derecha"
-          },
-          "category": "adjective",
-          "lamina": "pal_right_hand",
-          "steam_pillar": "maths",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "body_care",
-          "importancia": 62.31,
-          "nivel": "prioritaria",
-          "curriculum_order": 417
-        },
-        {
-          "id": "4_5.xaneiro.s1.straight-on-then-right",
-          "en": "Straight on, then right",
-          "gl": "Recto e logo á dereita",
-          "es": "Recto y luego a la derecha",
-          "tprAction": {
-            "gl": "Camiñar recto e xirar",
-            "es": "Caminar recto y girar"
-          },
-          "category": "complex",
-          "lamina": "pal_straight_on_then_right",
-          "steam_pillar": "maths",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "spatial_logic",
-          "importancia": 39.7,
-          "nivel": "prioritaria",
-          "curriculum_order": 418
-        },
-        {
-          "id": "4_5.xaneiro.s1.street-sign",
-          "en": "Street sign",
-          "gl": "Placa da rúa",
-          "es": "Placa de la calle",
-          "tprAction": {
-            "gl": "Ler unha placa imaxinaria",
-            "es": "Leer una placa imaginaria"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 38.26,
-          "nivel": "prioritaria",
-          "curriculum_order": 419,
-          "lamina": "pal_xesto_street_sign"
-        },
-        {
-          "id": "4_5.xaneiro.s1.town-square",
-          "en": "Town square",
-          "gl": "Praza",
-          "es": "Plaza",
-          "tprAction": {
-            "gl": "Debuxar unha praza no chan",
-            "es": "Dibujar una plaza en el suelo"
-          },
-          "category": "noun",
-          "lamina": "pal_town_square",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "numbers_measure",
-          "importancia": 52.13,
-          "nivel": "prioritaria",
-          "curriculum_order": 420
-        },
-        {
-          "id": "4_5.xaneiro.s1.turn-left",
-          "en": "Turn left",
-          "gl": "Xirar á esquerda",
-          "es": "Girar a la izquierda",
-          "tprAction": {
-            "gl": "Xirar cara á esquerda",
-            "es": "Girar hacia la izquierda"
-          },
-          "category": "verb",
-          "lamina": "pal_turn_left",
-          "steam_pillar": "technology",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 67.03,
-          "nivel": "prioritaria",
-          "curriculum_order": 421
-        },
-        {
-          "id": "4_5.xaneiro.s1.turn-left-at-the-square",
-          "en": "Turn left at the square",
-          "gl": "Xira á esquerda na praza",
-          "es": "Gira a la izquierda en la plaza",
-          "tprAction": {
-            "gl": "Camiñar e xirar á esquerda",
-            "es": "Caminar y girar a la izquierda"
-          },
-          "category": "complex",
-          "lamina": "pal_turn_left_at_the_square",
-          "steam_pillar": "maths",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "spatial_logic",
-          "importancia": 34.95,
-          "nivel": "prioritaria",
-          "curriculum_order": 422
-        },
-        {
-          "id": "4_5.xaneiro.s1.turn-right",
-          "en": "Turn right",
-          "gl": "Xirar á dereita",
-          "es": "Girar a la derecha",
-          "tprAction": {
-            "gl": "Xirar cara á dereita",
-            "es": "Girar hacia la derecha"
-          },
-          "category": "verb",
-          "lamina": "pal_turn_right",
-          "steam_pillar": "technology",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 61.77,
-          "nivel": "prioritaria",
-          "curriculum_order": 423
-        },
-        {
-          "id": "2_3.xaneiro.s1.the-wheels-go-round",
-          "en": "The wheels go round",
-          "gl": "As rodas xiran",
-          "es": "Las ruedas giran",
-          "tprAction": {
-            "gl": "Xirar os brazos coma rodas",
-            "es": "Girar los brazos como ruedas"
-          },
-          "category": "phrase",
-          "lamina": "pal_the_wheels_go_round",
-          "steam_pillar": "maths",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 40.11,
-          "nivel": "prioritaria",
-          "curriculum_order": 424
-        },
-        {
-          "id": "3_4.xaneiro.s1.tie",
-          "en": "Tie",
-          "gl": "Atar",
-          "es": "Atar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Facer un lazo cos dedos coma nos cordóns",
-            "es": "Hacer un lazo con los dedos como en los cordones"
-          },
-          "lamina": "pal_tie",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 37.65,
-          "nivel": "prioritaria",
-          "curriculum_order": 425
         },
         {
           "id": "4_5.xaneiro.s1.find-the-way",
@@ -296,9 +116,81 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 33.77,
-          "nivel": "frecuente",
-          "curriculum_order": 426
+          "importancia": 35.11,
+          "nivel": "prioritaria",
+          "curriculum_order": 416
+        },
+        {
+          "id": "4_5.xaneiro.s1.go-straight-on",
+          "en": "Go straight on",
+          "gl": "Seguir recto",
+          "es": "Seguir recto",
+          "tprAction": {
+            "gl": "Camiñar recto sen xirar",
+            "es": "Caminar recto sin girar"
+          },
+          "category": "verb",
+          "lamina": "pal_go_straight_on",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 49.48,
+          "nivel": "prioritaria",
+          "curriculum_order": 417
+        },
+        {
+          "id": "4_5.xaneiro.s1.right-hand",
+          "en": "Right-hand",
+          "gl": "Dereito",
+          "es": "Derecho",
+          "tprAction": {
+            "gl": "Levantar a man dereita",
+            "es": "Levantar la mano derecha"
+          },
+          "category": "adjective",
+          "lamina": "pal_right_hand",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "body_care",
+          "importancia": 63.65,
+          "nivel": "prioritaria",
+          "curriculum_order": 418
+        },
+        {
+          "id": "4_5.xaneiro.s1.straight-on-then-right",
+          "en": "Straight on, then right",
+          "gl": "Recto e logo á dereita",
+          "es": "Recto y luego a la derecha",
+          "tprAction": {
+            "gl": "Camiñar recto e xirar",
+            "es": "Caminar recto y girar"
+          },
+          "category": "complex",
+          "lamina": "pal_straight_on_then_right",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 41.04,
+          "nivel": "prioritaria",
+          "curriculum_order": 419
+        },
+        {
+          "id": "4_5.xaneiro.s1.street-sign",
+          "en": "Street sign",
+          "gl": "Placa da rúa",
+          "es": "Placa de la calle",
+          "tprAction": {
+            "gl": "Ler unha placa imaxinaria",
+            "es": "Leer una placa imaginaria"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 36.66,
+          "nivel": "prioritaria",
+          "curriculum_order": 420,
+          "lamina": "pal_xesto_street_sign"
         },
         {
           "id": "4_5.xaneiro.s1.town-hall",
@@ -314,8 +206,116 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
-          "importancia": 34.06,
-          "nivel": "frecuente",
+          "importancia": 35.4,
+          "nivel": "prioritaria",
+          "curriculum_order": 421
+        },
+        {
+          "id": "4_5.xaneiro.s1.town-square",
+          "en": "Town square",
+          "gl": "Praza",
+          "es": "Plaza",
+          "tprAction": {
+            "gl": "Debuxar unha praza no chan",
+            "es": "Dibujar una plaza en el suelo"
+          },
+          "category": "noun",
+          "lamina": "pal_town_square",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 53.47,
+          "nivel": "prioritaria",
+          "curriculum_order": 422
+        },
+        {
+          "id": "4_5.xaneiro.s1.turn-left",
+          "en": "Turn left",
+          "gl": "Xirar á esquerda",
+          "es": "Girar a la izquierda",
+          "tprAction": {
+            "gl": "Xirar cara á esquerda",
+            "es": "Girar hacia la izquierda"
+          },
+          "category": "verb",
+          "lamina": "pal_turn_left",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 65.98,
+          "nivel": "prioritaria",
+          "curriculum_order": 423
+        },
+        {
+          "id": "4_5.xaneiro.s1.turn-left-at-the-square",
+          "en": "Turn left at the square",
+          "gl": "Xira á esquerda na praza",
+          "es": "Gira a la izquierda en la plaza",
+          "tprAction": {
+            "gl": "Camiñar e xirar á esquerda",
+            "es": "Caminar y girar a la izquierda"
+          },
+          "category": "complex",
+          "lamina": "pal_turn_left_at_the_square",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 35.72,
+          "nivel": "prioritaria",
+          "curriculum_order": 424
+        },
+        {
+          "id": "4_5.xaneiro.s1.turn-right",
+          "en": "Turn right",
+          "gl": "Xirar á dereita",
+          "es": "Girar a la derecha",
+          "tprAction": {
+            "gl": "Xirar cara á dereita",
+            "es": "Girar hacia la derecha"
+          },
+          "category": "verb",
+          "lamina": "pal_turn_right",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 63.11,
+          "nivel": "prioritaria",
+          "curriculum_order": 425
+        },
+        {
+          "id": "2_3.xaneiro.s1.the-wheels-go-round",
+          "en": "The wheels go round",
+          "gl": "As rodas xiran",
+          "es": "Las ruedas giran",
+          "tprAction": {
+            "gl": "Xirar os brazos coma rodas",
+            "es": "Girar los brazos como ruedas"
+          },
+          "category": "phrase",
+          "lamina": "pal_the_wheels_go_round",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 41.45,
+          "nivel": "prioritaria",
+          "curriculum_order": 426
+        },
+        {
+          "id": "3_4.xaneiro.s1.tie",
+          "en": "Tie",
+          "gl": "Atar",
+          "es": "Atar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Facer un lazo cos dedos coma nos cordóns",
+            "es": "Hacer un lazo con los dedos como en los cordones"
+          },
+          "lamina": "pal_tie",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 38.04,
+          "nivel": "prioritaria",
           "curriculum_order": 427
         },
         {
@@ -331,7 +331,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 33.82,
+          "importancia": 34.47,
           "nivel": "frecuente",
           "curriculum_order": 428,
           "lamina": "pal_first_heart_then_bandage"
@@ -350,7 +350,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 18.42,
+          "importancia": 19.04,
           "nivel": "frecuente",
           "curriculum_order": 429
         },
@@ -368,7 +368,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 18.42,
+          "importancia": 19.04,
           "nivel": "frecuente",
           "curriculum_order": 430
         },
@@ -386,7 +386,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 13.74,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 431
         },
@@ -404,7 +404,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 28.73,
+          "importancia": 30.07,
           "nivel": "frecuente",
           "curriculum_order": 432
         },
@@ -422,7 +422,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 13.74,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 433
         },
@@ -440,7 +440,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 20.14,
+          "importancia": 20.62,
           "nivel": "frecuente",
           "curriculum_order": 434
         },
@@ -458,7 +458,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 31.03,
+          "importancia": 32.29,
           "nivel": "frecuente",
           "curriculum_order": 435
         },
@@ -475,7 +475,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 23.08,
+          "importancia": 21.48,
           "nivel": "frecuente",
           "curriculum_order": 436,
           "lamina": "pal_xesto_we_found_it"
@@ -493,7 +493,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 28.89,
+          "importancia": 30.23,
           "nivel": "frecuente",
           "curriculum_order": 437,
           "lamina": "pal_xesto_where_are_we_on_the_map"
@@ -557,7 +557,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "spatial_logic",
-          "importancia": 58.66,
+          "importancia": 58.83,
           "nivel": "prioritaria",
           "curriculum_order": 440
         },

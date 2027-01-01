@@ -25291,7 +25291,7 @@
       "building",
       "library",
       "button",
-      "go straight on"
+      "find the way"
      ],
      "conexiones": [
       {
@@ -25302,11 +25302,11 @@
        "gl": "Se vai frío, toca abotoar o abrigo antes de saír."
       },
       {
-       "de": "go straight on",
-       "tipo": "accion",
-       "a": "street",
-       "es": "En esta calle larga toca seguir recto.",
-       "gl": "Nesta rúa longa toca seguir recto."
+       "de": "find the way",
+       "tipo": "necesita",
+       "a": "map",
+       "es": "Un mapa nos ayuda a encontrar el camino al parque.",
+       "gl": "Un mapa axúdanos a atopar o camiño ao parque."
       }
      ],
      "cadena": [
@@ -25322,12 +25322,12 @@
       },
       {
        "tipo": "cuerpo",
-       "en": "On this long street we go straight on. Can you walk in a line?",
-       "es": "En esta calle larga toca seguir recto. ¿Caminas sin torcer?",
-       "gl": "Nesta rúa longa toca seguir recto. Camiñas sen torcer?",
+       "en": "A map helps us find the way to the park. Where do we go first?",
+       "es": "Un mapa nos ayuda a encontrar el camino al parque. ¿Por dónde empezamos?",
+       "gl": "Un mapa axúdanos a atopar o camiño ao parque. Por onde empezamos?",
        "palabras": [
-        "go straight on",
-        "street"
+        "find the way",
+        "map"
        ]
       }
      ]
@@ -25335,15 +25335,22 @@
     {
      "dia": 2,
      "palabras": [
+      "go straight on",
       "right-hand",
       "straight on, then right",
       "street sign",
+      "town hall",
       "town square",
-      "turn left",
-      "turn left at the square",
-      "turn right"
+      "turn left"
      ],
      "conexiones": [
+      {
+       "de": "go straight on",
+       "tipo": "accion",
+       "a": "street",
+       "es": "En esta calle larga toca seguir recto.",
+       "gl": "Nesta rúa longa toca seguir recto."
+      },
       {
        "de": "right-hand",
        "tipo": "lugar",
@@ -25366,28 +25373,31 @@
        "gl": "A placa da rúa di como se chama a rúa."
       },
       {
+       "de": "town hall",
+       "tipo": "tipo",
+       "a": "building",
+       "es": "El ayuntamiento es un edificio grande con bandera.",
+       "gl": "O concello é un edificio grande con bandeira."
+      },
+      {
        "de": "town square",
        "tipo": "lugar",
        "a": "library",
        "es": "La biblioteca está junto a la plaza donde quedamos.",
        "gl": "A biblioteca está a carón da praza onde quedamos."
-      },
-      {
-       "de": "turn left at the square",
-       "tipo": "lugar",
-       "a": "map",
-       "es": "En el mapa leemos: gira a la izquierda en la plaza.",
-       "gl": "No mapa lemos: xira á esquerda na praza."
-      },
-      {
-       "de": "turn right",
-       "tipo": "accion",
-       "a": "car",
-       "es": "Tu coche tiene que girar a la derecha para llegar al colegio.",
-       "gl": "O teu coche ten que xirar á dereita para chegar á escola."
       }
      ],
      "cadena": [
+      {
+       "tipo": "cuerpo",
+       "en": "On this long street we go straight on. Can you walk in a line?",
+       "es": "En esta calle larga toca seguir recto. ¿Caminas sin torcer?",
+       "gl": "Nesta rúa longa toca seguir recto. Camiñas sen torcer?",
+       "palabras": [
+        "go straight on",
+        "street"
+       ]
+      },
       {
        "tipo": "cuerpo",
        "en": "The tall building is on the right-hand side. Which is your right hand?",
@@ -25419,9 +25429,25 @@
        ],
        "respuesta": "street sign",
        "opciones": [
-        "turn left",
         "street sign",
+        "town hall",
         "town square"
+       ]
+      },
+      {
+       "tipo": "toca",
+       "en": "The town hall is a big building with a flag. Touch the town hall.",
+       "es": "El ayuntamiento es un edificio grande con bandera. Toca el ayuntamiento.",
+       "gl": "O concello é un edificio grande con bandeira. Toca o concello.",
+       "palabras": [
+        "town hall",
+        "building"
+       ],
+       "respuesta": "town hall",
+       "opciones": [
+        "town square",
+        "turn left",
+        "town hall"
        ]
       },
       {
@@ -25435,29 +25461,9 @@
        ],
        "respuesta": "town square",
        "opciones": [
+        "map",
         "town square",
-        "turn left",
-        "turn left at the square"
-       ]
-      },
-      {
-       "tipo": "cuerpo",
-       "en": "On the map we read: turn left at the square. Which way is left?",
-       "es": "En el mapa leemos: gira a la izquierda en la plaza. ¿Por dónde?",
-       "gl": "No mapa lemos: xira á esquerda na praza. Por onde?",
-       "palabras": [
-        "turn left at the square",
-        "map"
-       ]
-      },
-      {
-       "tipo": "cuerpo",
-       "en": "Your toy car has to turn right to find the school. Can you drive it?",
-       "es": "Tu coche tiene que girar a la derecha para llegar al colegio. ¿Lo conduces?",
-       "gl": "O teu coche ten que xirar á dereita para chegar á escola. Conducelo?",
-       "palabras": [
-        "turn right",
-        "car"
+        "turn left"
        ]
       }
      ]
@@ -25465,15 +25471,29 @@
     {
      "dia": 3,
      "palabras": [
+      "turn left at the square",
+      "turn right",
       "the wheels go round",
       "tie",
-      "find the way",
-      "town hall",
       "first the heart, then the bandage",
       "crowded",
       "striped"
      ],
      "conexiones": [
+      {
+       "de": "turn left at the square",
+       "tipo": "lugar",
+       "a": "map",
+       "es": "En el mapa leemos: gira a la izquierda en la plaza.",
+       "gl": "No mapa lemos: xira á esquerda na praza."
+      },
+      {
+       "de": "turn right",
+       "tipo": "accion",
+       "a": "car",
+       "es": "Tu coche tiene que girar a la derecha para llegar al colegio.",
+       "gl": "O teu coche ten que xirar á dereita para chegar á escola."
+      },
       {
        "de": "the wheels go round",
        "tipo": "partes",
@@ -25487,20 +25507,6 @@
        "a": "hat",
        "es": "Toca atar las cintas del gorro para que no vuele.",
        "gl": "Toca atar as cintas do gorro para que non voe."
-      },
-      {
-       "de": "find the way",
-       "tipo": "necesita",
-       "a": "map",
-       "es": "Un mapa nos ayuda a encontrar el camino al parque.",
-       "gl": "Un mapa axúdanos a atopar o camiño ao parque."
-      },
-      {
-       "de": "town hall",
-       "tipo": "tipo",
-       "a": "building",
-       "es": "El ayuntamiento es un edificio grande con bandera.",
-       "gl": "O concello é un edificio grande con bandeira."
       },
       {
        "de": "first the heart, then the bandage",
@@ -25520,6 +25526,26 @@
      "cadena": [
       {
        "tipo": "cuerpo",
+       "en": "On the map we read: turn left at the square. Which way is left?",
+       "es": "En el mapa leemos: gira a la izquierda en la plaza. ¿Por dónde?",
+       "gl": "No mapa lemos: xira á esquerda na praza. Por onde?",
+       "palabras": [
+        "turn left at the square",
+        "map"
+       ]
+      },
+      {
+       "tipo": "cuerpo",
+       "en": "Your toy car has to turn right to find the school. Can you drive it?",
+       "es": "Tu coche tiene que girar a la derecha para llegar al colegio. ¿Lo conduces?",
+       "gl": "O teu coche ten que xirar á dereita para chegar á escola. Conducelo?",
+       "palabras": [
+        "turn right",
+        "car"
+       ]
+      },
+      {
+       "tipo": "cuerpo",
        "en": "The wheels go round and the car moves. Can your arms go round too?",
        "es": "Las ruedas giran y el coche avanza. ¿Giras tú los brazos?",
        "gl": "As rodas xiran e o coche avanza. Xiras ti os brazos?",
@@ -25536,32 +25562,6 @@
        "palabras": [
         "tie",
         "hat"
-       ]
-      },
-      {
-       "tipo": "cuerpo",
-       "en": "A map helps us find the way to the park. Where do we go first?",
-       "es": "Un mapa nos ayuda a encontrar el camino al parque. ¿Por dónde empezamos?",
-       "gl": "Un mapa axúdanos a atopar o camiño ao parque. Por onde empezamos?",
-       "palabras": [
-        "find the way",
-        "map"
-       ]
-      },
-      {
-       "tipo": "toca",
-       "en": "The town hall is a big building with a flag. Touch the town hall.",
-       "es": "El ayuntamiento es un edificio grande con bandera. Toca el ayuntamiento.",
-       "gl": "O concello é un edificio grande con bandeira. Toca o concello.",
-       "palabras": [
-        "town hall",
-        "building"
-       ],
-       "respuesta": "town hall",
-       "opciones": [
-        "town hall",
-        "first the heart, then the bandage",
-        "crowded"
        ]
       },
       {
