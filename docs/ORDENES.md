@@ -1196,6 +1196,27 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20270101-1 · Cuentos que enseñan algo concreto, nivel propio de cada niño y la familia decide qué se repite
+
+Estado: abierta
+> (01/01/2027) «Actúa en modo orquestador opus dirige y controla, sonnet trabaja, necesito analizar y mejorar cada uno de los cuentos, necesito que incorpores y los diseñes centrado en la capacidad cognitiva utilizando el esquema de teoría de la mente de Piaget y las distintas etapas del neurodesarrollo y capacidad de aprendizaje, las personas que han probado los cuentos consideran que no tienen sentido, que son una serie de palabras que pierden sentido, y eso no puede ser así cada cuento debe ayudar a enseñar algo concreto al niño, por otro lado debemos mejorar el sistema para determinar el nivel del niño, porque cada niño arranca en un nivel distinto, y no va necesitar la misma repiticiones , si ya sabe algo o lo asimila rápido podemos pasar a otra que merezca la pena aprender, también algún sistema que permita decidir al padre qué palabra entran a repetirse y cuáles no se repiten, primero generar un plan, cuando termines el plan avísame»
+
+Primero el plan, y nada de código ni de contenido hasta que Frank lo vea. El plan es docs/PLAN_CUENTOS_Y_NIVEL.md.
+Fuente: assets/content/cuentos/historias_progresivas.json y banco100_cuentos.json, assets/content/biblioteca/, assets/content/unidades_mes/ (los cuentos de hoy); tools/curriculo/contos_de_su_edad.py (lo que metió las palabras); lib/core/curriculum/tpr_importance_repetition_engine.dart, lib/features/criancas/criancas_store.dart, proba_entrada.dart y axuste_semanal.dart (nivel y repetición); los artículos de PubMed citados en el plan.
+
+Fase 0, el plan:
+- [x] El plan dice, con medidas que se pueden repetir, por qué los cuentos no se entienden y por qué hoy el nivel no cambia las repeticiones · evidencia: docs/PLAN_CUENTOS_Y_NIVEL.md, apartados 3, 7 y 8; las medidas salen de tools/medir_cuentos.py
+- [x] Cada uno de los 200 cuentos de la semana tiene su ficha: qué enseña, con qué etapa encaja, qué problema cuenta y qué palabras mueven la historia · evidencia: docs/PLAN_CUENTOS_FICHAS.md, los 200 de la semana y, además, los otros 243 con qué enseñan y qué necesitan
+- [x] El plan tiene fases, qué verá Frank en cada una y por qué camino, y las decisiones que solo puede tomar él · evidencia: docs/PLAN_CUENTOS_Y_NIVEL.md, apartados 10 y 12
+
+Fases 1 a 5, después del sí de Frank al plan:
+- [ ] Inicio, En casa, Hoy, el cuento de la semana: cada cuento enseña una sola cosa concreta, que la persona adulta lee antes de empezar, y la historia se entiende quitando el inglés · evidencia:
+- [ ] En el texto de un cuento no queda ninguna frase puesta solo para meter una palabra · evidencia:
+- [ ] Ninguna de las 3569 palabras de 2 a 6 años pierde su gesto, su lámina, su escena, su pregunta, su cuento ni su lección · evidencia:
+- [ ] En casa, al dar de alta a un niño, el punto de partida sale de lo que ya entiende y dice, también por debajo o por encima de su edad, y cambia lo que la app le propone · evidencia:
+- [ ] Una palabra que el niño ya dice deja de repetirse tras comprobarlo, y su sitio lo ocupa otra nueva · evidencia:
+- [ ] En casa, la familia ve cada palabra y elige si se repite, si sigue el ritmo de Lúa o si no se repite, y la sesión lo cumple desde ese momento · evidencia:
+
 ## O-20261228-5 · Readme y manual al día, con las capturas de hoy y maquetados de nuevo
 Estado: abierta
 > «Perfecto en iPhone, actualiza readme y manual, regenera las capturas, también vuelve maquetar el readme y el manual , cuando termines Mergea al main»

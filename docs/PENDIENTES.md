@@ -58,6 +58,7 @@ Prueba de Frank del 24/12/2026, en iPhone y Android: «Ya todo funciona bien, lo
 
 Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije que termine todas las tareas pendientes». Todo lo pendiente es esta lista entera, no solo las tareas numeradas. Lo comprueba tools/check_pendientes_completos.py.
 
+- O-20270101-1 · Cuentos que enseñan algo concreto, nivel propio de cada niño y la familia decide qué se repite (el plan, primero; el resto espera el sí de Frank)
 - O-20261228-4 · Cuatro gestos de 0 a 2 años, solo con el gesto (0 criterios sin cerrar)
 - O-20261228-3 · Un único build, cuando todo el trabajo esté terminado (2 criterios sin cerrar: la comprobación de GitHub y el lanzamiento único)
 - O-20261228-2 · La guía de cada día y la semana de lunes a domingo, en todas las edades (0 criterios sin cerrar)

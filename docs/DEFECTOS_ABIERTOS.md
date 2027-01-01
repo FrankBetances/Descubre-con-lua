@@ -7,6 +7,10 @@ línea que empieza por «- ». `tools/subir_a_main.sh` no sube nada a main mient
 quede una línea así: primero se arregla, se quita la línea y después se sube.
 
 Abiertos:
+- 01/01/2027. Visto por las personas que han probado los cuentos: no se entienden. Medido con tools/medir_cuentos.py: los 200 cuentos de la semana llevan de 17 a 32 piezas inglesas de media, 1207 frases puestas solo para meter una palabra y 256 páginas pegadas tras el final. Lo hizo Claude Code. Arreglo propuesto en docs/PLAN_CUENTOS_Y_NIVEL.md, apartados 5 y 6, a la espera del sí de Frank (O-20270101-1).
+- 01/01/2027. Hay cuentos con escenas que un niño puede imitar con riesgo: conto_080 (mayores que saltan una hoguera), conto_171_s3 (una castaña sin corte que estalla en el horno), conto_006 (subirse a las ramas de un pino), conto_033 (a hombros para mover ramas) y los microcuentos 04 y 05 de 5 a 6 años (vela encendida de noche, andar sobre un tronco). Visto al hacer las fichas. Arreglo propuesto en docs/PLAN_CUENTOS_FICHAS.md, a la espera del sí de Frank (O-20270101-1).
+- 01/01/2027. En La sesión de 5 minutos, una palabra que el niño ya dice el primer día se repite igual: 8 sesiones y 32 veces si es prioritaria, 6 y 24 si es frecuente. Medido con tools/medir_cuentos.py. Lo hizo Claude Code. Arreglo propuesto en el apartado 8 del mismo plan (O-20270101-1).
+- 01/01/2027. Al marcar una sola palabra como Importante, todas las demás de la semana bajan de prioridad sin que la familia lo vea. Leído en el código. Lo hizo Claude Code. Arreglo propuesto en el apartado 9 del mismo plan (O-20270101-1).
 
 Cerrados:
 · 28/12/2026. En assets/voice sobran las tres grabaciones en inglés de «Drop the nut!», que ya no dice ninguna pantalla desde que el experimento de 2 a 3 años suelta una piedra (O-20261228-2). No se oyen en la app; se borran solo con el «borra» de Frank (R-BORRAR). Lo hizo Claude Code. · cerrado el 28/12/2026: Frank contestó «Si» a borrar esas tres y se han borrado solo esas; lo comprueba tools/prune_voice_assets.py --check.
