@@ -1196,6 +1196,23 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20270101-2 · El sí de Frank al plan de los cuentos, del nivel y de la repetición
+Estado: abierta
+> (01/01/2027) «Si a todo»
+
+Contesta a las seis preguntas del plan: el texto del cuento lleva solo las palabras que mueven la historia y el resto de la semana va en las misiones de ese mismo cuento; la primera edad entera es la de 3 a 4 años; un dibujo propio por página, con el coste medido en los primeros cinco; se guardan en el móvil el nivel, el momento de cada palabra y lo que elige la familia; se rehacen los 43 cuentos que no son de la semana y no se siguen o no enseñan nada; y el plan se sube a la rama claude/sharp-goldberg-rqb2qb saltando por esta vez, y solo esta, el freno de los cuatro defectos abiertos. No autoriza main, ni builds, ni borrar las grabaciones viejas, que se preguntará con la lista delante.
+Fuente: docs/PLAN_CUENTOS_Y_NIVEL.md y docs/PLAN_CUENTOS_FICHAS.md; los cinco cuentos de la primera semana de enero en assets/content/cuentos/historias_progresivas.json (conto_017_s1, conto_057_s1, conto_097_s1, conto_137_s1 y conto_177_s1).
+
+Fase 1, los primeros cinco cuentos, uno por edad. Dónde se ve: Inicio, En casa, un niño de cada edad, Hoy, el cuento de la semana.
+- [ ] El plan está en la rama de trabajo · evidencia:
+- [ ] Los cinco cuentos están rehechos en gallego y castellano según el apartado 5 del plan: una sola enseñanza, las palabras de su ficha y nada después del final · evidencia:
+- [ ] Antes de empezar, la persona adulta lee qué enseña el cuento · evidencia:
+- [ ] Cada página lleva su propia pregunta, para señalar y para explicar · evidencia:
+- [ ] Cada página tiene un dibujo propio que cuenta lo que dice · evidencia:
+- [ ] Las demás palabras de esas cinco semanas siguen todas unidas a su cuento, en la misión de cada día, con el STEAM del mes el miércoles · evidencia:
+- [ ] Un control automático falla si en esos cuentos vuelve una frase de relleno, sobra inglés, se repite una pregunta o se queda una palabra sin sitio · evidencia:
+- [ ] Frank ve una captura de cada página, hecha en la app, y el coste medido de cada cuento · evidencia:
+
 ## O-20270101-1 · Cuentos que enseñan algo concreto, nivel propio de cada niño y la familia decide qué se repite
 
 Estado: abierta
