@@ -74,7 +74,7 @@ id,en,curso_origen,curso_destino,mes_destino,semana_destino,curriculum_block,ste
 0_2.decembro.s2.big-hug,Big hug,curso_0_2,curso_0_2,12,2,core_noun,maths,numbers_measure,62.64,frecuente,rutina/onomatopeya doble muy frecuente para 0-2; afín a la escena 12/2; STEAM optica (Hojas a contraluz); nivel frecuente (imp=62.64)
 0_2.setembro.s1.cot,Cot,curso_0_2,curso_0_2,12,2,core_noun,core_language,daily_routines,21.32,complementaria,sustantivo concreto inmediato de cuerpo/apego/entorno para 0-2; STEAM logica (Cada cosa en su cesta); nivel complementaria (imp=21.32)
 3_4.decembro.s2.light,Light,curso_0_2,curso_0_2,12,3,core_noun,science,daily_routines,76.91,prioritaria,escena curso_0_2 (centro); sustantivo concreto inmediato de cuerpo/apego/entorno para 0-2; STEAM optica (Hojas a contraluz); nivel prioritaria (imp=76.91)
-2_3.marzo.s3.sphere,Star,curso_0_2,curso_0_2,12,3,core_noun,science,daily_routines,80.5,prioritaria,escena curso_0_2 (satelite); sustantivo concreto inmediato de cuerpo/apego/entorno para 0-2; STEAM optica (Hojas a contraluz); nivel prioritaria (imp=80.5)
+2_3.marzo.s3.sphere,Star,curso_0_2,curso_0_2,12,3,core_noun,science,daily_routines,80.45,prioritaria,escena curso_0_2 (satelite); sustantivo concreto inmediato de cuerpo/apego/entorno para 0-2; STEAM optica (Hojas a contraluz); nivel prioritaria (imp=80.45)
 3_4.decembro.s3.moon,Moon,curso_0_2,curso_0_2,12,3,core_noun,science,daily_routines,61.47,frecuente,escena curso_0_2 (satelite); sustantivo concreto inmediato de cuerpo/apego/entorno para 0-2; STEAM optica (Hojas a contraluz); nivel frecuente (imp=61.47)
 3_4.outubro.s4.shadow,Shadow,curso_0_2,curso_0_2,12,3,core_noun,science,nature_matter,55.4,frecuente,escena curso_0_2 (satelite); sustantivo concreto inmediato de cuerpo/apego/entorno para 0-2; STEAM optica (Hojas a contraluz); nivel frecuente (imp=55.4)
 3_4.febreiro.s3.snap,Snap,curso_0_2,curso_0_2,12,3,onomatopoeia,arts,onomatopoeia,29.07,complementaria,onomatopeya/sonido inicial para 0-2; STEAM optica (Hojas a contraluz); nivel complementaria (imp=29.07)
@@ -182,15 +182,15 @@ id,en,curso_origen,curso_destino,mes_destino,semana_destino,curriculum_block,ste
 3_4.setembro.s4.play,Play,curso_2_3,curso_2_3,9,2,tpr_verb,core_language,movement_tpr,65.12,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.setembro.s4.toy,Toy,curso_2_3,curso_2_3,9,2,core_noun,core_language,everyday_world,55.95,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.setembro.s4.doll,Doll,curso_2_3,curso_2_3,9,2,core_noun,core_language,everyday_world,47.19,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
-2_3.setembro.s3.cupboard,Cupboard,curso_2_3,curso_2_3,9,3,core_noun,arts,music_art,15.0,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
+2_3.setembro.s3.cupboard,Cupboard,curso_2_3,curso_2_3,9,3,core_noun,arts,music_art,15.54,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 2_3.setembro.s3.put,Put,curso_2_3,curso_2_3,9,3,tpr_verb,arts,music_art,54.22,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 2_3.setembro.s3.away,Away,curso_2_3,curso_2_3,9,3,core_noun,arts,music_art,53.94,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.maio.s1.clean,Clean,curso_2_3,curso_2_3,9,3,adjective_opposite,core_language,daily_routines,60.64,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.setembro.s2.book,Book,curso_2_3,curso_2_3,9,3,core_noun,arts,music_art,70.93,prioritaria,repaso entre cursos desde curso_0_2; afín a la escena 9/3; STEAM materia (¿Flota o se hunde?); nivel prioritaria (imp=70.93)
 3_4.setembro.s1.friend,Friend,curso_2_3,curso_2_3,9,4,core_noun,core_language,everyday_world,60.11,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 2_3.setembro.s4.boy,Boy,curso_2_3,curso_2_3,9,4,core_noun,core_language,everyday_world,39.53,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
-2_3.setembro.s4.girl,Girl,curso_2_3,curso_2_3,9,4,core_noun,core_language,everyday_world,37.26,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
-2_3.setembro.s4.hi,Hi,curso_2_3,curso_2_3,9,4,core_noun,core_language,everyday_world,31.39,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
+2_3.setembro.s4.girl,Girl,curso_2_3,curso_2_3,9,4,core_noun,core_language,everyday_world,37.8,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
+2_3.setembro.s4.hi,Hi,curso_2_3,curso_2_3,9,4,core_noun,core_language,everyday_world,26.25,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.outubro.s1.jump,Jump,curso_2_3,curso_2_3,10,1,tpr_verb,maths,movement_tpr,58.68,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.xaneiro.s4.floor,Floor,curso_2_3,curso_2_3,10,1,core_noun,core_language,everyday_world,48.58,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 2_3.setembro.s3.mat,Mat,curso_3_4,curso_2_3,10,1,core_noun,core_language,everyday_world,37.2,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
@@ -261,7 +261,7 @@ id,en,curso_origen,curso_destino,mes_destino,semana_destino,curriculum_block,ste
 2_3.febreiro.s1.animal,Animal,curso_2_3,curso_2_3,2,1,core_noun,maths,sensory_contrast,54.73,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 0_2.febreiro.s1.spotted,Spotted,curso_5_6,curso_2_3,2,1,adjective_opposite,core_language,sensory_contrast,15.0,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 0_2.xaneiro.s1.paw,Paw,curso_5_6,curso_2_3,2,1,core_noun,core_language,everyday_world,20.62,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
-3_4.febreiro.s3.monkey,Monkey,curso_2_3,curso_2_3,2,2,core_noun,core_language,everyday_world,36.32,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
+3_4.febreiro.s3.monkey,Monkey,curso_2_3,curso_2_3,2,2,core_noun,core_language,everyday_world,36.47,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.febreiro.s3.lion,Lion,curso_2_3,curso_2_3,2,2,core_noun,core_language,everyday_world,34.23,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.febreiro.s3.snake,Snake,curso_2_3,curso_2_3,2,2,core_noun,core_language,everyday_world,33.55,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.febreiro.s3.elephant,Elephant,curso_2_3,curso_2_3,2,2,core_noun,core_language,everyday_world,33.3,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
@@ -334,7 +334,7 @@ id,en,curso_origen,curso_destino,mes_destino,semana_destino,curriculum_block,ste
 3_4.novembro.s2.find,Find,curso_2_3,curso_2_3,6,3,tpr_verb,core_language,movement_tpr,53.54,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 2_3.xuno.s3.gold,Gold,curso_2_3,curso_2_3,6,3,core_noun,core_language,everyday_world,45.78,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 0_2.xuno.s2.jellyfish,Jellyfish,curso_5_6,curso_2_3,6,3,core_noun,core_language,everyday_world,13.74,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
-3_4.decembro.s2.star,Star,curso_2_3,curso_2_3,6,3,core_noun,maths,daily_routines,80.5,prioritaria,repaso entre cursos desde curso_0_2; afín a la escena 6/3; STEAM optica (La caja de las estrellas); nivel prioritaria (imp=80.5)
+3_4.decembro.s2.star,Star,curso_2_3,curso_2_3,6,3,core_noun,maths,daily_routines,80.45,prioritaria,repaso entre cursos desde curso_0_2; afín a la escena 6/3; STEAM optica (La caja de las estrellas); nivel prioritaria (imp=80.45)
 2_3.xuno.s4.bye,Bye,curso_2_3,curso_2_3,6,4,core_noun,core_language,everyday_world,41.25,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.xuno.s4.summer,Summer,curso_2_3,curso_2_3,6,4,core_noun,science,nature_matter,54.61,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.xuno.s4.holiday,Holiday,curso_3_4,curso_2_3,6,4,core_noun,maths,numbers_measure,35.64,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
@@ -618,9 +618,9 @@ id,en,curso_origen,curso_destino,mes_destino,semana_destino,curriculum_block,ste
 3_4.xuno.s1.island,Island,curso_2_3,curso_4_5,4,1,core_noun,core_language,everyday_world,41.91,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 4_5.abril.s1.boat-trip,Boat trip,curso_4_5,curso_4_5,4,1,core_noun,technology,tools_tech,43.48,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 4_5.setembro.s2.bridge,Bridge,curso_2_3,curso_4_5,4,1,core_noun,engineering,building_objects,53.34,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
-4_5.abril.s1.across,Across,curso_4_5,curso_4_5,4,1,core_noun,core_language,everyday_world,49.43,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
+4_5.abril.s1.across,Across,curso_4_5,curso_4_5,4,1,core_noun,core_language,everyday_world,49.5,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 4_5.abril.s2.sea-bird,Sea bird,curso_4_5,curso_4_5,4,2,core_noun,arts,movement_tpr,40.95,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
-4_5.abril.s2.gull-chick,Nest,curso_4_5,curso_4_5,4,2,core_noun,core_language,everyday_world,40.58,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
+4_5.abril.s2.gull-chick,Nest,curso_4_5,curso_4_5,4,2,core_noun,core_language,everyday_world,40.5,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.febreiro.s4.tail,Tail,curso_3_4,curso_4_5,4,2,core_noun,core_language,everyday_world,42.15,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 4_5.abril.s2.fly-away,Fly away,curso_4_5,curso_4_5,4,2,tpr_verb,arts,movement_tpr,34.67,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 4_5.abril.s3.swim-down,Swim down,curso_4_5,curso_4_5,4,3,tpr_verb,core_language,sensory_contrast,49.67,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
@@ -628,11 +628,11 @@ id,en,curso_origen,curso_destino,mes_destino,semana_destino,curriculum_block,ste
 4_5.abril.s3.under-water,Under water,curso_4_5,curso_4_5,4,3,core_noun,core_language,sensory_contrast,64.89,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 4_5.abril.s3.look-for,Look for,curso_4_5,curso_4_5,4,3,tpr_verb,core_language,sensory_contrast,52.31,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 5_6.abril.s1.rubbish,Rubbish,curso_3_4,curso_4_5,4,4,core_noun,core_language,everyday_world,33.17,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
-2_3.maio.s1.bin,Bin,curso_3_4,curso_4_5,4,4,core_noun,engineering,building_objects,37.95,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
+2_3.maio.s1.bin,Bin,curso_3_4,curso_4_5,4,4,core_noun,engineering,building_objects,38.09,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.novembro.s1.pick-up,Pick up,curso_3_4,curso_4_5,4,4,tpr_verb,maths,spatial_logic,60.01,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
-4_5.abril.s4.nature,Nature,curso_2_3,curso_4_5,4,4,core_noun,science,nature_matter,47.94,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
+4_5.abril.s4.nature,Nature,curso_2_3,curso_4_5,4,4,core_noun,science,nature_matter,48.14,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.outubro.s4.heavy,Heavy,curso_2_3,curso_4_5,5,1,adjective_opposite,maths,sensory_contrast,73.67,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
-4_5.maio.s1.test,Test,curso_2_3,curso_4_5,5,1,tpr_verb,engineering,movement_tpr,52.65,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
+4_5.maio.s1.test,Test,curso_2_3,curso_4_5,5,1,tpr_verb,engineering,movement_tpr,52.53,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 4_5.maio.s1.top,Top,curso_4_5,curso_4_5,5,1,core_noun,science,movement_tpr,60.59,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.maio.s4.guess,Guess,curso_2_3,curso_4_5,5,1,tpr_verb,core_language,movement_tpr,43.21,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
 3_4.maio.s2.pour,Pour,curso_2_3,curso_4_5,5,2,tpr_verb,science,movement_tpr,39.32,prioritaria,"currículo 2-6 (O-20261217-7): Cambridge/Oxford/documento de Frank, tema de su semana"
@@ -2077,7 +2077,7 @@ id,en,curso_origen,curso_destino,mes_destino,semana_destino,curriculum_block,ste
 2_3.setembro.s4.hello-friend,"Hello, friend!",curso_2_3,curso_3_4,9,4,functional_phrase,core_language,communication_chunks,45.74,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=45.74)
 2_3.setembro.s4.help-a-friend,Help a friend,curso_2_3,curso_3_4,9,4,tpr_verb,core_language,movement_tpr,41.24,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=41.24)
 2_3.setembro.s4.helper,Helper,curso_2_3,curso_2_3,9,4,core_noun,core_language,everyday_world,18.74,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=18.74)
-2_3.setembro.s4.hold-hands,Hold hands,curso_2_3,curso_2_3,9,4,tpr_verb,engineering,body_care,53.39,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=53.39)
+2_3.setembro.s4.hold-hands,Hold hands,curso_2_3,curso_2_3,9,4,tpr_verb,engineering,body_care,54.88,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=54.88)
 2_3.setembro.s4.hug-a-friend,Hug a friend,curso_2_3,curso_3_4,9,4,tpr_verb,core_language,movement_tpr,42.89,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=42.89)
 2_3.setembro.s4.photo-wall,Photo wall,curso_2_3,curso_2_3,9,4,core_noun,engineering,building_objects,43.42,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=43.42)
 2_3.setembro.s4.sit-with-me,Sit with me,curso_2_3,curso_3_4,9,4,functional_phrase,core_language,communication_chunks,38.88,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=38.88)
@@ -2355,9 +2355,9 @@ id,en,curso_origen,curso_destino,mes_destino,semana_destino,curriculum_block,ste
 3_4.maio.s1.wash-then-dry,"Wash, then dry",curso_3_4,curso_3_4,5,1,functional_phrase,science,daily_routines,41.7,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=41.7)
 3_4.maio.s1.wash-your-hands,Wash your hands,curso_3_4,curso_3_4,5,1,functional_phrase,core_language,body_care,46.36,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=46.36)
 3_4.maio.s2.brush-your-teeth,Brush your teeth,curso_3_4,curso_3_4,5,2,functional_phrase,arts,daily_routines,40.54,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=40.54)
-3_4.maio.s2.float,Float,curso_3_4,curso_2_3,6,1,tpr_verb,science,movement_tpr,49.02,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=49.02)
+3_4.maio.s2.float,Float,curso_3_4,curso_2_3,6,1,tpr_verb,science,movement_tpr,49.18,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=49.18)
 3_4.maio.s2.in-the-bath,In the bath,curso_3_4,curso_3_4,5,2,functional_phrase,maths,daily_routines,46.46,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=46.46)
-3_4.maio.s2.paddle,Paddle,curso_3_4,curso_3_4,5,2,tpr_verb,science,movement_tpr,22.59,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=22.59)
+3_4.maio.s2.paddle,Paddle,curso_3_4,curso_3_4,5,2,tpr_verb,science,movement_tpr,22.75,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=22.75)
 3_4.maio.s2.relaxed,Relaxed,curso_3_4,curso_3_4,5,2,adjective_opposite,core_language,sensory_contrast,17.34,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=17.34)
 3_4.maio.s2.rubber-duck,Rubber duck,curso_3_4,curso_3_4,5,2,core_noun,science,nature_matter,31.42,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=31.42)
 3_4.maio.s2.shallow,Shallow,curso_3_4,curso_3_4,5,2,adjective_opposite,science,sensory_contrast,27.88,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=27.88)
@@ -2695,7 +2695,7 @@ id,en,curso_origen,curso_destino,mes_destino,semana_destino,curriculum_block,ste
 3_4.maio.s3.pass,Pass,curso_3_4,curso_4_5,5,3,tpr_verb,core_language,movement_tpr,46.53,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=46.53)
 3_4.maio.s3.serve,Serve,curso_3_4,curso_4_5,5,3,tpr_verb,core_language,movement_tpr,34.6,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=34.6)
 3_4.maio.s3.thick,Thick,curso_3_4,curso_4_5,5,3,adjective_opposite,core_language,sensory_contrast,32.33,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=32.33)
-3_4.maio.s4.secret,Secret,curso_3_4,curso_4_5,5,4,adjective_opposite,core_language,sensory_contrast,38.38,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=38.38)
+3_4.maio.s4.secret,Secret,curso_3_4,curso_4_5,5,4,adjective_opposite,core_language,sensory_contrast,35.98,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=35.98)
 3_4.marzo.s1.glue,Glue,curso_3_4,curso_4_5,3,1,core_noun,engineering,building_objects,33.74,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=33.74)
 3_4.marzo.s3.strawberry,Strawberry,curso_3_4,curso_2_3,3,2,core_noun,core_language,everyday_world,27.15,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=27.15)
 3_4.marzo.s4.musical,Musical,curso_3_4,curso_4_5,3,4,adjective_opposite,maths,sensory_contrast,19.04,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=19.04)
@@ -2748,7 +2748,7 @@ id,en,curso_origen,curso_destino,mes_destino,semana_destino,curriculum_block,ste
 4_5.abril.s2.fish-supper,Fish supper,curso_4_5,curso_4_5,4,2,core_noun,science,nature_matter,35.59,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=35.59)
 4_5.abril.s2.glossy-black,Glossy black,curso_4_5,curso_4_5,4,2,adjective_opposite,arts,colors_shapes,57.2,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=57.2)
 4_5.abril.s2.graceful-flight,Graceful flight,curso_4_5,curso_4_5,4,2,adjective_opposite,core_language,sensory_contrast,35.34,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=35.34)
-4_5.abril.s2.hover,Hover,curso_4_5,curso_4_5,4,2,tpr_verb,core_language,movement_tpr,15.54,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=15.54)
+4_5.abril.s2.hover,Hover,curso_4_5,curso_4_5,4,2,tpr_verb,core_language,movement_tpr,15.0,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=15.0)
 4_5.abril.s2.look-how-high-it-flies,Look how high it flies!,curso_4_5,curso_4_5,4,2,functional_phrase,maths,communication_chunks,33.69,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=33.69)
 4_5.abril.s2.soar,Soar,curso_4_5,curso_4_5,4,2,tpr_verb,maths,movement_tpr,23.33,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=23.33)
 4_5.abril.s2.soaring,Soaring,curso_4_5,curso_4_5,4,2,adjective_opposite,core_language,sensory_contrast,15.0,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=15.0)
@@ -2998,13 +2998,13 @@ id,en,curso_origen,curso_destino,mes_destino,semana_destino,curriculum_block,ste
 4_5.maio.s4.brackish,Brackish,curso_4_5,curso_4_5,5,4,adjective_opposite,core_language,sensory_contrast,15.0,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=15.0)
 4_5.maio.s4.estuary,Estuary,curso_4_5,curso_4_5,5,4,core_noun,arts,music_art,15.0,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=15.0)
 4_5.maio.s4.float-like-an-otter,Float like an otter,curso_4_5,curso_4_5,5,4,functional_phrase,science,communication_chunks,26.14,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=26.14)
-4_5.maio.s4.float-on-your-back,Float on your back,curso_4_5,curso_4_5,5,4,tpr_verb,maths,body_care,40.5,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=40.5)
+4_5.maio.s4.float-on-your-back,Float on your back,curso_4_5,curso_4_5,5,4,tpr_verb,maths,body_care,42.19,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=42.19)
 4_5.maio.s4.fresh-water,Fresh water,curso_4_5,curso_4_5,5,4,core_noun,science,food_table,53.41,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=53.41)
 4_5.maio.s4.heron,Heron,curso_4_5,curso_4_5,5,4,core_noun,core_language,everyday_world,21.48,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=21.48)
 4_5.maio.s4.meet-the-sea,Meet the sea,curso_4_5,curso_4_5,5,4,tpr_verb,science,movement_tpr,37.2,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=37.2)
 4_5.maio.s4.muddy-bank,Muddy bank,curso_4_5,curso_4_5,5,4,adjective_opposite,core_language,sensory_contrast,37.14,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=37.14)
 4_5.maio.s4.otter,Otter,curso_4_5,curso_4_5,5,4,core_noun,core_language,everyday_world,19.04,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=19.04)
-4_5.maio.s4.paddle-across,Paddle across,curso_4_5,curso_4_5,5,4,tpr_verb,maths,spatial_logic,37.68,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=37.68)
+4_5.maio.s4.paddle-across,Paddle across,curso_4_5,curso_4_5,5,4,tpr_verb,maths,spatial_logic,38.26,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=38.26)
 4_5.maio.s4.river-mouth,River mouth,curso_4_5,curso_4_5,5,4,core_noun,science,body_care,53.41,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=53.41)
 4_5.maio.s4.riverbank,Riverbank,curso_4_5,curso_4_5,5,4,core_noun,core_language,everyday_world,15.54,frecuente,devuelta a su edad (O-20261220-3); nivel frecuente (imp=15.54)
 4_5.maio.s4.salt-water,Salt water,curso_4_5,curso_4_5,5,4,core_noun,science,food_table,52.02,prioritaria,devuelta a su edad (O-20261220-3); nivel prioritaria (imp=52.02)

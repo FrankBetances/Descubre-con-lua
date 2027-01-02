@@ -27946,8 +27946,8 @@
           "es": "Viernes"
          },
          "texto": {
-          "gl": "Lede o conto da semana, «A percha de Xiana»: nel saen «School», «Bring», «Hang up».",
-          "es": "Leed el cuento de la semana, «La percha de Xiana»: en él salen «School», «Bring», «Hang up»."
+          "gl": "Lede o conto da semana, «A percha de Xiana»: nel saen «Hello!», «School», «Bring».",
+          "es": "Leed el cuento de la semana, «La percha de Xiana»: en él salen «Hello!», «School», «Bring»."
          }
         }
        ],
@@ -29273,20 +29273,10 @@
          }
         },
         "mais": {
-         "gl": "«Flota ou afúndese?», semana 2, para quen xa as di: engade «Hi», «Put» e «Carry carefully», deste mes, e proba a frase do paso seguinte, «Boat is wet!».",
-         "es": "«¿Flota o se hunde?», semana 2, para quien ya las dice: añade «Hi», «Put» y «Carry carefully», de este mes, y prueba la frase del paso siguiente, «Boat is wet!».",
+         "gl": "«Flota ou afúndese?», semana 2, para quen xa as di: engade «Put», «Carry carefully» e «Cupboard», deste mes, e proba a frase do paso seguinte, «Boat is wet!».",
+         "es": "«¿Flota o se hunde?», semana 2, para quien ya las dice: añade «Put», «Carry carefully» y «Cupboard», de este mes, y prueba la frase del paso siguiente, «Boat is wet!».",
          "en": "Boat is wet!",
          "pezas": [
-          {
-           "en": "Hi",
-           "gl": "Ola",
-           "es": "Hola",
-           "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
-           },
-           "lamina": "pal_cur_hi"
-          },
           {
            "en": "Put",
            "gl": "Pór",
@@ -29306,61 +29296,71 @@
             "es": "Llevar la bandeja despacio"
            },
            "lamina": "pal_carry_carefully"
+          },
+          {
+           "en": "Cupboard",
+           "gl": "Armario",
+           "es": "Armario",
+           "xesto": {
+            "gl": "Abrir unha porta de armario",
+            "es": "Abrir una puerta de armario"
+           },
+           "lamina": "pal_sentido_armario"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 2 · «Flota ou afúndese?» · máis): \"Hi\", mentres botas a auga.",
-           "es": "En el baño (sem. 2 · «¿Flota o se hunde?» · más): \"Hi\", mientras echas el agua.",
-           "en": "Hi",
+           "gl": "No baño (sem. 2 · «Flota ou afúndese?» · máis): \"Put\", mentres botas a auga.",
+           "es": "En el baño (sem. 2 · «¿Flota o se hunde?» · más): \"Put\", mientras echas el agua.",
+           "en": "Put",
            "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
+            "gl": "Pousar algo coa man",
+            "es": "Dejar algo con la mano"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 2 · «Flota ou afúndese?» · máis): \"Hi\", ao sentar á mesa.",
-           "es": "En la comida (sem. 2 · «¿Flota o se hunde?» · más): \"Hi\", al sentar a la mesa.",
-           "en": "Hi",
+           "gl": "Na comida (sem. 2 · «Flota ou afúndese?» · máis): \"Put\", ao sentar á mesa.",
+           "es": "En la comida (sem. 2 · «¿Flota o se hunde?» · más): \"Put\", al sentar a la mesa.",
+           "en": "Put",
            "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
+            "gl": "Pousar algo coa man",
+            "es": "Dejar algo con la mano"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 2 · «Flota ou afúndese?» · máis): \"Hi\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 2 · «¿Flota o se hunde?» · más): \"Hi\", mirando por la ventana en la silla.",
-           "en": "Hi",
+           "gl": "No coche (sem. 2 · «Flota ou afúndese?» · máis): \"Put\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 2 · «¿Flota o se hunde?» · más): \"Put\", mirando por la ventana en la silla.",
+           "en": "Put",
            "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
+            "gl": "Pousar algo coa man",
+            "es": "Dejar algo con la mano"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 2 · «Flota ou afúndese?» · máis): \"Hi\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 2 · «¿Flota o se hunde?» · más): \"Hi\", mientras ponemos la ropa.",
-           "en": "Hi",
+           "gl": "Ao vestirse (sem. 2 · «Flota ou afúndese?» · máis): \"Put\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 2 · «¿Flota o se hunde?» · más): \"Put\", mientras ponemos la ropa.",
+           "en": "Put",
            "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
+            "gl": "Pousar algo coa man",
+            "es": "Dejar algo con la mano"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 2 · «Flota ou afúndese?» · máis): \"Hi\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 2 · «¿Flota o se hunde?» · más): \"Hi\", con voz suave antes del cuento.",
-           "en": "Hi",
+           "gl": "Antes de durmir (sem. 2 · «Flota ou afúndese?» · máis): \"Put\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 2 · «¿Flota o se hunde?» · más): \"Put\", con voz suave antes del cuento.",
+           "en": "Put",
            "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
+            "gl": "Pousar algo coa man",
+            "es": "Dejar algo con la mano"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 2 · «Flota ou afúndese?» · máis): \"Hi\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 2 · «¿Flota o se hunde?» · más): \"Hi\", al aire libre con su gesto.",
-           "en": "Hi",
+           "gl": "No parque (sem. 2 · «Flota ou afúndese?» · máis): \"Put\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 2 · «¿Flota o se hunde?» · más): \"Put\", al aire libre con su gesto.",
+           "en": "Put",
            "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
+            "gl": "Pousar algo coa man",
+            "es": "Dejar algo con la mano"
            }
           }
          }
@@ -30490,20 +30490,10 @@
          }
         },
         "mais": {
-         "gl": "«Flota ou afúndese?», semana 3, para quen xa as di: engade «Hi», «Hold hands» e «Boy», deste mes, e proba a frase do paso seguinte, «Is the stone wet?».",
-         "es": "«¿Flota o se hunde?», semana 3, para quien ya las dice: añade «Hi», «Hold hands» y «Boy», de este mes, y prueba la frase del paso siguiente, «Is the stone wet?».",
+         "gl": "«Flota ou afúndese?», semana 3, para quen xa as di: engade «Hold hands», «Boy» e «Girl», deste mes, e proba a frase do paso seguinte, «Is the stone wet?».",
+         "es": "«¿Flota o se hunde?», semana 3, para quien ya las dice: añade «Hold hands», «Boy» y «Girl», de este mes, y prueba la frase del paso siguiente, «Is the stone wet?».",
          "en": "Is the stone wet?",
          "pezas": [
-          {
-           "en": "Hi",
-           "gl": "Ola",
-           "es": "Hola",
-           "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
-           },
-           "lamina": "pal_cur_hi"
-          },
           {
            "en": "Hold hands",
            "gl": "Darse a man",
@@ -30523,61 +30513,71 @@
             "es": "Señalar a un niño"
            },
            "lamina": "pal_boy"
+          },
+          {
+           "en": "Girl",
+           "gl": "Nena",
+           "es": "Niña",
+           "xesto": {
+            "gl": "Sinalar unha nena",
+            "es": "Señalar a una niña"
+           },
+           "lamina": "pal_cur_girl"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 3 · «Flota ou afúndese?» · máis): \"Hi\", mentres botas a auga.",
-           "es": "En el baño (sem. 3 · «¿Flota o se hunde?» · más): \"Hi\", mientras echas el agua.",
-           "en": "Hi",
+           "gl": "No baño (sem. 3 · «Flota ou afúndese?» · máis): \"Hold hands\", mentres botas a auga.",
+           "es": "En el baño (sem. 3 · «¿Flota o se hunde?» · más): \"Hold hands\", mientras echas el agua.",
+           "en": "Hold hands",
            "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
+            "gl": "Collerse das mans en círculo",
+            "es": "Cogerse de las manos en círculo"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 3 · «Flota ou afúndese?» · máis): \"Hi\", ao sentar á mesa.",
-           "es": "En la comida (sem. 3 · «¿Flota o se hunde?» · más): \"Hi\", al sentar a la mesa.",
-           "en": "Hi",
+           "gl": "Na comida (sem. 3 · «Flota ou afúndese?» · máis): \"Hold hands\", ao sentar á mesa.",
+           "es": "En la comida (sem. 3 · «¿Flota o se hunde?» · más): \"Hold hands\", al sentar a la mesa.",
+           "en": "Hold hands",
            "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
+            "gl": "Collerse das mans en círculo",
+            "es": "Cogerse de las manos en círculo"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 3 · «Flota ou afúndese?» · máis): \"Hi\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 3 · «¿Flota o se hunde?» · más): \"Hi\", mirando por la ventana en la silla.",
-           "en": "Hi",
+           "gl": "No coche (sem. 3 · «Flota ou afúndese?» · máis): \"Hold hands\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 3 · «¿Flota o se hunde?» · más): \"Hold hands\", mirando por la ventana en la silla.",
+           "en": "Hold hands",
            "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
+            "gl": "Collerse das mans en círculo",
+            "es": "Cogerse de las manos en círculo"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 3 · «Flota ou afúndese?» · máis): \"Hi\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 3 · «¿Flota o se hunde?» · más): \"Hi\", mientras ponemos la ropa.",
-           "en": "Hi",
+           "gl": "Ao vestirse (sem. 3 · «Flota ou afúndese?» · máis): \"Hold hands\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 3 · «¿Flota o se hunde?» · más): \"Hold hands\", mientras ponemos la ropa.",
+           "en": "Hold hands",
            "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
+            "gl": "Collerse das mans en círculo",
+            "es": "Cogerse de las manos en círculo"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 3 · «Flota ou afúndese?» · máis): \"Hi\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 3 · «¿Flota o se hunde?» · más): \"Hi\", con voz suave antes del cuento.",
-           "en": "Hi",
+           "gl": "Antes de durmir (sem. 3 · «Flota ou afúndese?» · máis): \"Hold hands\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 3 · «¿Flota o se hunde?» · más): \"Hold hands\", con voz suave antes del cuento.",
+           "en": "Hold hands",
            "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
+            "gl": "Collerse das mans en círculo",
+            "es": "Cogerse de las manos en círculo"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 3 · «Flota ou afúndese?» · máis): \"Hi\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 3 · «¿Flota o se hunde?» · más): \"Hi\", al aire libre con su gesto.",
-           "en": "Hi",
+           "gl": "No parque (sem. 3 · «Flota ou afúndese?» · máis): \"Hold hands\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 3 · «¿Flota o se hunde?» · más): \"Hold hands\", al aire libre con su gesto.",
+           "en": "Hold hands",
            "xesto": {
-            "gl": "Saudar coa man",
-            "es": "Saludar con la mano"
+            "gl": "Collerse das mans en círculo",
+            "es": "Cogerse de las manos en círculo"
            }
           }
          }
@@ -61597,8 +61597,8 @@
          }
         },
         "mais": {
-         "gl": "«A estrela da mazá», semana 21, para quen xa as di: engade «Penguin», «Ice» e «Zebra», deste mes, e proba a frase do paso seguinte, «Some seeds inside!».",
-         "es": "«La estrella de la manzana», semana 21, para quien ya las dice: añade «Penguin», «Ice» y «Zebra», de este mes, y prueba la frase del paso siguiente, «Some seeds inside!».",
+         "gl": "«A estrela da mazá», semana 21, para quen xa as di: engade «Penguin», «Zebra» e «Monkey», deste mes, e proba a frase do paso seguinte, «Some seeds inside!».",
+         "es": "«La estrella de la manzana», semana 21, para quien ya las dice: añade «Penguin», «Zebra» y «Monkey», de este mes, y prueba la frase del paso siguiente, «Some seeds inside!».",
          "en": "Some seeds inside!",
          "pezas": [
           {
@@ -61612,16 +61612,6 @@
            "lamina": "pal_penguin"
           },
           {
-           "en": "Ice",
-           "gl": "Xeo",
-           "es": "Hielo",
-           "xesto": {
-            "gl": "Quedar ríxidos coma o xeo",
-            "es": "Quedarse rígidos como el hielo"
-           },
-           "lamina": "pal_ice"
-          },
-          {
            "en": "Zebra",
            "gl": "Cebra",
            "es": "Cebra",
@@ -61630,6 +61620,16 @@
             "es": "Dibujar rayas en el brazo"
            },
            "lamina": "pal_zebra"
+          },
+          {
+           "en": "Monkey",
+           "gl": "Mono",
+           "es": "Mono",
+           "xesto": {
+            "gl": "Dar pequenos brincos coas mans nas axilas",
+            "es": "Dar saltitos con las manos en las axilas"
+           },
+           "lamina": "pal_monkey"
           }
          ],
          "rutinas": {
@@ -93070,8 +93070,8 @@
          }
         },
         "mais": {
-         "gl": "«A caixa das estrelas», semana 37, para quen xa as di: engade «Sunny», «Star» e «Swimming», deste mes, e proba a frase do paso seguinte, «Stars in dark room!».",
-         "es": "«La caja de las estrellas», semana 37, para quien ya las dice: añade «Sunny», «Star» y «Swimming», de este mes, y prueba la frase del paso siguiente, «Stars in dark room!».",
+         "gl": "«A caixa das estrelas», semana 37, para quen xa as di: engade «Sunny», «Swimming» e «Beach», deste mes, e proba a frase do paso seguinte, «Stars in dark room!».",
+         "es": "«La caja de las estrellas», semana 37, para quien ya las dice: añade «Sunny», «Swimming» y «Beach», de este mes, y prueba la frase del paso siguiente, «Stars in dark room!».",
          "en": "Stars in dark room!",
          "pezas": [
           {
@@ -93085,16 +93085,6 @@
            "lamina": "pal_sunny"
           },
           {
-           "en": "Star",
-           "gl": "Estrela",
-           "es": "Estrella",
-           "xesto": {
-            "gl": "Abrir brazos e pernas en forma de estrela",
-            "es": "Abrir brazos y piernas en forma de estrella"
-           },
-           "lamina": "pal_star"
-          },
-          {
            "en": "Swimming",
            "gl": "Natación",
            "es": "Natación",
@@ -93103,6 +93093,16 @@
             "es": "Nadar a braza"
            },
            "lamina": "pal_cur_swimming"
+          },
+          {
+           "en": "Beach",
+           "gl": "Praia",
+           "es": "Playa",
+           "xesto": {
+            "gl": "Estender unha toalla imaxinaria no chan",
+            "es": "Extender una toalla imaginaria en el suelo"
+           },
+           "lamina": "pal_beach"
           }
          ],
          "rutinas": {
@@ -224763,8 +224763,8 @@
           "es": "Viernes"
          },
          "texto": {
-          "gl": "Lede o conto da semana, «Nela e os xermes que non se ven»: nel saen «Healthy», «Where does it hurt?», «Water break».",
-          "es": "Leed el cuento de la semana, «Nela y los gérmenes que no se ven»: en él salen «Healthy», «Where does it hurt?», «Water break»."
+          "gl": "Lede o conto da semana, «Nela e os xermes que non se ven»: nel saen «Healthy», «hurt», «Where does it hurt?».",
+          "es": "Leed el cuento de la semana, «Nela y los gérmenes que no se ven»: en él salen «Healthy», «hurt», «Where does it hurt?»."
          }
         }
        ],
@@ -233405,8 +233405,8 @@
           "es": "Viernes"
          },
          "texto": {
-          "gl": "Lede o conto da semana, «Pío e a postura do flamenco»: nel saen «Careful», «Still», «How long can you stand on one leg?».",
-          "es": "Leed el cuento de la semana, «Pío y la postura del flamenco»: en él salen «Careful», «Still», «How long can you stand on one leg?»."
+          "gl": "Lede o conto da semana, «Pío e a postura do flamenco»: nel saen «Careful», «Still», «leg».",
+          "es": "Leed el cuento de la semana, «Pío y la postura del flamenco»: en él salen «Careful», «Still», «leg»."
          }
         }
        ],
@@ -296273,8 +296273,8 @@
          }
         },
         "mais": {
-         "gl": "«A orquestra da tormenta», semana 29, para quen xa as di: engade «Whisper to me», «Nest» e «Hover», deste mes, e proba a frase do paso seguinte, «Hear the loud rice with me.».",
-         "es": "«La orquesta de la tormenta», semana 29, para quien ya las dice: añade «Whisper to me», «Nest» y «Hover», de este mes, y prueba la frase del paso siguiente, «Hear the loud rice with me.».",
+         "gl": "«A orquestra da tormenta», semana 29, para quen xa as di: engade «Whisper to me», «Bin» e «Nature», deste mes, e proba a frase do paso seguinte, «Hear the loud rice with me.».",
+         "es": "«La orquesta de la tormenta», semana 29, para quien ya las dice: añade «Whisper to me», «Bin» y «Nature», de este mes, y prueba la frase del paso siguiente, «Hear the loud rice with me.».",
          "en": "Hear the loud rice with me.",
          "pezas": [
           {
@@ -296288,24 +296288,24 @@
            "lamina": "pal_xesto_whisper_to_me"
           },
           {
-           "en": "Nest",
-           "gl": "Niño",
-           "es": "Nido",
+           "en": "Bin",
+           "gl": "Papeleira",
+           "es": "Papelera",
            "xesto": {
-            "gl": "Xuntar as mans en forma de niño redondo",
-            "es": "Juntar las manos en forma de nido redondo"
+            "gl": "Botar o papel na papeleira",
+            "es": "Tirar el papel a la papelera"
            },
-           "lamina": "pal_nest"
+           "lamina": "pal_bin"
           },
           {
-           "en": "Hover",
-           "gl": "Pairar",
-           "es": "Cernerse",
+           "en": "Nature",
+           "gl": "Natureza",
+           "es": "Naturaleza",
            "xesto": {
-            "gl": "Quedar cos brazos abertos quietos",
-            "es": "Quedarse con los brazos abiertos quietos"
+            "gl": "Abrir os brazos ao aire libre",
+            "es": "Abrir los brazos al aire libre"
            },
-           "lamina": "pal_hover"
+           "lamina": "pal_nature"
           }
          ],
          "rutinas": {
@@ -314524,20 +314524,10 @@
          }
         },
         "mais": {
-         "gl": "«A sombra e o sol», semana 35, para quen xa as di: engade «Secret», «Float on your back» e «Meet the sea», deste mes, e proba a frase do paso seguinte, «It's going to hide the hat!».",
-         "es": "«La sombra y el sol», semana 35, para quien ya las dice: añade «Secret», «Float on your back» y «Meet the sea», de este mes, y prueba la frase del paso siguiente, «It's going to hide the hat!».",
+         "gl": "«A sombra e o sol», semana 35, para quen xa as di: engade «Float on your back», «Meet the sea» e «Paddle across», deste mes, e proba a frase do paso seguinte, «It's going to hide the hat!».",
+         "es": "«La sombra y el sol», semana 35, para quien ya las dice: añade «Float on your back», «Meet the sea» y «Paddle across», de este mes, y prueba la frase del paso siguiente, «It's going to hide the hat!».",
          "en": "It's going to hide the hat!",
          "pezas": [
-          {
-           "en": "Secret",
-           "gl": "Secreto, secreta",
-           "es": "Secreto, secreta",
-           "xesto": {
-            "gl": "Levar o dedo aos beizos e chiscar un ollo",
-            "es": "Llevarse el dedo a los labios y guiñar un ojo"
-           },
-           "lamina": "pal_secret"
-          },
           {
            "en": "Float on your back",
            "gl": "Flotar de costas",
@@ -314557,61 +314547,71 @@
             "es": "Juntar las manos"
            },
            "lamina": "pal_meet_the_sea"
+          },
+          {
+           "en": "Paddle across",
+           "gl": "Remar ao outro lado",
+           "es": "Remar al otro lado",
+           "xesto": {
+            "gl": "Remar cara adiante",
+            "es": "Remar hacia delante"
+           },
+           "lamina": "pal_paddle_across"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 35 · «A sombra e o sol» · máis): \"Secret\", mentres botas a auga.",
-           "es": "En el baño (sem. 35 · «La sombra y el sol» · más): \"Secret\", mientras echas el agua.",
-           "en": "Secret",
+           "gl": "No baño (sem. 35 · «A sombra e o sol» · máis): \"Float on your back\", mentres botas a auga.",
+           "es": "En el baño (sem. 35 · «La sombra y el sol» · más): \"Float on your back\", mientras echas el agua.",
+           "en": "Float on your back",
            "xesto": {
-            "gl": "Levar o dedo aos beizos e chiscar un ollo",
-            "es": "Llevarse el dedo a los labios y guiñar un ojo"
+            "gl": "Deitarse cos brazos abertos",
+            "es": "Tumbarse con los brazos abiertos"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 35 · «A sombra e o sol» · máis): \"Secret\", ao sentar á mesa.",
-           "es": "En la comida (sem. 35 · «La sombra y el sol» · más): \"Secret\", al sentar a la mesa.",
-           "en": "Secret",
+           "gl": "Na comida (sem. 35 · «A sombra e o sol» · máis): \"Float on your back\", ao sentar á mesa.",
+           "es": "En la comida (sem. 35 · «La sombra y el sol» · más): \"Float on your back\", al sentar a la mesa.",
+           "en": "Float on your back",
            "xesto": {
-            "gl": "Levar o dedo aos beizos e chiscar un ollo",
-            "es": "Llevarse el dedo a los labios y guiñar un ojo"
+            "gl": "Deitarse cos brazos abertos",
+            "es": "Tumbarse con los brazos abiertos"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 35 · «A sombra e o sol» · máis): \"Secret\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 35 · «La sombra y el sol» · más): \"Secret\", mirando por la ventana en la silla.",
-           "en": "Secret",
+           "gl": "No coche (sem. 35 · «A sombra e o sol» · máis): \"Float on your back\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 35 · «La sombra y el sol» · más): \"Float on your back\", mirando por la ventana en la silla.",
+           "en": "Float on your back",
            "xesto": {
-            "gl": "Levar o dedo aos beizos e chiscar un ollo",
-            "es": "Llevarse el dedo a los labios y guiñar un ojo"
+            "gl": "Deitarse cos brazos abertos",
+            "es": "Tumbarse con los brazos abiertos"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 35 · «A sombra e o sol» · máis): \"Secret\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 35 · «La sombra y el sol» · más): \"Secret\", mientras ponemos la ropa.",
-           "en": "Secret",
+           "gl": "Ao vestirse (sem. 35 · «A sombra e o sol» · máis): \"Float on your back\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 35 · «La sombra y el sol» · más): \"Float on your back\", mientras ponemos la ropa.",
+           "en": "Float on your back",
            "xesto": {
-            "gl": "Levar o dedo aos beizos e chiscar un ollo",
-            "es": "Llevarse el dedo a los labios y guiñar un ojo"
+            "gl": "Deitarse cos brazos abertos",
+            "es": "Tumbarse con los brazos abiertos"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 35 · «A sombra e o sol» · máis): \"Secret\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 35 · «La sombra y el sol» · más): \"Secret\", con voz suave antes del cuento.",
-           "en": "Secret",
+           "gl": "Antes de durmir (sem. 35 · «A sombra e o sol» · máis): \"Float on your back\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 35 · «La sombra y el sol» · más): \"Float on your back\", con voz suave antes del cuento.",
+           "en": "Float on your back",
            "xesto": {
-            "gl": "Levar o dedo aos beizos e chiscar un ollo",
-            "es": "Llevarse el dedo a los labios y guiñar un ojo"
+            "gl": "Deitarse cos brazos abertos",
+            "es": "Tumbarse con los brazos abiertos"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 35 · «A sombra e o sol» · máis): \"Secret\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 35 · «La sombra y el sol» · más): \"Secret\", al aire libre con su gesto.",
-           "en": "Secret",
+           "gl": "No parque (sem. 35 · «A sombra e o sol» · máis): \"Float on your back\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 35 · «La sombra y el sol» · más): \"Float on your back\", al aire libre con su gesto.",
+           "en": "Float on your back",
            "xesto": {
-            "gl": "Levar o dedo aos beizos e chiscar un ollo",
-            "es": "Llevarse el dedo a los labios y guiñar un ojo"
+            "gl": "Deitarse cos brazos abertos",
+            "es": "Tumbarse con los brazos abiertos"
            }
           }
          }
@@ -317502,8 +317502,8 @@
          }
         },
         "mais": {
-         "gl": "«A sombra e o sol», semana 36, para quen xa as di: engade «I think it will sink», «It floats because it's light» e «Test», deste mes, e proba a frase do mes enteira, sen axuda, «It's going to hide the hat!».",
-         "es": "«La sombra y el sol», semana 36, para quien ya las dice: añade «I think it will sink», «It floats because it's light» y «Test», de este mes, y prueba la frase del mes entera, sin ayuda, «It's going to hide the hat!».",
+         "gl": "«A sombra e o sol», semana 36, para quen xa as di: engade «I think it will sink», «It floats because it's light» e «Top», deste mes, e proba a frase do mes enteira, sen axuda, «It's going to hide the hat!».",
+         "es": "«La sombra y el sol», semana 36, para quien ya las dice: añade «I think it will sink», «It floats because it's light» y «Top», de este mes, y prueba la frase del mes entera, sin ayuda, «It's going to hide the hat!».",
          "en": "It's going to hide the hat!",
          "pezas": [
           {
@@ -317527,14 +317527,14 @@
            "lamina": "pal_xesto_it_floats_because_it_s_light"
           },
           {
-           "en": "Test",
-           "gl": "Probar",
-           "es": "Probar",
+           "en": "Top",
+           "gl": "Enriba",
+           "es": "Arriba del todo",
            "xesto": {
-            "gl": "Probar un obxecto na auga",
-            "es": "Probar un objeto en el agua"
+            "gl": "Sinalar o máis alto",
+            "es": "Señalar lo más alto"
            },
-           "lamina": "pal_test"
+           "lamina": "pal_top"
           }
          ],
          "rutinas": {
