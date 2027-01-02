@@ -648,10 +648,10 @@ def conto_034_s2_4():
     f += [ruta("M63 42 Q68 56 65 70 M67 46 Q71 58 68 70", s="#3fa3e8", sw=2.6)]
     f += escuma(64, 54, .34) + escuma(67, 65, .36)
     # sen escuma na cabeza: pelo limpo e mollado; 10 dediños ben claros e contables
-    f += nb(LARA, 52, 86, 50, sin_pernas=True, ollos="risa", boca="aberta", mira=(0, .7), man_e=(24, 60), man_d=(74, 68))
+    f += nb(LARA, 52, 86, 50, sin_pernas=True, ollos="risa", boca="aberta", mira=(0, .7), man_e=(21, 56), man_d=(74, 68))
     f += pe_dedos(36, 71, .84, LARA["pel"], -12) + pe_dedos(68, 71, .84, LARA["pel"], 12)
     f += escuma(26, 73, .30) + escuma(80, 73, .32)
-    f += dedo((24, 60), (31, 65), LARA["pel"], 2.1)
+    f += dedo((21, 56), (27, 62), LARA["pel"], 2.1)
     f += [rrect(10, 77, 84, 19, 8, f="#f7f3e3", s=LIÑA, sw=1.9)]
     f += adulta(PAI34, 116, 96, 94, ((96, 38), (76, 25)), ((134, 62), (128, 72)), **sentada_chan(116, 96, 94, mira=(-1, .2), boca="aberta", ollos="risa"))
     f += vaso_azul(71, 22, .92, xiro=-52, auga=False) + mh((76, 25), PAI34["pel"], 3.8)
@@ -666,7 +666,7 @@ def conto_034_s2_5():
     f += xeonllos(114, 78, falda=PAI34["pantalon"], chan=96, w=17)
     f += pe_dedos(92, 93, .66, PAI34["pel"], -25) + pe_dedos(136, 93, .66, PAI34["pel"], 25)
     f += adulta(PAI34, 114, 96, 92, ((90, 68), (96, 78)), ((138, 68), (132, 78)),
-                cadeira=(114, 78), sin_pernas=True, cabeza=(0, 4), mira=(0, 1.35), boca="o", ollos="abertos")
+                cadeira=(114, 78), sin_pernas=True, cabeza=(0, 0), mira=(0, 1.35), boca="o", ollos="abertos")
     # Lara rindo agarra o vaso azul e vérteo sobre o pelo negro de papá
     f += nb(LARA, 46, 86, 48, sin_pernas=True, ollos="risa", boca="aberta", mira=(1, -.3), man_d=(69, 44), man_e=(28, 72), braco=1.65)
     f += [rrect(8, 76, 76, 20, 8, f="#f7f3e3", s=LIÑA, sw=1.9)]
