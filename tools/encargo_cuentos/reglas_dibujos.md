@@ -42,3 +42,12 @@ Escribes el código y subes. GitHub pinta los dibujos y deja una hoja por cuento
 - Nada de velas ni fuego cerca de una criatura: lámpara.
 - Los ruidos se dibujan con rayas u ondas, nunca con letras ni algo que lo parezca.
 - No todos los sillones son iguales: si el cuento lo permite, cambia la postura de una página a otra (en brazos, en el suelo, de pie).
+
+## Lo aprendido en el encargo 05
+La forma estaba bien y la historia no. Antes de dar por buena una página, mira solo el dibujo y contesta:
+1. ¿Se puede hacer lo que pide «sinalar»? Lo que hay que tocar o imitar está entero, sin nada delante.
+2. ¿Se puede contestar «explicar» sin leer el texto?
+3. ¿La cara siente lo que dice el texto? Si protesta o se asusta, no se ríe.
+4. Si el texto dice que algo está escondido, no se ve. Si dice que está mojado, tapado o lleno de espuma, se ve.
+5. Lo que cae, cae encima de lo que toca; lo que se coge, está en la mano; lo que se entierra, está dentro.
+Si una respuesta es no, se corrige antes de subir la vuelta siguiente.
