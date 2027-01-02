@@ -449,3 +449,8 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: Frank tocó dos veces en los juegos nuevos (iPhone 30) y no se oía nada; en la rueda de los días el segundo toque dice el significado. Lo hizo Claude Code.
 - Causa raíz: los dibujos de los juegos se hicieron sin segundo toque, y la frase en inglés sí lo tenía pero 4.976 significados (2.493 en gallego y 2.483 en castellano) nunca se grabaron: el corpus de voces solo pedía el inglés, y el control de voces solo mira lo que pide el corpus. Ninguna prueba tocaba dos veces.
 - Guarda: test/features/aprender/segundo_toque_test.dart (toca dos veces en cada juego, en las dos lenguas, y exige la grabación del significado; en rojo antes de grabarlas) y tools/voice_corpus.py (pide el significado de cada frase y dibujo de los juegos, y tools/check_voice_coverage.py falla si falta uno)
+
+## F-20270102-1 · Cuentos de 3 a 4 años subidos sin regenerar el puente al día
+- Qué pasó: al entrar los cuentos de 3 a 4 años, assets/content/ponte_ao_dia.json se quedó viejo y se subió así, dicho «todo en verde». Gates cayó a los 51 minutos en el run 53304784860, ya con Antigravity trabajando, que lo regeneró y tuvo que repetir la comprobación. Lo hizo Claude Code.
+- Causa raíz: el control rápido de antes de subir no miraba ese fichero; solo lo miraba la comprobación larga de GitHub.
+- Guarda: tools/generadores_al_dia.sh (ahora pasa tools/xera_ponte_ao_dia.py --check, en segundos)

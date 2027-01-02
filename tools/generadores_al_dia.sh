@@ -12,6 +12,7 @@ for c in "tools/curriculo/xestos_das_palabras.py --check" "tools/gen_gramatica.p
          "tools/gen_reto_irmans.py --check" "tools/gen_escenas_retos.py --check" \
          "tools/gen_laminas_palabras.py --check" "tools/gen_laminas_sentidos.py --check" "tools/gen_laminas_claras.py --check" "tools/vocab_idade.py --check" \
          "tools/curriculo/significados_de_piezas.py --check" "tools/export_voice_corpus.py --check" \
+         "tools/xera_ponte_ao_dia.py --check" \
          "tools/check_prompt_unico.py" "tools/check_prompt_vigente.py" \
          "tools/check_ordenes.py" "tools/check_fallos.py" \
          "tools/check_registro_commits.py" "tools/check_ci_timeouts.py" \
