@@ -85,7 +85,7 @@ def conto_022_s2_3():
     f += lua_icona(20, 96, 36, ollos="abertos", cabeza=14)
     f += nota_m(112, 14)
     f += frecha("M42 36 Q32 42 30 54", [(29, 59), (26, 51), (34, 52)], "#6b4bb0", 2.2)
-    f += frecha("M92 36 Q102 42 104 54", [(105, 59), (100, 52), (108, 51)], "#6b4bb0", 2.2)
+    f += frecha("M90 28 Q100 34 102 46", [(103, 51), (98, 44), (106, 43)], "#6b4bb0", 2.2)
     return f
 
 
@@ -295,10 +295,10 @@ def conto_024_s4_5():
     f = aula24()
     f += adulta(CARME, 118, 100, 104, ((98, 78), (100, 90)), ((140, 78), (136, 90)), cadeira=(118, 86), inclina=-8, sin_pernas=True, ollos="grandes", boca="o", mira=(-1, .1))
     for l in (-1, 1):
-        f += [elipse(110 + l * 8.5, 43.5, 4.8, 4.0, f=CARME["pel"], s=LIÑA, sw=1.5), elipse(110 + l * 8.2, 43, 3.0, 2.4, f="#f48fb1aa")]
+        f += [elipse(110 + l * 8.5, 45, 4.2, 3.5, f=CARME["pel"], s=LIÑA, sw=1.5), elipse(110 + l * 8.2, 44.5, 2.6, 2.1, f="#f48fb1aa")]
     f += xeonllos(118, 84, chan=96, w=18)
-    f += paulo(78, 94, 56, boca="aberta", ollos="risa", mira=(1, -.4), man_d=(96, 45.5), man_e=(56, 82), braco=1.35, brazos="arriba")
-    f += dedo((96, 45.5), (104, 41.5), PAULO["pel"], 3.4)
+    f += paulo(71, 94, 55, boca="aberta", ollos="risa", mira=(1, -.4), man_d=(94, 46.5), man_e=(50, 82), braco=1.45, brazos="arriba")
+    f += dedo((94, 46.5), (102.5, 41.5), PAULO["pel"], 2.8)
     f += tambor(146, 80, 24, 13)
     f += liñas("M134 22 l8 -6 M138 32 l11 -2 M136 42 l9 5", "#e2574c", 2.4) + nota_m(74, 10, "#e2574c")
     return f

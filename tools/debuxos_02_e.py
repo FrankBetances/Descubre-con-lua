@@ -648,7 +648,7 @@ def conto_034_s2_5():
     f += nb(LARA, 46, 86, 48, sin_pernas=True, ollos="risa", boca="aberta", mira=(1, -.3), man_d=(68, 48), man_e=(28, 72), braco=1.6)
     f += [rrect(8, 76, 76, 20, 8, f="#f7f3e3", s=LIÑA, sw=1.9)]
     f += vaso_azul(76, 36, .95, xiro=52, auga=True) + mh((68, 48), LARA["pel"], 3.8)
-    f += [ruta("M86 38 Q98 34 110 42", s="#3fa3e8", sw=4.0), gota_auga(106, 44, .55), gota_auga(116, 42, .5)]
+    f += [ruta("M86 38 Q98 34 110 42", s="#3fa3e8", sw=4.0)] + gota_auga(106, 44, .55) + gota_auga(116, 42, .5)
     return f
 
 
