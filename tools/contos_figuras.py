@@ -110,6 +110,28 @@ def _pelo(estilo, r, cor, lazo):
         for k in range(3):
             tras.append(elipse(_n(r * 1.02 + k), _n(r * (.3 + .5 * k)), _n(r * .32), _n(r * .34), f=cor, s=LIÑA, sw=1.6))
         tras.append(elipse(_n(r * 1.02 + 3), _n(r * 1.72), 2.6, 2.6, f=lazo, s=LIÑA, sw=1.2))
+    elif estilo == "flequillo":
+        diante.append(ruta(f"M{-r*1.04} {r*.02} C{-r*1.12} {-r*1.42} {r*1.12} {-r*1.42} {r*1.04} {r*.02} "
+                           f"L{r*.82} {-r*.06} L{r*.76} {-r*.34} L{-r*.76} {-r*.34} L{-r*.82} {-r*.06} Z", f=cor, s=LIÑA, sw=1.6))
+        diante += [ruta(f"M{r*k} {-r*.72} L{r*k} {-r*.42}", s="#6a6466", sw=1.2) for k in (-.5, -.25, 0, .25, .5)]
+        return tras, diante
+    elif estilo == "calvo":
+        for l in (-1, 1):
+            tras.append(elipse(_n(l * r * .98), _n(-r * .18), _n(r * .24), _n(r * .34), f=cor, s=LIÑA, sw=1.4))
+        diante.append(ruta(f"M{-r*.42} {-r*.74} Q{-r*.2} {-r*.86} {r*.02} {-r*.86}", s="#ffffffcc", sw=2))
+        return tras, diante
+    elif estilo == "punta":
+        pts = [(-r * 1.04, -r * .1), (-r * 1.22, -r * .72), (-r * .82, -r * .72), (-r * .78, -r * 1.34), (-r * .32, -r * 1.04),
+               (-r * .04, -r * 1.52), (r * .28, -r * 1.06), (r * .74, -r * 1.36), (r * .78, -r * .76), (r * 1.22, -r * .72), (r * 1.04, -r * .1)]
+        tras.append(poli([(_n(a), _n(b)) for a, b in pts], f=cor, s=LIÑA, sw=1.6))
+    elif estilo == "monos":
+        for l in (-1, 1):
+            tras += [elipse(_n(l * r * .86), _n(-r * .92), _n(r * .42), _n(r * .4), f=cor, s=LIÑA, sw=1.6)]
+    elif estilo == "trenzas":
+        for l in (-1, 1):
+            for k in range(4):
+                tras.append(elipse(_n(l * r * (1.04 + .03 * k)), _n(r * (.15 + .42 * k)), _n(r * .27), _n(r * .3), f=cor, s=LIÑA, sw=1.6))
+            tras.append(elipse(_n(l * r * 1.13), _n(r * 1.8), 2.8, 2.8, f=lazo, s=LIÑA, sw=1.2))
     elif estilo == "cola":
         tras.append(ruta(f"M{-r*.3} {-r*.8} C{-r*1.7} {-r*1.5} {-r*2.1} {r*.2} {-r*1.5} {r*.7} "
                          f"C{-r*1.5} {0} {-r*1.1} {-r*.2} {-r*.6} {-r*.4} Z", f=cor, s=LIÑA, sw=1.6))
@@ -799,3 +821,118 @@ def arborino(x, y, t=1.0):
 def zapato(x, y, t=1.0, cor="#7a4a24"):
     return poner([ruta("M-11 4 L-11 -5 C-7 -8 -4 -6 -2 -3 C3 -2 11 -2 11 4 Z", f=cor, s=LIÑA, sw=1.4),
                   ruta("M-11 4 L11 4", s="#f7f3e3", sw=1.8), ruta("M-3 -2 L1 -5 M0 -1 L4 -4", s="#f7f3e3", sw=1)], e=t, dx=x, dy=y)
+
+
+# --- piezas de aula: bloques, carrito, muñeca, caja, conchas y fotos
+
+def bloque(x, y, w=10, h=7, cor="#e2574c"):
+    """Un bloque de juguete; (x, y) es el centro de su base."""
+    return [rrect(_n(x - w / 2), _n(y - h), w, h, 1.4, f=cor, s=LIÑA, sw=1.2),
+            ruta(f"M{_n(x-w/2+2)} {_n(y-h+2)} L{_n(x+w/2-2)} {_n(y-h+2)}", s="#ffffff99", sw=1)]
+
+
+BLOQUES = ("#e2574c", "#f2b92c", "#3c8dd9", "#57b38a", "#9a6fd4")
+
+
+def torre(x, chan_y, n, w=11, h=7, paso=0.0, desde=0):
+    f = []
+    for k in range(n):
+        f += bloque(x + (paso if k % 2 else 0), chan_y - k * h, w, h, BLOQUES[(k + desde) % 5])
+    return f
+
+
+def porta_aula(x, chan_y, w=34, h=66, cor="#7fb7a6"):
+    """El hueco de la puerta abierta, con el marco; lo que entra se pinta encima."""
+    return [rrect(x - w / 2 - 3, chan_y - h - 3, w + 6, h + 3, 2, f="#a8703c", s=LIÑA, sw=1.6),
+            rrect(x - w / 2, chan_y - h, w, h, 1, f="#dff1f7", s=LIÑA, sw=1.2),
+            poli([(x - w / 2, chan_y - h), (x - w / 2 + 7, chan_y - h + 5), (x - w / 2 + 7, chan_y - 3), (x - w / 2, chan_y)], f=cor, s=LIÑA, sw=1.3)]
+
+
+def carrito(x, chan_y, w=36, cor="#d8342c", asa=-1, dentro=()):
+    """Carrito de juguete: caja baja, dos ruedas y un asa al lado `asa`."""
+    ex = x + asa * w / 2
+    f = [ruta(f"M{_n(ex)} {chan_y-15} L{_n(ex+asa*7)} {chan_y-31}", s=LIÑA, sw=4.4),
+         ruta(f"M{_n(ex)} {chan_y-15} L{_n(ex+asa*7)} {chan_y-31}", s=cor, sw=2.4),
+         ruta(f"M{_n(ex+asa*3)} {chan_y-31} L{_n(ex+asa*11)} {chan_y-31}", s=LIÑA, sw=4)]
+    f += list(dentro)
+    f.append(ruta(f"M{_n(x-w/2)} {chan_y-19} L{_n(x+w/2)} {chan_y-19} L{_n(x+w/2-3)} {chan_y-7} L{_n(x-w/2+3)} {chan_y-7} Z", f=cor, s=LIÑA, sw=1.8))
+    for l in (-1, 1):
+        cx = _n(x + l * w * .3)
+        f += [elipse(cx, chan_y - 5, 5, 5, f="#374151", s=LIÑA, sw=1.4), elipse(cx, chan_y - 5, 1.6, 1.6, f="#f7f3e3")]
+    return f
+
+
+def boneca(x, y, t=1.0, vestido="#b99be6"):
+    """Muñeca de trapo; (x, y) es el centro de su base."""
+    f = [ruta("M-3 -2 L-4 2 M3 -2 L4 2", s=LIÑA, sw=3.4), ruta("M-3 -2 L-4 2 M3 -2 L4 2", s="#f6c39a", sw=1.8),
+         ruta("M-7 -1 L-3 -12 L3 -12 L7 -1 Z", f=vestido, s=LIÑA, sw=1.4),
+         ruta("M-3 -10 L-8 -6 M3 -10 L8 -6", s=LIÑA, sw=3.4), ruta("M-3 -10 L-8 -6 M3 -10 L8 -6", s="#f6c39a", sw=1.8),
+         elipse(-5.6, -17, 2.6, 3.6, f="#c8521c", s=LIÑA, sw=1), elipse(5.6, -17, 2.6, 3.6, f="#c8521c", s=LIÑA, sw=1),
+         elipse(0, -17, 6, 6, f="#ffd9bd", s=LIÑA, sw=1.4), ruta("M-6 -19 C-3 -25 3 -25 6 -19 C2 -21 -2 -21 -6 -19 Z", f="#c8521c", s=LIÑA, sw=1),
+         elipse(-2, -17, .9, 1.1, f=NEGRO), elipse(2, -17, .9, 1.1, f=NEGRO), ruta("M-2 -14 Q0 -12.6 2 -14", s=LIÑA, sw=1)]
+    return poner(f, e=t, dx=x, dy=y)
+
+
+def cuncha(x, y, t=1.0, cor="#f49ac1", raia=None):
+    """Concha en abanico; (x, y) es la charnela, abajo."""
+    f = [ruta("M0 0 L-9 -4 C-12 -10 -7 -14 -4 -12 C-3 -16 3 -16 4 -12 C7 -14 12 -10 9 -4 Z", f=cor, s=LIÑA, sw=1.4),
+         ruta("M0 -1 L-6 -10 M0 -1 L0 -12 M0 -1 L6 -10", s=raia or "#ffffffbb", sw=1.8 if raia else 1)]
+    return poner(f, e=t, dx=x, dy=y)
+
+
+def caixa(x, chan_y, w=34, h=16, cor="#c89a62", dentro=()):
+    """Caja de cartón abierta; `dentro` asoma por la boca."""
+    y = chan_y - h
+    f = [poli([(x - w / 2, y), (x - w / 2 - 6, y - 7), (x - w / 2 + 6, y - 8)], f="#dcb27c", s=LIÑA, sw=1.3),
+         poli([(x + w / 2, y), (x + w / 2 + 6, y - 7), (x + w / 2 - 6, y - 8)], f="#dcb27c", s=LIÑA, sw=1.3),
+         poli([(x - w / 2, y), (x - w / 2 + 5, y - 7), (x + w / 2 - 5, y - 7), (x + w / 2, y)], f="#8a6234", s=LIÑA, sw=1.2)]
+    f += list(dentro)
+    f += [rrect(_n(x - w / 2), _n(y), w, h, 1.5, f=cor, s=LIÑA, sw=1.6),
+          ruta(f"M{x} {_n(y+1)} L{x} {_n(y+6)}", s="#a8783f", sw=2.4)]
+    return f
+
+
+def espiña(x, y, t=1.0):
+    return poner([ruta("M-11 0 L8 0 M-6 -5 L-5 0 L-6 5 M-1 -5.6 L0 0 L-1 5.6 M4 -4.4 L5 0 L4 4.4", s=LIÑA, sw=3),
+                  ruta("M-11 0 L8 0 M-6 -5 L-5 0 L-6 5 M-1 -5.6 L0 0 L-1 5.6 M4 -4.4 L5 0 L4 4.4", s="#f7f3e3", sw=1.4),
+                  poli([(8, 0), (10, -6), (17, 0), (10, 6)], f="#f7f3e3", s=LIÑA, sw=1.3), elipse(12, -1.4, 1.2, 1.2, f=NEGRO),
+                  poli([(-11, 0), (-17, -6), (-14, 0), (-17, 6)], f="#f7f3e3", s=LIÑA, sw=1.3)], e=t, dx=x, dy=y)
+
+
+def carina(x, y, r, quen):
+    """Una cara de foto: avoa, nai, pai, bebe, neno, nena."""
+    pelo = {"avoa": "#e8e5e0", "nai": "#7a3f1d", "pai": "#3a2418", "bebe": "#c9a05a", "neno": "#6b4423", "nena": "#1f1a1a", "avoa2": "#f1efea"}[quen]
+    f = []
+    if quen == "avoa":
+        f.append(elipse(x, _n(y - r * 1.1), _n(r * .55), _n(r * .48), f=pelo, s=LIÑA, sw=1))
+    if quen == "nai":
+        f.append(elipse(x, _n(y + r * .2), _n(r * 1.35), _n(r * 1.35), f=pelo, s=LIÑA, sw=1))
+    if quen == "nena":
+        for l in (-1, 1):
+            f.append(elipse(_n(x + l * r * 1.1), _n(y + r * .5), _n(r * .4), _n(r * .8), f=pelo, s=LIÑA, sw=1))
+    f.append(elipse(x, y, r, r, f="#f6c39a", s=LIÑA, sw=1.2))
+    if quen == "bebe":
+        f.append(ruta(f"M{x} {_n(y-r)} q{_n(r*.5)} {_n(-r*.6)} {_n(r*.1)} {_n(-r*.7)}", s=pelo, sw=1.6))
+    else:
+        f.append(ruta(f"M{_n(x-r)} {_n(y-r*.1)} C{_n(x-r)} {_n(y-r*1.35)} {_n(x+r)} {_n(y-r*1.35)} {_n(x+r)} {_n(y-r*.1)} "
+                      f"C{_n(x+r*.4)} {_n(y-r*.7)} {_n(x-r*.4)} {_n(y-r*.5)} {_n(x-r)} {_n(y-r*.1)} Z", f=pelo, s=LIÑA, sw=1))
+    for l in (-1, 1):
+        f.append(elipse(_n(x + l * r * .36), _n(y + r * .05), _n(r * .11), _n(r * .14), f=NEGRO))
+        if quen == "avoa":
+            f.append(elipse(_n(x + l * r * .36), _n(y + r * .05), _n(r * .3), _n(r * .28), s="#8a5a2b", sw=1))
+    if quen == "pai":
+        f.append(ruta(f"M{_n(x-r*.8)} {_n(y+r*.35)} C{_n(x-r*.6)} {_n(y+r*1.2)} {_n(x+r*.6)} {_n(y+r*1.2)} {_n(x+r*.8)} {_n(y+r*.35)} "
+                      f"Q{x} {_n(y+r*.75)} {_n(x-r*.8)} {_n(y+r*.35)} Z", f=pelo))
+    if quen == "bebe":
+        f.append(elipse(x, _n(y + r * .52), _n(r * .24), _n(r * .2), f="#8f1d2c"))
+    else:
+        f.append(ruta(f"M{_n(x-r*.34)} {_n(y+r*.48)} Q{x} {_n(y+r*.76)} {_n(x+r*.34)} {_n(y+r*.48)}", s="#3b2414" if quen != "pai" else "#ffffff", sw=1.1))
+    return f
+
+
+def foto(x, y, w, h, caras):
+    """Foto de familia con marco; `caras` son (dx, dy, radio, quién) desde la esquina."""
+    f = [rrect(x, y, w, h, 2.5, f="#f7f3e3", s=LIÑA, sw=1.8), rrect(x + 2.5, y + 2.5, w - 5, h - 5, 1, f="#bfe6f5", s="#a8703c", sw=1.2)]
+    for dx, dy, r, quen in caras:
+        f += carina(x + dx, y + dy, r, quen)
+    return f

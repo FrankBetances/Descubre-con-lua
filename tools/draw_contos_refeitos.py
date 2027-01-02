@@ -11,6 +11,7 @@ figuras salen de `contos_figuras.py` y Lúa es la de `draw_contos.py`.
 from __future__ import annotations
 
 import json
+import re
 import math
 import sys
 from pathlib import Path
@@ -844,13 +845,144 @@ ESCENAS = {f"conto_{c}_s1_{i}": (globals()[f"conto_{c}_s1_{i}"], nota)
            for c, notas in NOTAS.items() for i, nota in enumerate(notas, 1)}
 
 
+def _sumar() -> None:
+    """Las escenas de los cuentos de cada edad viven en su propio fichero."""
+    import importlib
+    for f in sorted(Path(__file__).resolve().parent.glob("debuxos_*.py")):
+        ESCENAS.update(importlib.import_module(f.stem).ESCENAS)
+
+
+def _absoluta(d: str) -> str:
+    """La app solo pinta M, L, Q, C y Z en mayúsculas. Una orden relativa se
+    escribe en absoluto: en el móvil saldría torcida o no saldría."""
+    if not re.search(r"[a-z]", d):
+        return d
+    pares = {"M": 1, "L": 1, "Q": 2, "C": 3}
+    sae, x, y, ini, orde = [], 0.0, 0.0, (0.0, 0.0), None
+    pezas = re.findall(r"[A-Za-z]|-?\d*\.?\d+(?:e-?\d+)?", d)
+    i = 0
+    while i < len(pezas):
+        if pezas[i].isalpha():
+            orde, i = pezas[i], i + 1
+            if orde in "Zz":
+                sae.append("Z")
+                x, y = ini
+                continue
+        n = pares[orde.upper()]
+        nums = [float(v) for v in pezas[i:i + 2 * n]]
+        i += 2 * n
+        if orde.islower():
+            nums = [v + (x if k % 2 == 0 else y) for k, v in enumerate(nums)]
+        x, y = nums[-2:]
+        if orde.upper() == "M":
+            ini = (x, y)
+        sae.append(orde.upper() + " ".join(f"{v:.2f}".rstrip("0").rstrip(".") for v in nums))
+        if orde in "Mm":
+            orde = "L" if orde == "M" else "l"
+    return " ".join(sae)
+
+
+MARXE = (-4.0, -4.0, 164.0, 104.0)
+
+
+def _puntos(f: dict) -> list[tuple[list, bool]]:
+    """Los trazos de una forma como puntos seguidos: [(puntos, cerrado)]."""
+    if f["t"] == "elipse":
+        return [([(f["cx"] + f["rx"] * math.cos(math.tau * k / 48), f["cy"] + f["ry"] * math.sin(math.tau * k / 48))
+                  for k in range(48)], True)]
+    if f["t"] == "poli":
+        return [([tuple(q) for q in f["p"]], True)]
+    if f["t"] == "rrect":
+        x, y, w, h, r = f["x"], f["y"], f["w"], f["h"], min(f.get("r", 0), f["w"] / 2, f["h"] / 2)
+        pts = []
+        for cx, cy, a in ((x + w - r, y + r, -90), (x + w - r, y + h - r, 0), (x + r, y + h - r, 90), (x + r, y + r, 180)):
+            pts += [(cx + r * math.cos(math.radians(a + 15 * k)), cy + r * math.sin(math.radians(a + 15 * k))) for k in range(7)]
+        return [(pts, True)]
+    trazos, act = [], []
+    for o, resto in re.findall(r"([MLQCZ])([^MLQCZ]*)", f["d"]):
+        v = [float(n) for n in re.findall(r"-?\d*\.?\d+", resto)]
+        if o == "Z":
+            if act:
+                trazos.append((act, True))
+            act = act[:1] if act else []
+            continue
+        ps = list(zip(v[0::2], v[1::2]))
+        if o == "M":
+            if len(act) > 1:
+                trazos.append((act, False))
+            act, ps = ps[:1], ps[1:]
+            o = "L"
+        paso = {"L": 1, "Q": 2, "C": 3}[o]
+        for i in range(0, len(ps), paso):
+            b = [act[-1], *ps[i:i + paso]]
+            for k in range(1, 2 if o == "L" else 13):
+                t = k / (1 if o == "L" else 12)
+                q = b
+                while len(q) > 1:
+                    q = [((1 - t) * a[0] + t * c[0], (1 - t) * a[1] + t * c[1]) for a, c in zip(q, q[1:])]
+                act.append(q[0])
+    if len(act) > 1:
+        trazos.append((act, False))
+    return trazos
+
+
+def _dentro(f: dict) -> list[dict]:
+    """Lo que se sale del dibujo se recorta: no se vería y el control de
+    láminas lo cuenta como un error."""
+    x0, y0, x1, y1 = MARXE
+    trazos = _puntos(f)
+    todos = [q for pts, _ in trazos for q in pts]
+    if all(x0 - 2 <= x <= x1 + 2 and y0 - 2 <= y <= y1 + 2 for x, y in todos):
+        if f["t"] != "ruta":
+            return [f]
+        v = [float(n) for n in re.findall(r"-?\d*\.?\d+", f["d"])]
+        if all(x0 - 2 <= x <= x1 + 2 for x in v[0::2]) and all(y0 - 2 <= y <= y1 + 2 for y in v[1::2]):
+            return [f]
+    bordes = ((0, x0, 1), (0, x1, -1), (1, y0, 1), (1, y1, -1))
+
+    def corte(a, b, e, lim):
+        t = (lim - a[e]) / (b[e] - a[e])
+        return (a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1]))
+
+    d = ""
+    for pts, cerrado in trazos:
+        if cerrado or f.get("f"):
+            for e, lim, s in bordes:
+                novo = []
+                for a, b in zip(pts, pts[1:] + pts[:1]):
+                    da, db = (a[e] - lim) * s >= 0, (b[e] - lim) * s >= 0
+                    if da:
+                        novo.append(a)
+                    if da != db:
+                        novo.append(corte(a, b, e, lim))
+                pts = novo
+                if not pts:
+                    break
+            anacos = [(pts, "Z")] if len(pts) > 2 else []
+        else:
+            anacos, act = [], []
+            for q in pts:
+                if x0 <= q[0] <= x1 and y0 <= q[1] <= y1:
+                    act.append(q)
+                elif act:
+                    anacos.append((act, ""))
+                    act = []
+            anacos = [a for a in [*anacos, (act, "")] if len(a[0]) > 1]
+        for ps, fin in anacos:
+            d += "M" + " L".join(f"{x:.2f} {y:.2f}" for x, y in ps) + fin + " "
+    if not d:
+        return []
+    return [{"t": "ruta", "d": d.strip(), **{k: v for k, v in f.items() if k in ("f", "s", "sw", "fr", "regla", "fillRule")}}]
+
+
 def texto(clave: str) -> str:
     fabrica, nota = ESCENAS[clave]
-    doc = {"vb": 160, "vh": 100, "nota": nota, "generado": "tools/draw_contos_refeitos.py", "formas": fabrica()}
+    doc = {"vb": 160, "vh": 100, "nota": nota, "generado": "tools/draw_contos_refeitos.py", "formas": [n for f in fabrica() for n in _dentro({**f, "d": _absoluta(f["d"])} if "d" in f else f)]}
     return json.dumps(doc, ensure_ascii=False, indent=2) + "\n"
 
 
 def main() -> int:
+    _sumar()
     comprobar = "--check" in sys.argv
     mal = []
     for clave in ESCENAS:

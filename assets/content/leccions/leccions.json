@@ -160332,20 +160332,10 @@
          }
         },
         "mais": {
-         "gl": "«O xeo no zume», semana 23, para quen xa as di: engade «Alien», «Dog» e «Cat», deste mes, e proba a frase do paso seguinte, «Never touch hot glass!».",
-         "es": "«El hielo en el zumo», semana 23, para quien ya las dice: añade «Alien», «Dog» y «Cat», de este mes, y prueba la frase del paso siguiente, «Never touch hot glass!».",
+         "gl": "«O xeo no zume», semana 23, para quen xa as di: engade «Dog», «Cat» e «Hat on, hat off», deste mes, e proba a frase do paso seguinte, «Never touch hot glass!».",
+         "es": "«El hielo en el zumo», semana 23, para quien ya las dice: añade «Dog», «Cat» y «Hat on, hat off», de este mes, y prueba la frase del paso siguiente, «Never touch hot glass!».",
          "en": "Never touch hot glass!",
          "pezas": [
-          {
-           "en": "Alien",
-           "gl": "Extraterrestre",
-           "es": "Extraterrestre",
-           "xesto": {
-            "gl": "Antenas cos dedos",
-            "es": "Antenas con los dedos"
-           },
-           "lamina": "pal_cur_alien"
-          },
           {
            "en": "Dog",
            "gl": "Can",
@@ -160365,61 +160355,71 @@
             "es": "Andar a cuatro patas arqueando la espalda"
            },
            "lamina": "pal_cat"
+          },
+          {
+           "en": "Hat on, hat off",
+           "gl": "Gorro posto, gorro fóra",
+           "es": "Gorro puesto, gorro fuera",
+           "xesto": {
+            "gl": "Poñer e quitar o gorro",
+            "es": "Poner y quitar el gorro"
+           },
+           "lamina": "pal_hat_on_hat_off"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 23 · «O xeo no zume» · máis): \"Alien\", mentres botas a auga.",
-           "es": "En el baño (sem. 23 · «El hielo en el zumo» · más): \"Alien\", mientras echas el agua.",
-           "en": "Alien",
+           "gl": "No baño (sem. 23 · «O xeo no zume» · máis): \"Dog\", mentres botas a auga.",
+           "es": "En el baño (sem. 23 · «El hielo en el zumo» · más): \"Dog\", mientras echas el agua.",
+           "en": "Dog",
            "xesto": {
-            "gl": "Antenas cos dedos",
-            "es": "Antenas con los dedos"
+            "gl": "Poñer as mans de orellas e dicir guau",
+            "es": "Poner las manos de orejas y decir guau"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 23 · «O xeo no zume» · máis): \"Alien\", ao sentar á mesa.",
-           "es": "En la comida (sem. 23 · «El hielo en el zumo» · más): \"Alien\", al sentar a la mesa.",
-           "en": "Alien",
+           "gl": "Na comida (sem. 23 · «O xeo no zume» · máis): \"Dog\", ao sentar á mesa.",
+           "es": "En la comida (sem. 23 · «El hielo en el zumo» · más): \"Dog\", al sentar a la mesa.",
+           "en": "Dog",
            "xesto": {
-            "gl": "Antenas cos dedos",
-            "es": "Antenas con los dedos"
+            "gl": "Poñer as mans de orellas e dicir guau",
+            "es": "Poner las manos de orejas y decir guau"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 23 · «O xeo no zume» · máis): \"Alien\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 23 · «El hielo en el zumo» · más): \"Alien\", mirando por la ventana en la silla.",
-           "en": "Alien",
+           "gl": "No coche (sem. 23 · «O xeo no zume» · máis): \"Dog\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 23 · «El hielo en el zumo» · más): \"Dog\", mirando por la ventana en la silla.",
+           "en": "Dog",
            "xesto": {
-            "gl": "Antenas cos dedos",
-            "es": "Antenas con los dedos"
+            "gl": "Poñer as mans de orellas e dicir guau",
+            "es": "Poner las manos de orejas y decir guau"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 23 · «O xeo no zume» · máis): \"Alien\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 23 · «El hielo en el zumo» · más): \"Alien\", mientras ponemos la ropa.",
-           "en": "Alien",
+           "gl": "Ao vestirse (sem. 23 · «O xeo no zume» · máis): \"Dog\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 23 · «El hielo en el zumo» · más): \"Dog\", mientras ponemos la ropa.",
+           "en": "Dog",
            "xesto": {
-            "gl": "Antenas cos dedos",
-            "es": "Antenas con los dedos"
+            "gl": "Poñer as mans de orellas e dicir guau",
+            "es": "Poner las manos de orejas y decir guau"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 23 · «O xeo no zume» · máis): \"Alien\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 23 · «El hielo en el zumo» · más): \"Alien\", con voz suave antes del cuento.",
-           "en": "Alien",
+           "gl": "Antes de durmir (sem. 23 · «O xeo no zume» · máis): \"Dog\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 23 · «El hielo en el zumo» · más): \"Dog\", con voz suave antes del cuento.",
+           "en": "Dog",
            "xesto": {
-            "gl": "Antenas cos dedos",
-            "es": "Antenas con los dedos"
+            "gl": "Poñer as mans de orellas e dicir guau",
+            "es": "Poner las manos de orejas y decir guau"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 23 · «O xeo no zume» · máis): \"Alien\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 23 · «El hielo en el zumo» · más): \"Alien\", al aire libre con su gesto.",
-           "en": "Alien",
+           "gl": "No parque (sem. 23 · «O xeo no zume» · máis): \"Dog\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 23 · «El hielo en el zumo» · más): \"Dog\", al aire libre con su gesto.",
+           "en": "Dog",
            "xesto": {
-            "gl": "Antenas cos dedos",
-            "es": "Antenas con los dedos"
+            "gl": "Poñer as mans de orellas e dicir guau",
+            "es": "Poner las manos de orejas y decir guau"
            }
           }
          }
@@ -163400,8 +163400,8 @@
          }
         },
         "mais": {
-         "gl": "«O xeo no zume», semana 24, para quen xa as di: engade «Bird», «Pet» e «Kitten», deste mes, e proba a frase do mes enteira, sen axuda, «Never touch hot glass!».",
-         "es": "«El hielo en el zumo», semana 24, para quien ya las dice: añade «Bird», «Pet» y «Kitten», de este mes, y prueba la frase del mes entera, sin ayuda, «Never touch hot glass!».",
+         "gl": "«O xeo no zume», semana 24, para quen xa as di: engade «Bird», «Purr» e «Pet», deste mes, e proba a frase do mes enteira, sen axuda, «Never touch hot glass!».",
+         "es": "«El hielo en el zumo», semana 24, para quien ya las dice: añade «Bird», «Purr» y «Pet», de este mes, y prueba la frase del mes entera, sin ayuda, «Never touch hot glass!».",
          "en": "Never touch hot glass!",
          "pezas": [
           {
@@ -163415,6 +163415,16 @@
            "lamina": "pal_bird"
           },
           {
+           "en": "Purr",
+           "gl": "Ronronar",
+           "es": "Ronronear",
+           "xesto": {
+            "gl": "Fregar a meixela na man coma un gato contento",
+            "es": "Frotar la mejilla en la mano como un gato contento"
+           },
+           "lamina": "pal_purr"
+          },
+          {
            "en": "Pet",
            "gl": "Mascota",
            "es": "Mascota",
@@ -163423,16 +163433,6 @@
             "es": "Acariciar"
            },
            "lamina": "pal_cur_pet"
-          },
-          {
-           "en": "Kitten",
-           "gl": "Gatiño",
-           "es": "Gatito",
-           "xesto": {
-            "gl": "Acariñar un gatiño de peluche",
-            "es": "Acariciar un gatito de peluche"
-           },
-           "lamina": "pal_kitten"
           }
          ],
          "rutinas": {

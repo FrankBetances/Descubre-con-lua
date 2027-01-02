@@ -42,6 +42,34 @@ RECHEO = re.compile(
     r"aprendeu que|aprendió que|a partir de ent|desde entón|desde entonces", re.I)
 
 
+# Palabras que solo son de una de las dos lenguas: si aparecen en la otra, es un
+# trozo sin traducir («ununha formiga» en el texto en castellano).
+ALLEAS = {
+    "es": set("""unha unhas ununha dunha nunha dun nun coa coas cos pola polas non neno nenos nena nenas
+        formiga formigas unlla unllas moito moita moitos moitas tamén máis pés mans auga ollos cando
+        despois chuvia neve calcetíns bágoas xesto xogo xogos amodo paseniño""".split()),
+    "gl": set("""una unos unas y los las muy mucho mucha muchos muchas también más pies manos agua ojos
+        cuando después lluvia nieve hormiga hormigas explota monstruo monstruos cocodrilo cocodrilos
+        columpio columpiarse escoba arena picor mordisco juego juegos hay hace despacio""".split()),
+}
+
+
+def doutra_lingua(x, onde=""):
+    """Los trozos de un cuento que llevan palabras de la otra lengua."""
+    if isinstance(x, dict):
+        for l, alleas in ALLEAS.items():
+            if isinstance(x.get(l), str):
+                sen_ingles = re.sub(r"“[^”]*”", " ", x[l].lower())
+                for w in re.findall(r"[a-záéíóúüñï]+", sen_ingles):
+                    if w in alleas:
+                        yield l, w, onde
+        for k, v in x.items():
+            yield from doutra_lingua(v, f"{onde}/{k}")
+    elif isinstance(x, list):
+        for i, v in enumerate(x, 1):
+            yield from doutra_lingua(v, f"{onde}/{i}")
+
+
 def clave(t: str) -> str:
     t = re.sub(r"[\s.!?,;:…]+$", "", t.strip().lower())
     return re.sub(r"\s+", " ", t)
@@ -59,6 +87,8 @@ def mirar(contos, semanas, steam) -> list[str]:
     for c in novos:
         cur, t = c["cursoId"], c["id"]
         pmin, pmax, wmin, wmax, emax = MEDIDAS[cur]
+        for l, w, onde in doutra_lingua(c):
+            erros.append(f"{t}: «{w}» no es de la lengua «{l}» ({onde[1:]})")
         for campo in ("ensina", "sinopse", "titulo"):
             for l in ("gl", "es"):
                 if not (c[campo].get(l) or "").strip():
@@ -160,8 +190,10 @@ def autotest(contos, semanas, steam) -> int:
     def palabra(c): c["misions"][1]["palabras"].pop(0)
     def significado(c): c["dicionario"][-1]["es"] = ""
     def ensina(c): c["ensina"]["gl"] = ""
+    def lingua(c): c["paginas"][0]["texto"]["es"] += " Una formiga."
+    def lingua_gl(c): c["sinopse"]["gl"] += " Un monstruo."
     mal = 0
-    for rompe in (relleno, ingles_de_mais, pregunta, dibuxo, palabra, significado, ensina):
+    for rompe in (lingua, lingua_gl, relleno, ingles_de_mais, pregunta, dibuxo, palabra, significado, ensina):
         cs = copy.deepcopy(contos)
         rompe(cs[i])
         if not mirar(cs, semanas, steam):

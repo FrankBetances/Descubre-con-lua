@@ -244,6 +244,11 @@ CLAVES_TEXTO_INGLES = {
 COMILLAS_EN_RE = re.compile(r"“([^”]+)”")
 
 
+PESO_DOS_CONTOS = json.loads(
+    (RAIZ / "tools/curriculo/ingles_dos_contos.json").read_text(encoding="utf-8")
+)["contos"]
+
+
 def _extraer_textos_en_json(obj) -> list[str]:
     """Extrae exclusivamente textos en inglés de los JSON de la app.
     En cuentos/asambleas, los campos en gl/es solo aportan citas explícitas en
@@ -253,14 +258,9 @@ def _extraer_textos_en_json(obj) -> list[str]:
         for el in obj:
             textos.extend(_extraer_textos_en_json(el))
     elif isinstance(obj, dict) and "misions" in obj:
-        # Un cuento rehecho: sus palabras pesan lo mismo estén en el texto o en
-        # una misión (en gallego, en castellano y en la lista), y su ficha de
-        # significados no cuenta. Así rehacer un cuento no le quita
-        # importancia a ninguna palabra.
-        suyas = dict.fromkeys(
-            w for p in obj["paginas"] + obj["misions"] for w in p["palabras"]
-        )
-        textos.extend(w for w in suyas for _ in range(3))
+        # Un cuento rehecho pesa lo mismo que antes de rehacerlo: cambiar cómo
+        # se cuenta no mueve la prioridad de ninguna palabra (O-20270102-1).
+        textos.extend(PESO_DOS_CONTOS[obj["id"]])
     elif isinstance(obj, dict):
         if obj.get("lang") == "en":
             for k in ("text", "speech"):
