@@ -1,0 +1,577 @@
+#!/usr/bin/env python3
+"""Láminas dos contos 036 a 040 (de 0 a 2 anos)."""
+from draw_contos_refeitos import *  # noqa: F401,F403
+from contos_figuras import _n, xiro_formas  # noqa: F401
+from debuxos_02_a import nb, liñas, CARME, UXIA
+from debuxos_02_b import sentada_chan, cabeza_de, tubiño, palmas
+from debuxos_02_c import adulta, cuarto
+from debuxos_02_d import mh, xeonllos, xanela
+from debuxos_02_e import sol_grande, pe_dedos, gota_auga, pato_goma, bano34, baneira
+
+
+# ------------------------------------------------------------ axudas comúns
+def pompa(x, y, r=10, pop=False):
+    """Pompa de xabón brillante; se `pop=True`, debúxase rebentando en gotiñas."""
+    if pop:
+        f = [elipse(x, y, r * .88, r * .88, s="#5eaee6", sw=1.3)]
+        for k in range(6):
+            a = math.radians(k * 60 + 18)
+            x0, y0 = _n(x + math.cos(a) * r * .7), _n(y + math.sin(a) * r * .7)
+            x1, y1 = _n(x + math.cos(a) * r * 1.45), _n(y + math.sin(a) * r * 1.45)
+            f.append(ruta(f"M{x0} {y0} L{x1} {y1}", s="#4a9ee0", sw=1.6))
+        f.append(elipse(_n(x + r * .9), _n(y + r * .5), 1.4, 1.8, f="#7fd0ff"))
+        return f
+    return [elipse(x, y, r, r, f="#bfeaff88", s="#5eaee6", sw=1.5),
+            ruta(f"M{_n(x-r*.55)} {_n(y-r*.25)} Q{_n(x-r*.45)} {_n(y-r*.6)} {_n(x-r*.12)} {_n(y-r*.62)}", s="#ffffffdd", sw=max(1.2, r * .13)),
+            elipse(_n(x + r * .36), _n(y + r * .34), _n(max(1.0, r * .18)), _n(max(.8, r * .13)), f="#f9a8d488"),
+            elipse(_n(x - r * .28), _n(y + r * .46), _n(max(.9, r * .14)), _n(max(.7, r * .1)), f="#fde68a88")]
+
+
+def varita_pompas(x, y, t=1.0, xiro=0):
+    f = [ruta("M0 10 L0 -4", s="#e2574c", sw=2.4),
+         elipse(0, -10, 4.6, 5.8, f="#d8f0ff88", s="#e2574c", sw=2.0)]
+    return xiro_formas(poner(f, e=t, dx=x, dy=y), xiro, x, y)
+
+
+def manta_chan(x=80, y=91, w=116, h=14, cor="#f8d88a", bordo="#e2874c"):
+    return [elipse(x, y, w / 2, h / 2, f=cor, s=bordo, sw=1.7),
+            ruta(f"M{x-w*.36} {y} Q{x} {y+h*.22} {x+w*.36} {y}", s="#ffffff88", sw=1.4)]
+
+
+def onda_vento(x, y, w=22, cor="#4aa3df"):
+    return [ruta(f"M{x} {y} Q{x+w*.45} {y-4} {x+w} {y-1}", s=cor, sw=1.7),
+            ruta(f"M{x+2} {y+5} Q{x+w*.5} {y+2} {x+w*.9} {y+6}", s="#8fd0f8", sw=1.4)]
+
+
+# ============================================================ 036 · Noela
+NOELA = dict(pel="#f6c39a", pelo="curto", cor_pelo="#3b2214", roupa="#fff8ec", perna="#f6c39a", pe=None)
+PAI36 = dict(tipo="adulta", pel="#f0b88e", pelo="curto", cor_pelo="#6b3f1c", roupa="#3f9a5e", pantalon="#3c5a80", zapatos="#7a4a24", manga_curta=True)
+
+
+def lunares_noela(x, chan_y, alto=46, pose="sentado"):
+    e = alto / 66.0
+    yc = chan_y - (20 if pose == "sentado" else 31) * e
+    cores = ("#f472b6", "#3fa3e8", "#ffd23f", "#57b38a", "#ee8a2b")
+    pts = ((-6, -3), (5, -2), (0, 5), (-7, 6), (6, 7))
+    return [elipse(_n(x + dx * e), _n(yc + dy * e), _n(2.1 * e), _n(2.1 * e), f=c) for (dx, dy), c in zip(pts, cores)]
+
+
+def horquilla_noela(x, chan_y, alto=46, pose="sentado", cab=(0, 0)):
+    e = alto / 66.0
+    cy = chan_y - (49 if pose == "sentado" else 61) * e + cab[1]
+    cx = x + cab[0]
+    return [rrect(_n(cx + 6 * e), _n(cy - 14 * e), _n(10 * e), _n(4.2 * e), 2, f="#f472b6", s=LIÑA, sw=1.2),
+            elipse(_n(cx + 15 * e), _n(cy - 12 * e), _n(2.6 * e), _n(2.6 * e), f="#f472b6", s=LIÑA, sw=1.1)]
+
+
+def noela(x, chan_y, alto=46, **kw):
+    pose = kw.get("pose", "sentado")
+    cab = kw.get("cab", (0, 0))
+    return nb(NOELA, x, chan_y, alto, **kw) + lunares_noela(x, chan_y, alto, pose) + horquilla_noela(x, chan_y, alto, pose, cab)
+
+
+def patio36():
+    f = fondo("#cbeeff") + sol_grande(20, 16, 9) + nube_ceo(132, 16, .85)
+    return f + [rrect(0, 64, 160, 36, 0, f="#8cc96c"), ruta("M0 64 L160 64", s="#5d9444", sw=2)]
+
+
+def conto_036_s4_1():
+    f = patio36() + manta_chan(70, 92, 108, 12)
+    f += pompa(26, 56, 7.5, pop=False) + pompa(38, 44, 6.2, pop=True) + pompa(58, 62, 6.0, pop=True)
+    f += pompa(86, 40, 17, pop=False)
+    f += noela(44, 93, 46, mira=(.6, -.5), boca="aberta", ollos="risa", man_e=(32, 64), man_d=(56, 68), braco=1.25)
+    f += mh((32, 64), NOELA["pel"], 3.2) + mh((56, 68), NOELA["pel"], 3.2)
+    f += adulta(PAI36, 128, 94, 90, ((110, 52), (106, 44)), ((144, 58), (138, 70)),
+                **sentada_chan(128, 94, 90, mira=(-1, -.1), boca="o"))
+    f += varita_pompas(106, 38, .92, -32) + mh((106, 44), PAI36["pel"], 3.6)
+    return f
+
+
+def conto_036_s4_2():
+    f = patio36() + manta_chan(70, 92, 108, 12)
+    f += pompa(78, 44, 21, pop=False)
+    f += noela(36, 94, 48, mira=(1, -.6), boca="o", ollos="grandes", man_d=(52, 62), man_e=(18, 80), braco=1.25)
+    f += mh((52, 62), NOELA["pel"], 3.2) + dedo((52, 62), (59, 56), NOELA["pel"], 2.3)
+    f += adulta(PAI36, 128, 94, 90, ((110, 58), (106, 68)), ((144, 58), (138, 70)),
+                **sentada_chan(128, 94, 90, mira=(-1, .1), boca="sorriso", ollos="abertos"))
+    f += varita_pompas(106, 64, .85, -18) + mh((106, 68), PAI36["pel"], 3.5)
+    return f
+
+
+def conto_036_s4_3():
+    f = patio36() + manta_chan(78, 92, 118, 12)
+    f += pompa(78, 22, 18, pop=False) + golpes(78, 22, 23, "#e2a03c", 4, -150, -30)
+    f += lua_icona(134, 90, 29, ollos="abertos", cabeza=-18)
+    f += noela(42, 94, 48, mira=(.8, -1.2), boca="o", ollos="grandes", man_d=(56, 56), man_e=(24, 80), braco=1.35, brazos="arriba")
+    f += mh((56, 56), NOELA["pel"], 3.2) + dedo((56, 56), (62, 47), NOELA["pel"], 2.3)
+    f += adulta(PAI36, 84, 94, 88, ((66, 62), (68, 74)), ((102, 62), (98, 74)),
+                **sentada_chan(84, 94, 88, mira=(0, -1.2), boca="sorriso", ollos="abertos"))
+    return f
+
+
+def conto_036_s4_4():
+    f = patio36() + arbore(124, 68, 46)
+    # pompa moi pequeniña arriba no ceo despexado
+    f += pompa(124, 12, 3.6, pop=False) + golpes(124, 12, 8, "#e2a03c", 4, -155, -25)
+    f += manta_chan(58, 92, 92, 11)
+    f += noela(44, 94, 46, mira=(1, -1.0), boca="aberta", ollos="risa", man_e=(22, 62), man_d=(62, 54), braco=1.35, brazos="arriba")
+    f += man_aberta(22, 60, .24, NOELA["pel"]) + liñas("M16 54 q-4 4 -3 10", "#6b4bb0", 1.7)
+    f += mh((62, 54), NOELA["pel"], 3.0) + dedo((62, 54), (70, 46), NOELA["pel"], 2.2)
+    f += adulta(PAI36, 94, 94, 88, ((76, 48), (82, 36)), ((112, 62), (108, 74)),
+                **sentada_chan(94, 94, 88, mira=(.6, -1.1), boca="sorriso", ollos="abertos"))
+    f += mh((82, 36), PAI36["pel"], 3.4)
+    return f
+
+
+def conto_036_s4_5():
+    f = patio36()
+    # papá sentado coas pernas estiradas e o zapato marrón en primeiro plano
+    f += adulta(PAI36, 112, 94, 90, ((94, 62), (96, 74)), ((132, 62), (128, 74)),
+                cadeira=(112, 80), sin_pernas=True, mira=(-1, 1.0), cabeza=(-3, 4), boca="o", ollos="grandes")
+    f += tubiño("M106 82 L80 90", PAI36["pantalon"], 11.5) + tubiño("M120 82 L134 91", PAI36["pantalon"], 11.5)
+    f += [elipse(75, 90, 9.5, 5.2, f=PAI36["zapatos"], s=LIÑA, sw=1.7),
+          elipse(137, 91, 8.2, 4.8, f=PAI36["zapatos"], s=LIÑA, sw=1.6)]
+    # pompa grande posada xusto no zapato marrón estalando en gotiñas
+    f += pompa(74, 71, 14, pop=True)
+    f += noela(34, 94, 48, mira=(1, .2), boca="aberta", ollos="risa", man_d=(53, 75), man_e=(16, 82), braco=1.25)
+    f += mh((53, 75), NOELA["pel"], 3.2) + dedo((53, 75), (61, 74), NOELA["pel"], 2.3)
+    return f
+
+
+# ============================================================ 037 · Aroa
+AROA = dict(pel="#f7c9a4", pelo="rizos", cor_pelo="#f2c94c", roupa="#d8342c", perna="#f7c9a4", pe=None)
+NAI37 = dict(tipo="adulta", pel="#f0b88e", pelo="melena", cor_pelo="#3b2214", roupa="#2f6fc4", falda="#2f6fc4", zapatos="#f0b88e", manga_curta=True)
+
+
+def sombreiro_aroa(x, chan_y, alto=42, pose="sentado", cab=(0, 0)):
+    e = alto / 66.0
+    cy = chan_y - (49 if pose == "sentado" else 61) * e + cab[1]
+    cx = x + cab[0]
+    return [ruta(f"M{_n(cx-15*e)} {_n(cy-15*e)} C{_n(cx-14*e)} {_n(cy-31*e)} {_n(cx+14*e)} {_n(cy-31*e)} {_n(cx+15*e)} {_n(cy-15*e)} Z",
+                 f=BRANCO, s=LIÑA, sw=1.5),
+            elipse(_n(cx), _n(cy - 15 * e), _n(22 * e), _n(4.5 * e), f=BRANCO, s=LIÑA, sw=1.5),
+            ruta(f"M{_n(cx-13*e)} {_n(cy-18*e)} Q{_n(cx)} {_n(cy-15*e)} {_n(cx+13*e)} {_n(cy-18*e)}", s="#d8342c", sw=2.0)]
+
+
+def aroa(x, chan_y, alto=42, **kw):
+    return nb(AROA, x, chan_y, alto, **kw) + sombreiro_aroa(x, chan_y, alto, kw.get("pose", "sentado"), kw.get("cab", (0, 0)))
+
+
+def praia(y=56, calmo=False):
+    f = fondo("#c4ecff") + sol_grande(138, 16, 10)
+    f += [rrect(0, 38, 160, 26, 0, f="#3fa3e8"), ruta("M0 38 L160 38", s="#2a7ab8", sw=1.6)]
+    if calmo:
+        f.append(ruta("M12 46 L48 46 M66 49 L110 49 M122 45 L148 45", s="#8ed4ff", sw=1.5))
+    else:
+        f.append(ruta("M10 46 q14 -4 28 0 M68 48 q16 -4 32 0 M118 45 q14 -4 28 0", s="#ffffffaa", sw=1.6))
+    f += [rrect(0, y, 160, 100 - y, 0, f="#f2d599"), ruta(f"M0 {y} L160 {y}", s="#c9a566", sw=1.5)]
+    # area mollada na beira
+    f += [rrect(0, y, 160, 14, 0, f="#d8b474")]
+    return f
+
+
+def ola_escuma(y=64, x0=0, x1=160, amp=5):
+    pts = [f"M{x0} {y}"]
+    step = 16
+    for x in range(x0, x1, step):
+        pts.append(f"Q{x+step/2} {y-amp} {min(x+step, x1)} {y}")
+    pts.append(f"L{x1} {y+10} L{x0} {y+10} Z")
+    return [ruta(" ".join(pts), f=BRANCO, s="#4aa3df", sw=1.5)]
+
+
+def conto_037_s1_1():
+    f = praia(62)
+    f += adulta(NAI37, 86, 94, 88, ((64, 58), (62, 66)), ((106, 58), (94, 66)),
+                pe_e=(76, 90), pe_d=(96, 90), mira=(-.3, .6), boca="aberta", ollos="risa")
+    f += aroa(72, 82, 42, pe_e=(60, 82), pe_d=(84, 82), man_e=(56, 70), man_d=(88, 70), mira=(0, 1.0), boca="o", ollos="grandes")
+    f += ola_escuma(82, 0, 160, 5) + golpes(72, 80, 10, "#3fa3e8", 4, -150, -30)
+    return f
+
+
+def conto_037_s1_2():
+    # primeiro plano dos pés na espuma da ola
+    f = praia(48) + ola_escuma(70, 0, 160, 6)
+    f += adulta(NAI37, 126, 92, 92, ((106, 54), (92, 58)), ((144, 60), (140, 72)),
+                pe_e=(114, 90), pe_d=(134, 90), mira=(-1, .6), boca="sorriso", ollos="risa")
+    f += aroa(58, 86, 54, sin_pernas=True, mira=(0, 1.1), boca="aberta", ollos="risa", man_e=(36, 72), man_d=(80, 72))
+    f += pe_dedos(42, 82, .95, AROA["pel"], -10) + pe_dedos(74, 82, .95, AROA["pel"], 10)
+    f += liñas("M30 70 q-4 5 -2 10 M86 70 q4 5 2 10", "#4aa3df", 1.8) + golpes(58, 66, 12, "#3fa3e8", 4, -150, -30)
+    return f
+
+
+def conto_037_s1_3():
+    f = praia(62, calmo=True)
+    # ola pequena que vén de lonxe á dereita, ben clara para sinalar
+    f += [ruta("M112 52 Q128 42 146 52 L148 58 L110 58 Z", f="#63b3ed", s=LIÑA, sw=1.4),
+          ruta("M114 52 Q128 45 144 52", s=BRANCO, sw=2.6)] + golpes(128, 40, 8, "#3fa3e8", 3, -135, -45)
+    f += adulta(NAI37, 54, 94, 88, ((36, 58), (44, 64)), ((74, 58), (66, 64)),
+                pe_e=(44, 90), pe_d=(64, 90), mira=(.8, .3), boca="o", ollos="grandes")
+    # Aroa xa ergue as dúas pernas ben altas rindo!
+    f += aroa(60, 78, 42, pe_e=(40, 62), pe_d=(82, 62), man_e=(42, 66), man_d=(78, 64), mira=(1, -.1), boca="aberta", ollos="risa")
+    return f
+
+
+def conto_037_s1_4():
+    f = praia(62, calmo=True)
+    # toalla seca á dereita con Lúa mirando
+    f += [rrect(112, 76, 40, 18, 4, f="#ffd85c", s="#d99a1e", sw=1.6)] + lua_icona(132, 87, 26, ollos="abertos", cabeza=-8)
+    f += adulta(NAI37, 50, 94, 88, ((32, 58), (40, 66)), ((70, 58), (66, 66)),
+                pe_e=(40, 90), pe_d=(60, 90), mira=(1, .3), boca="sorriso", ollos="abertos")
+    f += aroa(62, 78, 42, pe_e=(50, 82), pe_d=(74, 82), man_d=(86, 64), man_e=(46, 66), braco=1.35, mira=(1, .2), boca="sorriso", ollos="abertos")
+    f += man_aberta(88, 63, .26, AROA["pel"]) + liñas("M96 58 q4 -5 8 0 M96 68 q4 4 8 0", "#6b4bb0", 1.7)
+    return f
+
+
+def conto_037_s1_5():
+    f = praia(60)
+    # mamá sentada cara á esquerda (de costas ao mar da dereita), cara de susto visible!
+    f += [ruta("M94 58 Q126 38 160 54 L160 94 L82 94 Z", f="#63b3ed", s=LIÑA, sw=1.5),
+          ruta("M94 58 Q112 46 130 56 Q146 48 160 56", s=BRANCO, sw=3.2)]
+    f += adulta(NAI37, 74, 92, 88, ((54, 58), (58, 68)), ((92, 58), (88, 68)),
+                cadeira=(74, 72), pe_e=(56, 86), pe_d=(34, 84), mira=(-.8, .1), boca="o", ollos="grandes")
+    f += golpes(98, 62, 12, "#3fa3e8", 5, -90, 20)
+    # Aroa no colo, pés en alto rindo e sinalando a escuma da ola grande
+    f += aroa(58, 76, 40, pe_e=(36, 58), pe_d=(70, 56), man_d=(80, 58), man_e=(42, 62), braco=1.35, mira=(1, .1), boca="aberta", ollos="risa")
+    f += mh((80, 58), AROA["pel"], 3.0) + dedo((80, 58), (90, 56), AROA["pel"], 2.2)
+    return f
+
+
+# ============================================================ 038 · Pedro
+PEDRO = dict(pel="#f6c39a", pelo="curto", cor_pelo="#6b3f1c", roupa="#ee8a2b", perna="#3c5a80", pe="#7a4a24")
+NAI38 = dict(tipo="adulta", pel="#f3c29c", pelo="cola", cor_pelo="#c2531f", roupa="#f7f3e3", pantalon="#3c5a80", zapatos="#5a3a2a")
+
+
+def remolino(x, chan_y, alto=48, pose="de_pe", cab=(0, 0)):
+    e = alto / 66.0
+    cy = chan_y - (49 if pose == "sentado" else 61) * e + cab[1]
+    cx = x + cab[0]
+    return [ruta(f"M{_n(cx-3*e)} {_n(cy-19*e)} C{_n(cx-1*e)} {_n(cy-29*e)} {_n(cx+7*e)} {_n(cy-27*e)} {_n(cx+5*e)} {_n(cy-21*e)}", s="#6b3f1c", sw=2.6)]
+
+
+def pedro(x, chan_y, alto=48, **kw):
+    return nb(PEDRO, x, chan_y, alto, **kw) + remolino(x, chan_y, alto, kw.get("pose", "sentado"), kw.get("cab", (0, 0)))
+
+
+def peixe_amarelo(x, y, t=1.0, espello=False, boca_aberta=True):
+    """Peixe amarelo do acuario; mira cara á esquerda por defecto."""
+    f = [elipse(0, 0, 14, 9.5, f="#ffd23f", s=LIÑA, sw=1.7),
+         poli([(12, 0), (22, -8), (22, 8)], f="#f5b420", s=LIÑA, sw=1.6),
+         poli([(-2, -9), (5, -15), (9, -8)], f="#f5b420", s=LIÑA, sw=1.3),
+         elipse(-6, -2.5, 2.2, 2.5, f=NEGRO), elipse(-5.4, -3.3, .8, .9, f=BRANCO),
+         ruta("M1 -5 Q4 0 1 5", s="#d99416", sw=1.4)]
+    if boca_aberta:
+        f.append(elipse(-14.2, 1.4, 3.0, 3.6, f="#8f1d2c", s=LIÑA, sw=1.5))
+    else:
+        f.append(ruta("M-14 1 L-10 1", s=LIÑA, sw=1.6))
+    return poner(f, e=t, dx=x, dy=y, espello=espello)
+
+
+def burbullas(x, y, n=3):
+    pts = ((0, 0, 2.4), (-3, -8, 1.9), (2, -16, 1.5))[:n]
+    return [elipse(x + dx, y + dy, r, r, f="#d8f4ffaa", s="#7dd3fc", sw=1.2) for dx, dy, r in pts]
+
+
+def acuario_fondo(cx=88):
+    f = fondo("#254a73") + [rrect(0, 76, 160, 24, 0, f="#3a6085"), ruta("M0 76 L160 76", s="#1d3857", sw=2)]
+    # cristal do acuario á dereita
+    f += [rrect(cx, 6, 156 - cx, 72, 3, f="#38bdf866", s="#cbd5e1", sw=2.6),
+          ruta(f"M{cx+8} 12 L{cx+22} 34 M{cx+6} 26 L{cx+14} 38", s="#ffffff66", sw=2.0),
+          ruta(f"M{cx+14} 76 Q{cx+12} 62 {cx+18} 54 M{cx+48} 76 Q{cx+52} 60 {cx+46} 50", s="#22c55e", sw=3.2)]
+    return f
+
+
+def conto_038_s2_1():
+    f = acuario_fondo(86)
+    f += peixe_amarelo(122, 44, .95, boca_aberta=True) + burbullas(106, 40, 2)
+    f += adulta(NAI38, 28, 94, 88, ((12, 58), (18, 70)), ((44, 58), (38, 70)), mira=(1, .1), boca="sorriso")
+    f += pedro(64, 94, 50, pose="de_pe", mira=(1, -.3), boca="aberta", ollos="grandes", man_e=(84, 50), man_d=(84, 62), braco=1.35)
+    f += man_aberta(85, 50, .24, PEDRO["pel"]) + man_aberta(85, 62, .24, PEDRO["pel"])
+    f += golpes(86, 56, 7, "#ffd23f", 3, 140, 220)
+    return f
+
+
+def conto_038_s2_2():
+    # primeiro plano cara a cara co peixe amarelo de boca redonda aberta
+    f = fondo("#254a73") + [rrect(76, 4, 80, 92, 3, f="#38bdf877", s="#cbd5e1", sw=3.0),
+                            ruta("M86 12 L102 36", s="#ffffff66", sw=2.4)]
+    f += peixe_amarelo(118, 48, 1.55, boca_aberta=True) + burbullas(92, 44, 3)
+    f += adulta(NAI38, 20, 94, 88, ((8, 60), (14, 72)), ((36, 60), (32, 72)), mira=(1, -.1), boca="sorriso")
+    f += pedro(52, 96, 58, pose="de_pe", mira=(1.1, -.2), boca="sorriso", ollos="grandes", man_e=(36, 78), man_d=(68, 78))
+    return f
+
+
+def conto_038_s2_3():
+    f = acuario_fondo(82)
+    f += peixe_amarelo(112, 52, 1.25, boca_aberta=True) + burbullas(91, 46, 3)
+    f += adulta(NAI38, 22, 94, 88, ((8, 58), (14, 70)), ((36, 58), (34, 70)), mira=(1, .1), boca="sorriso", ollos="risa")
+    f += pedro(58, 94, 52, pose="de_pe", mira=(1.0, -.1), boca="o", ollos="grandes", man_e=(40, 76), man_d=(74, 76))
+    f += golpes(82, 48, 10, "#ffd23f", 4, -135, -45)
+    return f
+
+
+def conto_038_s2_4():
+    # dous momentos separados por barra branca no medio
+    f = [rrect(0, 0, 80, 100, 0, f="#254a73"), rrect(80, 0, 80, 100, 0, f="#254a73"),
+         rrect(44, 8, 34, 70, 2, f="#38bdf866", s="#cbd5e1", sw=2.0),
+         rrect(118, 8, 38, 70, 2, f="#38bdf866", s="#cbd5e1", sw=2.0),
+         rrect(0, 78, 160, 22, 0, f="#3a6085")]
+    # esquerda: mamá fai blub e o peixe marcha de costas
+    f += adulta(NAI38, 24, 94, 78, ((12, 60), (16, 70)), ((36, 60), (32, 70)), mira=(1, -.1), boca="o", ollos="grandes")
+    f += peixe_amarelo(62, 44, .78, espello=True, boca_aberta=False) + liñas("M48 44 L54 44 M49 48 L54 48", "#fde68a", 1.5)
+    # dereita: Pedro fai blub e o peixe volve cara a el
+    f += pedro(99, 94, 48, pose="de_pe", mira=(1, -.2), boca="o", ollos="risa", man_e=(86, 78), man_d=(112, 78))
+    f += peixe_amarelo(136, 48, .82, espello=False, boca_aberta=True) + burbullas(124, 44, 2)
+    f += [ruta("M80 0 L80 100", s=BRANCO, sw=3.2)]
+    return f
+
+
+def conto_038_s2_5():
+    f = bano34() + baneira(52, 96, 82, 24)
+    f += pedro(40, 84, 48, sin_pernas=True, mira=(1, .3), boca="o", ollos="grandes", man_e=(24, 72), man_d=(56, 72))
+    f += pato_goma(72, 70, 1.0)
+    f += [rrect(11, 76, 82, 20, 8, f="#f7f3e3", s=LIÑA, sw=1.9)]
+    # mamá tapa o riso coa man por debaixo dos ollos
+    f += adulta(NAI38, 124, 96, 92, ((106, 66), (118, 52)), ((142, 66), (138, 76)),
+                **sentada_chan(124, 96, 92, mira=(-1, .2), boca="aberta", ollos="risa"))
+    return f
+
+
+# ============================================================ 039 · Sira
+SIRA = dict(pel="#f6c39a", pelo="flequillo", cor_pelo="#1f1a1a", roupa="#fff8ec", perna="#f6c39a", pe=None)
+AVOA39 = dict(tipo="adulta", pel="#f3c29c", pelo="curto", cor_pelo="#d8d5ce", roupa="#b38ddb", falda="#4b5563", zapatos="#5a3a2a", manga_curta=True)
+AVO39 = dict(tipo="adulta", pel="#eeb58d", pelo="calvo", cor_pelo="#c8c4bc", roupa="#4a86d0", raias="#1f4a8a", pantalon="#4b5563", zapatos="#3b2a20")
+
+
+def cereixas_sira(x, chan_y, alto=46, pose="sentado"):
+    e = alto / 66.0
+    yc = chan_y - (20 if pose == "sentado" else 31) * e
+    return [ruta(f"M{_n(x-3*e)} {_n(yc+2*e)} Q{_n(x)} {_n(yc-6*e)} {_n(x+4*e)} {_n(yc-4*e)}", s="#3f9a5e", sw=1.5),
+            ruta(f"M{_n(x+4*e)} {_n(yc+3*e)} L{_n(x+4*e)} {_n(yc-4*e)}", s="#3f9a5e", sw=1.5),
+            elipse(_n(x - 3 * e), _n(yc + 3 * e), _n(3.2 * e), _n(3.2 * e), f="#d8342c", s=LIÑA, sw=1.1),
+            elipse(_n(x + 4 * e), _n(yc + 4 * e), _n(3.2 * e), _n(3.2 * e), f="#d8342c", s=LIÑA, sw=1.1)]
+
+
+def flequillo_voando(x, chan_y, alto=46, pose="sentado", cab=(0, 0)):
+    e = alto / 66.0
+    cy = chan_y - (49 if pose == "sentado" else 61) * e + cab[1]
+    cx = x + cab[0]
+    return [ruta(f"M{_n(cx-12*e)} {_n(cy-12*e)} Q{_n(cx-24*e)} {_n(cy-24*e)} {_n(cx-18*e)} {_n(cy-31*e)}", s="#1f1a1a", sw=3.4),
+            ruta(f"M{_n(cx-4*e)} {_n(cy-14*e)} Q{_n(cx-16*e)} {_n(cy-32*e)} {_n(cx-4*e)} {_n(cy-36*e)}", s="#1f1a1a", sw=3.2),
+            ruta(f"M{_n(cx+4*e)} {_n(cy-14*e)} Q{_n(cx-6*e)} {_n(cy-34*e)} {_n(cx+6*e)} {_n(cy-35*e)}", s="#1f1a1a", sw=2.8)]
+
+
+def sira(x, chan_y, alto=46, voando=False, **kw):
+    f = nb(SIRA, x, chan_y, alto, **kw) + cereixas_sira(x, chan_y, alto, kw.get("pose", "sentado"))
+    if voando:
+        f += flequillo_voando(x, chan_y, alto, kw.get("pose", "sentado"), kw.get("cab", (0, 0)))
+    return f
+
+
+def abanico_vermello(x, y, t=1.0, xiro=0):
+    f = [ruta("M0 10 L-16 -6 C-8 -16 8 -16 16 -6 Z", f="#d8342c", s=LIÑA, sw=1.6),
+         ruta("M0 10 L-8 -10 M0 10 L0 -12 M0 10 L8 -10", s="#ffd23f", sw=1.3)]
+    return xiro_formas(poner(f, e=t, dx=x, dy=y), xiro, x, y)
+
+
+def sombreiro_palla(x, y, t=1.0, xiro=0):
+    f = [elipse(0, 2, 18, 6, f="#f2cc6c", s=LIÑA, sw=1.7),
+         ruta("M-10 1 C-10 -12 10 -12 10 1 Z", f="#f2cc6c", s=LIÑA, sw=1.6),
+         ruta("M-10 -1 Q0 2 10 -1", s="#e2574c", sw=2.4)]
+    return xiro_formas(poner(f, e=t, dx=x, dy=y), xiro, x, y)
+
+
+def xardin39():
+    f = fondo("#dff5d8") + sol_grande(140, 14, 9) + [rrect(0, 62, 160, 38, 0, f="#8cc96c"), ruta("M0 62 L160 62", s="#5d9444", sw=2)]
+    f += arbore(24, 68, 52, "#5ea04d")
+    return f + [elipse(66, 90, 56, 10, f="#70ab52")]
+
+
+def conto_039_s3_1():
+    f = xardin39() + manta_chan(74, 92, 118, 12, "#fff3d1", "#e29a1e")
+    f += sira(48, 93, 46, voando=True, ollos="pechados", boca="sorriso", man_e=(32, 80), man_d=(64, 80))
+    f += onda_vento(68, 52, 22)
+    f += adulta(AVOA39, 122, 94, 90, ((102, 58), (94, 54)), ((140, 64), (134, 74)),
+                **sentada_chan(122, 94, 90, mira=(-1, .2), boca="sorriso", ollos="abertos"))
+    f += abanico_vermello(90, 50, 1.0, -30) + mh((94, 54), AVOA39["pel"], 3.6)
+    return f
+
+
+def conto_039_s3_2():
+    f = xardin39() + manta_chan(74, 92, 118, 12, "#fff3d1", "#e29a1e")
+    f += sira(48, 93, 46, mira=(1, -.1), boca="aberta", ollos="risa", man_e=(66, 68), man_d=(72, 68), braco=1.35)
+    f += abanico_vermello(74, 64, 1.0, 28) + mh((66, 68), SIRA["pel"], 3.4) + mh((72, 68), SIRA["pel"], 3.4)
+    f += onda_vento(84, 48, 22)
+    f += adulta(AVOA39, 122, 94, 90, ((102, 64), (104, 74)), ((140, 64), (134, 74)),
+                **sentada_chan(122, 94, 90, ollos="pechados", boca="sorriso"))
+    # pelo gris da avoa levantado polo vento
+    cx, cy, e = cabeza_de(122, 94, 90, **sentada_chan(122, 94, 90))
+    f += [ruta(f"M{cx-6} {cy-11} Q{cx+4} {cy-24} {cx+12} {cy-18}", s=AVOA39["cor_pelo"], sw=3.4),
+          ruta(f"M{cx+2} {cy-11} Q{cx+12} {cy-26} {cx+18} {cy-15}", s=AVOA39["cor_pelo"], sw=3.0)]
+    return f
+
+
+def conto_039_s3_3():
+    f = xardin39() + manta_chan(66, 92, 108, 12, "#fff3d1", "#e29a1e")
+    f += lua_icona(134, 92, 26, pose="durmida")
+    f += sira(46, 93, 46, voando=True, ollos="pechados", boca="sorriso", man_e=(32, 74), man_d=(58, 76))
+    # abanico diante pero por debaixo da cara para que se lle vexa o sorriso
+    f += abanico_vermello(58, 74, .92, -16) + mh((58, 76), SIRA["pel"], 3.4)
+    f += onda_vento(50, 56, 16)
+    f += adulta(AVOA39, 98, 94, 88, ((80, 64), (82, 74)), ((116, 64), (112, 74)),
+                **sentada_chan(98, 94, 88, mira=(-1, .2), boca="sorriso", ollos="abertos"))
+    return f
+
+
+def conto_039_s3_4():
+    f = xardin39() + manta_chan(74, 92, 118, 12, "#fff3d1", "#e29a1e")
+    f += abanico_vermello(78, 90, .82, 14)
+    f += sira(44, 93, 46, voando=True, mira=(.4, -.1), boca="aberta", ollos="risa", man_e=(26, 78), man_d=(64, 72), braco=1.35)
+    f += sombreiro_palla(68, 70, .92, 22) + mh((64, 72), SIRA["pel"], 3.5)
+    f += onda_vento(52, 54, 16)
+    f += adulta(AVOA39, 122, 94, 90, ((102, 62), (112, 64)), ((140, 62), (132, 64)),
+                **sentada_chan(122, 94, 90, mira=(-1, .2), boca="aberta", ollos="risa"))
+    f += palmas(122, 64, AVOA39["pel"], .2)
+    return f
+
+
+def conto_039_s3_5():
+    f = xardin39()
+    f += cadeira_madeira(110, 94, 34, 40)
+    f += adulta(AVO39, 110, 94, 90, ((92, 62), (94, 74)), ((128, 62), (124, 74)),
+                cadeira=(110, 74), pe_e=(98, 92), pe_d=(122, 92), mira=(-.3, -.3), boca="o", ollos="grandes")
+    # o único pelo longo do avó de pé!
+    cx, cy, e = cabeza_de(110, 94, 90, cadeira=(110, 74))
+    f += [ruta(f"M{cx} {cy-12} C{cx-2} {cy-22} {cx+3} {cy-29} {cx+1} {cy-36}", s="#4a4745", sw=2.6)]
+    f += golpes(cx, cy - 30, 8, "#e2a03c", 4, -155, -25)
+    f += sira(58, 94, 48, pose="de_pe", mira=(1, -.6), boca="aberta", ollos="risa", man_d=(84, 74), man_e=(38, 62), braco=1.35)
+    f += sombreiro_palla(34, 58, .88, -28) + mh((38, 62), SIRA["pel"], 3.4) + onda_vento(58, 42, 24)
+    f += adulta(AVOA39, 142, 94, 86, ((126, 62), (132, 68)), ((156, 62), (150, 70)),
+                mira=(-1, .1), boca="aberta", ollos="risa")
+    return f
+
+
+# ============================================================ 040 · Uxía
+NAI40 = dict(tipo="adulta", pel="#f6c39a", pelo="curto", cor_pelo="#f2c94c", roupa="#2f6fc4", falda="#2f6fc4", zapatos="#3b2a20", manga_curta=True)
+
+
+def pegada_man(x, y, t=1.0, cor="#2f6fc4"):
+    f = [elipse(0, 2, 5.5, 5.2, f=cor)]
+    for dx, dy in ((-5.5, -2), (-3, -6.5), (0, -7.8), (3, -6.5), (5.5, -3.5)):
+        f.append(elipse(dx, dy, 1.5, 2.8, f=cor))
+    return poner(f, e=t, dx=x, dy=y)
+
+
+def pegada_pe(x, y, t=1.0, cor="#2f6fc4"):
+    f = [elipse(0, 3, 4.4, 6.2, f=cor)]
+    for dx, dy, r in ((-3.5, -4.8, 1.5), (-1.4, -5.8, 1.2), (.7, -5.6, 1.1), (2.4, -4.8, 1.0), (3.8, -3.6, .9)):
+        f.append(elipse(dx, dy, r, r * 1.1, f=cor))
+    return poner(f, e=t, dx=x, dy=y)
+
+
+def caixa_recordos(x, chan_y=94, w=32, h=18, aberta=False):
+    top = chan_y - h
+    f = [rrect(x - w / 2, top, w, h, 2, f="#ffd23f", s=LIÑA, sw=1.7),
+         elipse(x - 7, top + h * .55, 2.4, 2.4, f="#e2574c"),
+         elipse(x + 7, top + h * .55, 2.4, 2.4, f="#3fa3e8")]
+    if aberta:
+        f.append(rrect(x - w / 2 - 2, top - 11, w + 4, 6, 2, f="#ee8a2b", s=LIÑA, sw=1.5))
+    else:
+        f.append(rrect(x - w / 2 - 2, top - 5, w + 4, 6, 2, f="#ee8a2b", s=LIÑA, sw=1.6))
+    return f
+
+
+def aula40():
+    f = cuarto("#fff4dc", "#d9a56b", "#a8703c", y=68)
+    for bx, by, cor in ((20, 14, "#e2574c"), (38, 18, "#3fa3e8"), (126, 14, "#57b38a"), (144, 18, "#f472b6")):
+        f += [ruta(f"M{bx} {by+7} L{bx} {by+20}", s="#9ca3af", sw=1.0), elipse(bx, by, 5.5, 6.8, f=cor, s=LIÑA, sw=1.2)]
+    return f
+
+
+def conto_040_s4_1():
+    f = aula40() + caixa_recordos(136, 94, 30, 18, aberta=True)
+    # cartolina branca coa pegada da man azul + prato de pintura azul
+    f += [rrect(52, 62, 54, 30, 2, f=BRANCO, s=LIÑA, sw=1.6)] + pegada_man(79, 77, 1.35, "#2f6fc4")
+    f += [elipse(58, 86, 8, 3.2, f="#2f6fc4", s=LIÑA, sw=1.2)]
+    f += nb(UXIA, 32, 95, 50, pose="de_pe", mira=(1, .3), boca="aberta", ollos="risa", man_d=(56, 74), man_e=(16, 80), braco=1.35)
+    f += mh((56, 74), "#2f6fc4", 3.6)
+    f += adulta(CARME, 122, 95, 88, ((104, 62), (96, 68)), ((140, 62), (134, 72)), mira=(-1, .3), boca="sorriso", ollos="risa")
+    return f
+
+
+def conto_040_s4_2():
+    f = aula40() + lua_icona(142, 93, 28, ollos="abertos", cabeza=-8)
+    # cartolina á vista coa man azul e a pegada do pé azul
+    f += [rrect(62, 66, 56, 28, 2, f=BRANCO, s=LIÑA, sw=1.6)] + pegada_man(78, 80, 1.0, "#2f6fc4") + pegada_pe(102, 80, 1.15, "#2f6fc4")
+    # Uxía en cadeira baixa co pé estendido recibindo cóxegas do pincel azul
+    f += cadeira_madeira(30, 95, 26, 36)
+    f += nb(UXIA, 30, 82, 48, pe=None, pe_e=(20, 90), pe_d=(54, 76), man_e=(14, 70), man_d=(46, 68), mira=(1, .3), boca="aberta", ollos="risa")
+    f += adulta(CARME, 102, 95, 86, ((84, 62), (66, 74)), ((120, 64), (114, 74)),
+                cadeira=(102, 76), sin_pernas=True, mira=(-1, .4), boca="sorriso", ollos="risa")
+    f += xeonllos(102, 76, falda=CARME["falda"], chan=95, w=14)
+    # pincel gordo azul tocando a planta do pé de Uxía
+    f += [ruta("M66 74 L55 77", s="#b9773f", sw=2.6), elipse(54, 77, 2.8, 2.0, f="#2f6fc4", s=LIÑA, sw=1.0)]
+    f += golpes(52, 68, 7, "#e2a03c", 3, -145, -45)
+    return f
+
+
+def conto_040_s4_3():
+    f = cuarto("#fff4dc", "#d9a56b", "#a8703c", y=68) + porta_aula(136, 70, 32, 60, "#5f8c7b")
+    f += adulta(NAI40, 128, 95, 88, ((110, 58), (104, 66)), ((146, 58), (140, 68)), mira=(-1, .1), boca="sorriso")
+    f += adulta(CARME, 30, 95, 86, ((14, 60), (18, 70)), ((48, 56), (54, 46)),
+                cadeira=(30, 74), sin_pernas=True, mira=(1, .2), boca="sorriso")
+    f += xeonllos(30, 74, falda=CARME["falda"], chan=95, w=14)
+    f += man_aberta(55, 44, .24, CARME["pel"]) + liñas("M62 40 q4 4 3 9", "#6b4bb0", 1.6)
+    # Uxía moi seria co beizo fóra mirando a caixa pechada
+    f += caixa_recordos(78, 95, 28, 17, aberta=False)
+    f += nb(UXIA, 78, 78, 50, pose="de_pe", mira=(0, .8), boca="pucheiro", ollos="preocupado", man_e=(62, 62), man_d=(94, 62))
+    return f
+
+
+def conto_040_s4_4():
+    f = aula40() + caixa_recordos(24, 95, 26, 16, aberta=False)
+    # aperta de grupo: as tres caras 100% despexadas e sorrindo!
+    f += xeonllos(58, 78, falda=CARME["falda"], chan=95, w=14) + xeonllos(112, 78, falda=NAI40["falda"], chan=95, w=14)
+    f += adulta(CARME, 58, 95, 86, ((42, 64), (48, 74)), ((74, 60), (80, 70)),
+                cadeira=(58, 78), sin_pernas=True, mira=(1, .2), boca="aberta", ollos="risa")
+    f += adulta(NAI40, 112, 95, 86, ((96, 60), (90, 70)), ((128, 64), (122, 74)),
+                cadeira=(112, 78), sin_pernas=True, mira=(-1, .2), boca="aberta", ollos="risa")
+    f += nb(UXIA, 85, 95, 50, pose="de_pe", mira=(0, -.1), boca="aberta", ollos="risa", man_e=(68, 72), man_d=(102, 72), braco=1.3)
+    f += golpes(85, 28, 12, "#e2a03c", 4, -150, -30)
+    return f
+
+
+def conto_040_s4_5():
+    f = aula40()
+    # Carme axeonllada co mandilón lila marcado cunha man azul ben grande!
+    f += xeonllos(58, 78, falda=CARME["falda"], chan=95, w=14)
+    f += adulta(CARME, 58, 95, 88, ((40, 62), (46, 72)), ((74, 62), (72, 74)),
+                cadeira=(58, 78), sin_pernas=True, mira=(1, .2), boca="sorriso", ollos="risa")
+    f += pegada_man(57, 71, 1.15, "#2f6fc4")
+    # Uxía abrazando a Carme coa man aínda azul (sen tapar a cara de Carme!)
+    f += nb(UXIA, 84, 95, 50, pose="de_pe", mira=(-1, -.2), boca="aberta", ollos="risa", man_e=(66, 62), man_d=(100, 72), braco=1.35)
+    f += mh((66, 62), "#2f6fc4", 3.5)
+    # mamá á dereita levándose as mans á cabeza rindo
+    f += adulta(NAI40, 130, 95, 88, ((112, 48), (116, 36)), ((148, 48), (144, 36)),
+                mira=(-1, .1), boca="aberta", ollos="risa")
+    f += golpes(130, 20, 11, "#e2a03c", 4, -150, -30)
+    return f
+
+
+_NOTAS = {
+    "036_s4": ("Noela toca as pompas pequenas e papá sopla unha enorme.", "Noela sinala a pompa grande sen tocala.",
+               "Noela e papá miran a pompa subindo.", "A pompa pequena no ceo por riba da árbore.",
+               "A pompa grande pousada no zapato marrón de papá."),
+    "037_s1": ("A ola molla os pés de Aroa.", "Os dediños de Aroa móvense na escuma.",
+               "Aroa xa ergue os pés ao ver a ola de lonxe.", "Aroa chama a ola co mar en calma.",
+               "A ola grande molla o cu de mamá."),
+    "038_s2": ("Pedro tenta abrazar o peixe detrás do cristal.", "O peixe amarelo coa boca redonda aberta.",
+               "Pedro e o peixe fan boca de peixe á vez.", "O peixe marcha con mamá e volve con Pedro.",
+               "Pedro fai blub ao pato de goma no baño."),
+    "039_s3": ("A avoa abanica a Sira e voa o flequillo.", "Sira abanica a avoa co abanico vermello.",
+               "Sira abanícase a si mesma na sombra.", "Sira fai vento co sombreiro de palla.",
+               "O único pelo do avó ponse de pé."),
+    "040_s4": ("Uxía deixa a pegada da man azul na cartolina.", "Carme pinta o pé de Uxía e queda a pegada.",
+               "Uxía queda moi seria ao dicir adeus.", "Aperta de grupo de Carme, mamá e Uxía.",
+               "Uxía deixa a man azul no mandilón de Carme."),
+}
+ESCENAS = {f"conto_{c}_{i}": (globals()[f"conto_{c}_{i}"], n) for c, notas in _NOTAS.items() for i, n in enumerate(notas, 1)}

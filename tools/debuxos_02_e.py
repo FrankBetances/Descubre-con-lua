@@ -346,7 +346,7 @@ def conto_031_s3_2():
 def conto_031_s3_3():
     f = terraza(76)
     # primeiro plano do testo: o feixón inchado e a raíz branca dentro da terra apartada
-    f += rut(30, 84, 52, mira=(1, .2), boca="o", ollos="grandes", man_d=(48, 66), man_e=(14, 76))
+    f += rut(26, 84, 52, mira=(1, .2), boca="o", ollos="grandes", man_d=(44, 66), man_e=(12, 76))
     f += testo(82, 99, 86, 42, terra=False)
     f += [elipse(82, 60, 40, 12, f="#6b4423", s=LIÑA, sw=1.6),
           elipse(78, 60, 22, 8.5, f="#3d230e")]
@@ -362,8 +362,11 @@ def conto_031_s3_3():
 def conto_031_s3_4():
     f = terraza() + testo(82, 94, 50, 28)
     f += lua_icona(18, 94, 34, ollos="abertos", cabeza=10)
-    f += rut(48, 94, 46, mira=(1, .1), boca="sorriso", ollos="risa", man_d=(74, 65), man_e=(32, 82), braco=1.45)
-    f += xiro_formas(man_aberta(74, 65, .25, RUT["pel"]), 85, 74, 65) + golpes(74, 57, 6, "#e2a03c", 3, -135, -45)
+    f += rut(48, 94, 46, mira=(1, .1), boca="sorriso", ollos="risa", man_d=(80, 65), man_e=(32, 82), braco=1.55)
+    # man aberta plana apoiada enriba da terra (dando palmadiñas)
+    f += [elipse(80, 65.5, 5.4, 2.8, f=RUT["pel"], s=LIÑA, sw=1.4),
+          ruta("M76 63.5 L75 61 M79 63 L79 60 M82 63 L83 60 M84.5 64 L86 62", s=RUT["pel"], sw=2.1)]
+    f += golpes(80, 56, 6, "#e2a03c", 3, -135, -45)
     f += adulta(AVOA31, 126, 96, 92, ((104, 64), (92, 64)), ((144, 68), (138, 76)), **sentada_chan(126, 96, 92, mira=(-1, .5), boca="sorriso", ollos="risa"))
     f += mh((92, 64), AVOA31["pel"], 4)
     return f
@@ -726,10 +729,9 @@ def conto_035_s3_2():
 def conto_035_s3_3():
     f = bano35() + porta_aula(142, 68, 24, 50, "#7fb7a6") + lua_icona(142, 74, 30, ollos="abertos", cabeza=-8)
     f += banquino(70, 96, 38, 14)
-    f += nb(TIAGO, 70, 81, 50, pose="de_pe", mira=(0, .3), boca="o", ollos="grandes", man_e=(54, 70), man_d=(86, 70))
-    # xabón asomando por arriba da montaña sen tocar a boca nin o queixo
-    f += xabon(70, 57, .78, -8)
-    f += escuma(70, 74, 1.75) + escuma(70, 65, 1.30) + escuma(70, 60, .82)
+    f += nb(TIAGO, 70, 81, 52, pose="de_pe", mira=(0, .3), boca="o", ollos="grandes", man_e=(54, 70), man_d=(86, 70))
+    # montaña enorme de escuma branca e o xabón azul asomando arriba sen tocar a cara
+    f += escuma(70, 74, 1.75) + escuma(70, 66, 1.25) + escuma(70, 61, .78) + xabon(70, 56, .74, -8)
     f += golpes(40, 68, 8, "#e2a03c", 3, -160, -80) + golpes(100, 68, 8, "#e2a03c", 3, -100, -20)
     return f
 
@@ -737,18 +739,18 @@ def conto_035_s3_3():
 def conto_035_s3_4():
     f = bano35()
     # mesa baixa de comer á dereita con dous pratos e dúas culleres ben visibles
-    f += mesa(134, 74, 48, 16)
-    f += [elipse(124, 56, 7.5, 2.8, f=BRANCO, s=LIÑA, sw=1.2), elipse(144, 56, 7.5, 2.8, f=BRANCO, s=LIÑA, sw=1.2),
-          ruta("M134 59 L134 51", s="#8a94a6", sw=1.8), elipse(134, 50, 2.2, 3.0, f="#cbd5e1", s="#64748b", sw=1),
-          ruta("M154 59 L154 51", s="#8a94a6", sw=1.8), elipse(154, 50, 2.2, 3.0, f="#cbd5e1", s="#64748b", sw=1)]
+    f += mesa(130, 74, 48, 16)
+    f += [elipse(120, 56, 7.5, 2.8, f=BRANCO, s=LIÑA, sw=1.2), elipse(140, 56, 7.5, 2.8, f=BRANCO, s=LIÑA, sw=1.2),
+          ruta("M130 59 L130 51", s="#8a94a6", sw=1.8), elipse(130, 50, 2.2, 3.0, f="#cbd5e1", s="#64748b", sw=1),
+          ruta("M150 59 L150 51", s="#8a94a6", sw=1.8), elipse(150, 50, 2.2, 3.0, f="#cbd5e1", s="#64748b", sw=1)]
     f += nb(TIAGO, 40, 96, 48, pose="de_pe", mira=(1, -.2), boca="aberta", ollos="risa", man_e=(60, 64), man_d=(72, 60), braco=1.35)
     f += man_aberta(60, 62, .26, TIAGO["pel"]) + man_aberta(73, 58, .26, TIAGO["pel"])
     f += gota_auga(56, 70, .42) + gota_auga(77, 66, .42)
     # Carme axeonllada e inclinada cara ás mans limpas, cheirándoas cos ollos pechados
-    f += xeonllos(110, 78, falda=CARME["falda"], chan=96, w=15)
-    f += adulta(CARME, 110, 96, 94, ((94, 70), (96, 80)), ((120, 70), (118, 80)),
-                cadeira=(110, 78), sin_pernas=True, inclina=-18, cabeza=(-4, 4), mira=(-1, .4), ollos="pechados", boca="sorriso")
-    f += liñas("M78 52 q4 -4 8 0 M80 46 q4 -3 8 0", "#e2a03c", 1.8)
+    f += xeonllos(108, 78, falda=CARME["falda"], chan=96, w=15)
+    f += adulta(CARME, 108, 96, 94, ((88, 68), (92, 80)), ((116, 68), (118, 80)),
+                cadeira=(108, 78), sin_pernas=True, inclina=-16, cabeza=(-2, -1), mira=(-1, .4), ollos="pechados", boca="sorriso")
+    f += liñas("M76 52 q4 -4 8 0 M78 46 q4 -3 8 0", "#e2a03c", 1.8)
     return f
 
 
