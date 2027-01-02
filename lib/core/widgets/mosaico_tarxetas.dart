@@ -176,10 +176,14 @@ class _Tarxeta extends StatelessWidget {
 Future<void> abrirPantallaTarxeta(
   BuildContext context, {
   required String id,
-  required String titulo,
+  required String Function(AppLanguage) titulo,
   required AppLanguage language,
   required ValueChanged<AppLanguage> onLanguageChanged,
-  required WidgetBuilder corpo,
+  required Widget Function(
+    BuildContext context,
+    AppLanguage language,
+    ValueChanged<AppLanguage> onLanguageChanged,
+  ) corpo,
   Widget Function(Widget child)? envolver,
   Listenable? escoitar,
 }) {
@@ -187,31 +191,83 @@ Future<void> abrirPantallaTarxeta(
     RutaLua(
       de: context,
       builder: (_) {
-        final pantalla = Scaffold(
-          backgroundColor: AppTheme.pageBg,
-          appBar: Cabecera(
-            titulo: titulo,
-            language: language,
-            onLanguageChanged: onLanguageChanged,
-          ),
-          body: SafeArea(
-            child: ListView(
-              key: ValueKey('pantalla_tarxeta_$id'),
-              padding: const EdgeInsets.fromLTRB(16, 12, 16, 28),
-              children: [
-                if (escoitar == null)
-                  Builder(builder: corpo)
-                else
-                  ListenableBuilder(
-                    listenable: escoitar,
-                    builder: (context, _) => corpo(context),
-                  ),
-              ],
-            ),
-          ),
+        final pantalla = _PantallaTarxeta(
+          id: id,
+          titulo: titulo,
+          language: language,
+          onLanguageChanged: onLanguageChanged,
+          corpo: corpo,
+          escoitar: escoitar,
         );
         return envolver == null ? pantalla : envolver(pantalla);
       },
     ),
   );
+}
+
+class _PantallaTarxeta extends StatefulWidget {
+  const _PantallaTarxeta({
+    required this.id,
+    required this.titulo,
+    required this.language,
+    required this.onLanguageChanged,
+    required this.corpo,
+    this.escoitar,
+  });
+
+  final String id;
+  final String Function(AppLanguage) titulo;
+  final AppLanguage language;
+  final ValueChanged<AppLanguage> onLanguageChanged;
+  final Widget Function(
+    BuildContext context,
+    AppLanguage language,
+    ValueChanged<AppLanguage> onLanguageChanged,
+  ) corpo;
+  final Listenable? escoitar;
+
+  @override
+  State<_PantallaTarxeta> createState() => _PantallaTarxetaState();
+}
+
+class _PantallaTarxetaState extends State<_PantallaTarxeta> {
+  late AppLanguage _language = widget.language;
+
+  void _cambiarLingua(AppLanguage lang) {
+    if (_language == lang) return;
+    setState(() => _language = lang);
+    widget.onLanguageChanged(lang);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final escoitar = widget.escoitar;
+    return Scaffold(
+      backgroundColor: AppTheme.pageBg,
+      appBar: Cabecera(
+        titulo: widget.titulo(_language),
+        language: _language,
+        onLanguageChanged: _cambiarLingua,
+      ),
+      body: SafeArea(
+        child: ListView(
+          key: ValueKey('pantalla_tarxeta_${widget.id}'),
+          padding: const EdgeInsets.fromLTRB(16, 12, 16, 28),
+          children: [
+            if (escoitar == null)
+              Builder(
+                builder: (context) =>
+                    widget.corpo(context, _language, _cambiarLingua),
+              )
+            else
+              ListenableBuilder(
+                listenable: escoitar,
+                builder: (context, _) =>
+                    widget.corpo(context, _language, _cambiarLingua),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
 }

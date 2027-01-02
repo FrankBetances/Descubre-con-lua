@@ -1127,13 +1127,13 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                             linea: escena.tema.resolve(lang),
                             onTap: () => _abrirTarxeta(
                               'escena',
-                              lang == AppLanguage.gl
+                              (l) => l == AppLanguage.gl
                                   ? 'A escena da semana'
                                   : 'La escena de la semana',
-                              (context) => EscenaDaSemanaCard(
+                              (context, l, _) => EscenaDaSemanaCard(
                                 escena: escena,
                                 conPreguntas: widget.cursoId != 'curso_0_2',
-                                language: lang,
+                                language: l,
                                 audioService: widget.audioService,
                               ),
                             ),
@@ -1150,10 +1150,10 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                                 : 'La capa de ${neno.nome}, las rutinas y los retos.',
                             onTap: () => _abrirTarxeta(
                               'semana',
-                              lang == AppLanguage.gl
+                              (l) => l == AppLanguage.gl
                                   ? 'Esta semana na casa'
                                   : 'Esta semana en casa',
-                              (context) => Builder(
+                              (context, l, _) => Builder(
                                 builder: (context) {
                                   final capaKey = ax.capa.name;
                                   final Map<String, CapaSemanal> capasSem = neno
@@ -1192,7 +1192,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                                       Padding(
                                         padding: const EdgeInsets.only(top: 8),
                                         child: Text(
-                                          ax.explicacion(lang),
+                                          ax.explicacion(l),
                                           key: const Key(
                                               'axuste_semanal_explicacion'),
                                           style: const TextStyle(
@@ -1207,7 +1207,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                                         _CapaSemanalCard(
                                           capaKey: capaUsada,
                                           capaObj: capaObj,
-                                          language: lang,
+                                          language: l,
                                           audioService: widget.audioService,
                                         ),
                                       ],
@@ -1217,7 +1217,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                                           neno: neno,
                                           rutinas: ruts,
                                           store: casa.store,
-                                          language: lang,
+                                          language: l,
                                           audioService: widget.audioService,
                                         ),
                                       ],
@@ -1234,7 +1234,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                                           leccions: _leccions,
                                           store: casa.store,
                                           agora: agora,
-                                          language: lang,
+                                          language: l,
                                           audioService: widget.audioService,
                                         ),
                                       ],
@@ -1259,16 +1259,14 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                                 : '¿Qué palabras dice ya ${neno.nome}?',
                             onTap: () => _abrirTarxeta(
                               'domingo',
-                              lang == AppLanguage.gl
-                                  ? 'Lúa pregunta'
-                                  : 'Lúa pregunta',
-                              (context) => _LuaPreguntaCard(
+                              (_) => 'Lúa pregunta',
+                              (context, l, _) => _LuaPreguntaCard(
                                 neno: neno,
                                 semana: semanaKey,
                                 palabras: palabrasDomingo,
                                 store: casa.store,
                                 agora: agora,
-                                language: lang,
+                                language: l,
                                 audioService: widget.audioService,
                               ),
                             ),
@@ -1285,10 +1283,10 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                                 : '${vencidas.length} palabras para repasar.',
                             onTap: () => _abrirTarxeta(
                               'volven',
-                              lang == AppLanguage.gl
+                              (l) => l == AppLanguage.gl
                                   ? 'Volven hoxe'
                                   : 'Vuelven hoy',
-                              (context) {
+                              (context, l, _) {
                                 // Abierta, se repinta al marcar: la lista
                                 // se vuelve a leer del niño cada vez.
                                 final agoraVencidas =
@@ -1306,7 +1304,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                                   pezas: mapaPezas,
                                   store: casa.store,
                                   agora: agora,
-                                  language: lang,
+                                  language: l,
                                   audioService: widget.audioService,
                                 );
                               },
@@ -1378,7 +1376,15 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
 
   /// O-20261221-3: abre el contenido de una tarjeta de Hoy en su pantalla,
   /// con el niño de la casa encima y repintándose cuando cambia algo.
-  void _abrirTarxeta(String id, String titulo, WidgetBuilder corpo) {
+  void _abrirTarxeta(
+    String id,
+    String Function(AppLanguage) titulo,
+    Widget Function(
+      BuildContext context,
+      AppLanguage lang,
+      ValueChanged<AppLanguage> onLanguageChanged,
+    ) corpo,
+  ) {
     final casa = CrianzaDaCasa.maybeOf(context);
     abrirPantallaTarxeta(
       context,
@@ -1444,8 +1450,8 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                       _dia!.familias.momento.resolve(lang)),
           onTap: () => _abrirTarxeta(
             'xogo',
-            gl ? 'O xogo de hoxe' : 'El juego de hoy',
-            (context) {
+            (l) => l == AppLanguage.gl ? 'O xogo de hoxe' : 'El juego de hoy',
+            (context, l, _) {
               final dia = _dia;
               if (dia == null) {
                 return Container(
@@ -1457,7 +1463,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                     border: Border.all(color: AppTheme.border),
                   ),
                   child: Text(
-                    gl
+                    l == AppLanguage.gl
                         ? 'O xogo deste día non está no calendario. Mira o Calendario ou Explorar.'
                         : 'El juego de este día no está en el calendario. Mira el Calendario o Explorar.',
                     style: const TextStyle(
@@ -1470,14 +1476,14 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
               }
               return _TarxetaXogo(
                 dia: dia,
-                language: lang,
+                language: l,
                 rotulo: _toca.eHoxe
-                    ? (lang == AppLanguage.gl
+                    ? (l == AppLanguage.gl
                         ? 'O XOGO DE HOXE · 3 MIN'
                         : 'EL JUEGO DE HOY · 3 MIN')
-                    : (lang == AppLanguage.gl
-                        ? 'O XOGO DO ${_diaQueToca(lang).toUpperCase()} · 3 MIN'
-                        : 'EL JUEGO DEL ${_diaQueToca(lang).toUpperCase()} · 3 MIN'),
+                    : (l == AppLanguage.gl
+                        ? 'O XOGO DO ${_diaQueToca(l).toUpperCase()} · 3 MIN'
+                        : 'EL JUEGO DEL ${_diaQueToca(l).toUpperCase()} · 3 MIN'),
                 feito: _toca.eHoxe && _feitoHoxe,
                 racha: widget.store.rachaActual,
                 onComezar: _abrirXogo,
@@ -1503,8 +1509,10 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
             : 'Cinco momentos del día con las mismas palabras.',
         onTap: () => _abrirTarxeta(
           'sesion',
-          gl ? 'A sesión de 5 minutos' : 'La sesión de 5 minutos',
-          (context) => ListenableBuilder(
+          (l) => l == AppLanguage.gl
+              ? 'A sesión de 5 minutos'
+              : 'La sesión de 5 minutos',
+          (context, l, onLang) => ListenableBuilder(
             listenable: _abilityStore,
             builder: (context, _) {
               final lessonWords = [
@@ -1577,8 +1585,8 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                     escena == null ? const [] : escenas!.anterioresA(escena),
                 cursoId: widget.cursoId,
                 ageMonths: nenoActivo?.mesesEn(agora),
-                language: lang,
-                onLanguageChanged: widget.onLanguageChanged,
+                language: l,
+                onLanguageChanged: onLang,
                 audioService: widget.audioService,
                 abilityStore: _abilityStore,
                 criancasStore: cStore,
@@ -1605,8 +1613,10 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
               : 'El núcleo del mes y las de hoy, con su voz.',
           onTap: () => _abrirTarxeta(
             'palabras',
-            gl ? 'As palabras de hoxe' : 'Las palabras de hoy',
-            (context) => _TarxetaPalabras(
+            (l) => l == AppLanguage.gl
+                ? 'As palabras de hoxe'
+                : 'Las palabras de hoy',
+            (context, l, _) => _TarxetaPalabras(
               proxecto02: widget.cursoId == 'curso_0_2'
                   ? (_toca.dia.mesCalendario, _toca.dia.semana)
                   : null,
@@ -1625,7 +1635,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 final u? => widget.repository.nucleoSync(u),
                 null => const <PezaDaUnidade>[],
               },
-              language: lang,
+              language: l,
               audioService: widget.audioService,
             ),
           ),
@@ -1640,8 +1650,10 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
               : 'Todo lo de la semana, para consultar.',
           onTap: () => _abrirTarxeta(
             'leccion',
-            gl ? 'A lección da semana' : 'La lección de la semana',
-            (context) => LeccionDaSemanaCargada(
+            (l) => l == AppLanguage.gl
+                ? 'A lección da semana'
+                : 'La lección de la semana',
+            (context, l, _) => LeccionDaSemanaCargada(
               conEscena: false,
               cursoId: widget.cursoId,
               mesCalendario: _toca.dia.mesCalendario,
@@ -1657,7 +1669,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                         agora: widget.agora ?? DateTime.now(),
                       )
                       .cupoNovas,
-              language: lang,
+              language: l,
               audioService: widget.audioService,
             ),
           ),
@@ -1672,8 +1684,10 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
               : 'Lo que ha ganado ${nenoAtivo.nome}.',
           onTap: () => _abrirTarxeta(
             'premios',
-            gl ? 'Os premios de Lúa' : 'Los premios de Lúa',
-            (context) => FutureBuilder<Leccions?>(
+            (l) => l == AppLanguage.gl
+                ? 'Os premios de Lúa'
+                : 'Los premios de Lúa',
+            (context, l, _) => FutureBuilder<Leccions?>(
               future: Leccions.cargar().then<Leccions?>(
                 (l) => l,
                 onError: (_) => null,
@@ -1691,7 +1705,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                   key: ValueKey('tarxeta_lua_${nenoAtivo.id}'),
                   store: casaAtiva.store,
                   crianza: nenoAtivo,
-                  language: lang,
+                  language: l,
                   agora: widget.agora,
                   semana: CriancasStore.semana(
                     nenoAtivo.curso,
@@ -1744,14 +1758,14 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
               : 'Semana ${_toca.dia.semana} de 4.',
           onTap: () => _abrirTarxeta(
             'reto',
-            gl ? 'O reto do mes' : 'El reto del mes',
-            (context) => RetoDaSemana(
+            (l) => l == AppLanguage.gl ? 'O reto do mes' : 'El reto del mes',
+            (context, l, onLang) => RetoDaSemana(
               hogar: hogar,
               semana: _toca.dia.semana,
-              rotulo: lang == AppLanguage.gl
+              rotulo: l == AppLanguage.gl
                   ? 'O RETO DO MES · SEMANA ${_toca.dia.semana} DE 4'
                   : 'EL RETO DEL MES · SEMANA ${_toca.dia.semana} DE 4',
-              language: lang,
+              language: l,
               audioService: widget.audioService,
               lectura: hogar.microcuento == null
                   ? null
@@ -1760,8 +1774,8 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                       cursoId: widget.cursoId,
                       mesCalendario: _toca.dia.mesCalendario,
                       modo: ModoMicrocuento.casa,
-                      language: lang,
-                      onLanguageChanged: widget.onLanguageChanged,
+                      language: l,
+                      onLanguageChanged: onLang,
                       audioService: widget.audioService,
                     ),
             ),
@@ -1776,8 +1790,8 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
             : 'Lo que se trabaja este mes y sus pasos.',
         onTap: () => _abrirTarxeta(
           'mes',
-          gl ? 'O mes' : 'El mes',
-          (context) => Column(
+          (l) => l == AppLanguage.gl ? 'O mes' : 'El mes',
+          (context, l, _) => Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               if (ponte != null && dadasPorSabidas.isNotEmpty) ...[
@@ -1785,7 +1799,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                   ponte: ponte,
                   cantas: dadasPorSabidas.length,
                   mes: _toca.dia.mesCalendario,
-                  language: lang,
+                  language: l,
                   onTap: () => _abrirPonteAoDia(ponte),
                 ),
                 const SizedBox(height: 14),
@@ -1793,7 +1807,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
               TarxetaCurricular(
                 cursoId: widget.cursoId,
                 mesCalendario: _toca.dia.mesCalendario,
-                language: lang,
+                language: l,
                 audioService: widget.audioService,
                 enCasa: true,
                 conAccesos: false,
@@ -1802,7 +1816,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 cursoId: widget.cursoId,
                 mesCalendario: _toca.dia.mesCalendario,
                 semana: _toca.dia.semana,
-                language: lang,
+                language: l,
                 audioService: widget.audioService,
                 enCasa: true,
               ),
@@ -1861,12 +1875,12 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
             : 'Lo que habéis hecho y lo que queda.',
         onTap: () => _abrirTarxeta(
           'practica',
-          gl ? 'Lista de práctica' : 'Lista de práctica',
-          (context) => ListaDePracticaCard(
+          (_) => 'Lista de práctica',
+          (context, l, _) => ListaDePracticaCard(
             store: widget.store,
             perfil: 'hogar',
             dia: widget.agora ?? DateTime.now(),
-            language: lang,
+            language: l,
           ),
         ),
       ),

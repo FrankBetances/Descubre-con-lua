@@ -292,7 +292,15 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
   }
 
   /// O-20261221-3: abre el contenido de una tarjeta de Hoy en su pantalla.
-  void _abrirTarxeta(String id, String titulo, WidgetBuilder corpo) {
+  void _abrirTarxeta(
+    String id,
+    String Function(AppLanguage) titulo,
+    Widget Function(
+      BuildContext context,
+      AppLanguage lang,
+      ValueChanged<AppLanguage> onLanguageChanged,
+    ) corpo,
+  ) {
     abrirPantallaTarxeta(
       context,
       id: id,
@@ -322,7 +330,6 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
     final nucleo = unidade == null
         ? const <PezaDaUnidade>[]
         : widget.repository.nucleoSync(unidade);
-    final tituloPalabras = isGl ? 'PALABRAS DE HOXE' : 'PALABRAS DE HOY';
 
     return Scaffold(
       backgroundColor: AppTheme.pageBg,
@@ -438,11 +445,13 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
                     linea: escena.tema.resolve(lang),
                     onTap: () => _abrirTarxeta(
                       'escena',
-                      isGl ? 'A escena da semana' : 'La escena de la semana',
-                      (context) => EscenaDaSemanaCard(
+                      (l) => l == AppLanguage.gl
+                          ? 'A escena da semana'
+                          : 'La escena de la semana',
+                      (context, l, _) => EscenaDaSemanaCard(
                         key: const Key('hoxe_aula_escena'),
                         escena: escena,
-                        language: lang,
+                        language: l,
                         audioService: widget.audioService,
                         conPreguntas: true,
                       ),
@@ -478,13 +487,13 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
                           : 'Este mes no tiene asamblea escrita para este grupo.'),
                   onTap: () => _abrirTarxeta(
                     'asemblea',
-                    NomesDocentes.botonAsemblea.resolve(lang),
-                    (context) => grupo != null
+                    (l) => NomesDocentes.botonAsemblea.resolve(l),
+                    (context, l, _) => grupo != null
                         ? _TarxetaAsemblea(
                             grupo: grupo,
                             repository: widget.repository,
                             toca: _toca,
-                            language: lang,
+                            language: l,
                             onComezar: () => _comezar(grupo),
                           )
                         : Container(
@@ -496,7 +505,7 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
                               border: Border.all(color: AppTheme.border),
                             ),
                             child: Text(
-                              isGl
+                              l == AppLanguage.gl
                                   ? 'Este mes non ten asemblea escrita para este grupo.'
                                   : 'Este mes no tiene asamblea escrita para este grupo.',
                               style: const TextStyle(
@@ -520,18 +529,18 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
                       .resolve(lang),
                   onTap: () => _abrirTarxeta(
                     'leccion',
-                    (widget.cursoId == 'curso_0_2'
+                    (l) => (widget.cursoId == 'curso_0_2'
                             ? NomesDocentes.botonProxecto
                             : NomesDocentes.botonLeccion)
-                        .resolve(lang),
-                    (context) => LeccionDaSemanaCargada(
+                        .resolve(l),
+                    (context, l, _) => LeccionDaSemanaCargada(
                       // La escena ya va a la vista, encima (O-20261217-2).
                       conEscena: false,
                       cursoId: widget.cursoId,
                       mesCalendario: _toca.dia.mesCalendario,
                       semana: _toca.dia.semana,
                       dia: _toca.dia.dia,
-                      language: lang,
+                      language: l,
                       audioService: widget.audioService,
                       enAula: true,
                     ),
@@ -548,106 +557,116 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
                         : 'El núcleo del mes y las de hoy, con su voz.',
                     onTap: () => _abrirTarxeta(
                       'palabras',
-                      isGl ? 'As palabras de hoxe' : 'Las palabras de hoy',
-                      (context) => Card(
-                        key: const Key('hoxe_aula_palabras'),
-                        margin: EdgeInsets.zero,
-                        child: Padding(
-                          padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.stretch,
-                            children: [
-                              // M3.10 (D1): el núcleo del mes delante; las cinco
-                              // del día, plegadas debajo, para que la tarjeta no
-                              // crezca. Sin núcleo leído, la tarjeta de siempre.
-                              if (nucleo.isNotEmpty &&
-                                  widget.cursoId != 'curso_0_2') ...[
-                                NucleoDeHoxe(
-                                  nucleo: nucleo,
-                                  language: lang,
-                                  audioService: widget.audioService,
-                                ),
-                                const SizedBox(height: 10),
-                                PalabrasDoDiaPlegadas(
-                                  titulo: tituloPalabras,
-                                  language: lang,
-                                  child: widget.cursoId == 'curso_0_2'
-                                      ? PalabrasProxecto02(
-                                          mesCalendario:
-                                              _toca.dia.mesCalendario,
-                                          semana: _toca.dia.semana,
-                                          language: lang,
-                                          audioService: widget.audioService,
-                                        )
-                                      : escenaAula != null
-                                          ? PalabrasEscenaSemana(
-                                              escena: escenaAula,
-                                              language: lang,
-                                              audioService: widget.audioService,
-                                            )
-                                          : PalabrasDoDia(
-                                              plan: plan,
-                                              modeloDoDia: curso.modelo
-                                                  .dia(_toca.dia.dia),
-                                              semana: curso.semana(
-                                                  _toca.dia.mesCalendario,
-                                                  _toca.dia.semana),
-                                              language: lang,
-                                              audioService: widget.audioService,
-                                              detalle: false,
-                                            ),
-                                ),
-                              ] else ...[
-                                Text(
-                                  tituloPalabras,
-                                  style: const TextStyle(
-                                    fontSize: 12.5,
-                                    fontWeight: FontWeight.w800,
-                                    letterSpacing: 0.8,
-                                    color: AppTheme.textSecondary,
+                      (l) => l == AppLanguage.gl
+                          ? 'As palabras de hoxe'
+                          : 'Las palabras de hoy',
+                      (context, l, _) {
+                        final gl = l == AppLanguage.gl;
+                        final tituloPalabrasCard =
+                            gl ? 'PALABRAS DE HOXE' : 'PALABRAS DE HOY';
+                        return Card(
+                          key: const Key('hoxe_aula_palabras'),
+                          margin: EdgeInsets.zero,
+                          child: Padding(
+                            padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                // M3.10 (D1): el núcleo del mes delante; las cinco
+                                // del día, plegadas debajo, para que la tarjeta no
+                                // crezca. Sin núcleo leído, la tarjeta de siempre.
+                                if (nucleo.isNotEmpty &&
+                                    widget.cursoId != 'curso_0_2') ...[
+                                  NucleoDeHoxe(
+                                    nucleo: nucleo,
+                                    language: l,
+                                    audioService: widget.audioService,
+                                  ),
+                                  const SizedBox(height: 10),
+                                  PalabrasDoDiaPlegadas(
+                                    titulo: tituloPalabrasCard,
+                                    language: l,
+                                    child: widget.cursoId == 'curso_0_2'
+                                        ? PalabrasProxecto02(
+                                            mesCalendario:
+                                                _toca.dia.mesCalendario,
+                                            semana: _toca.dia.semana,
+                                            language: l,
+                                            audioService: widget.audioService,
+                                          )
+                                        : escenaAula != null
+                                            ? PalabrasEscenaSemana(
+                                                escena: escenaAula,
+                                                language: l,
+                                                audioService:
+                                                    widget.audioService,
+                                              )
+                                            : PalabrasDoDia(
+                                                plan: plan,
+                                                modeloDoDia: curso.modelo
+                                                    .dia(_toca.dia.dia),
+                                                semana: curso.semana(
+                                                    _toca.dia.mesCalendario,
+                                                    _toca.dia.semana),
+                                                language: l,
+                                                audioService:
+                                                    widget.audioService,
+                                                detalle: false,
+                                              ),
+                                  ),
+                                ] else ...[
+                                  Text(
+                                    tituloPalabrasCard,
+                                    style: const TextStyle(
+                                      fontSize: 12.5,
+                                      fontWeight: FontWeight.w800,
+                                      letterSpacing: 0.8,
+                                      color: AppTheme.textSecondary,
+                                    ),
+                                  ),
+                                  const SizedBox(height: 6),
+                                  if (widget.cursoId == 'curso_0_2')
+                                    PalabrasProxecto02(
+                                      mesCalendario: _toca.dia.mesCalendario,
+                                      semana: _toca.dia.semana,
+                                      language: l,
+                                      audioService: widget.audioService,
+                                    )
+                                  else if (escenaAula != null)
+                                    PalabrasEscenaSemana(
+                                      escena: escenaAula,
+                                      language: l,
+                                      audioService: widget.audioService,
+                                    )
+                                  else
+                                    PalabrasDoDia(
+                                      plan: plan,
+                                      modeloDoDia:
+                                          curso.modelo.dia(_toca.dia.dia),
+                                      semana: curso.semana(
+                                          _toca.dia.mesCalendario,
+                                          _toca.dia.semana),
+                                      language: l,
+                                      audioService: widget.audioService,
+                                      detalle: false,
+                                    ),
+                                ],
+                                Align(
+                                  alignment: Alignment.centerLeft,
+                                  child: TextButton(
+                                    key: const Key(
+                                        'boton_ver_palabras_do_curso'),
+                                    onPressed: () => _verPalabras(programa),
+                                    child: Text(gl
+                                        ? 'Ver as ${formatarMiles(programa.totalPalabras)} palabras'
+                                        : 'Ver las ${formatarMiles(programa.totalPalabras)} palabras'),
                                   ),
                                 ),
-                                const SizedBox(height: 6),
-                                if (widget.cursoId == 'curso_0_2')
-                                  PalabrasProxecto02(
-                                    mesCalendario: _toca.dia.mesCalendario,
-                                    semana: _toca.dia.semana,
-                                    language: lang,
-                                    audioService: widget.audioService,
-                                  )
-                                else if (escenaAula != null)
-                                  PalabrasEscenaSemana(
-                                    escena: escenaAula,
-                                    language: lang,
-                                    audioService: widget.audioService,
-                                  )
-                                else
-                                  PalabrasDoDia(
-                                    plan: plan,
-                                    modeloDoDia:
-                                        curso.modelo.dia(_toca.dia.dia),
-                                    semana: curso.semana(
-                                        _toca.dia.mesCalendario,
-                                        _toca.dia.semana),
-                                    language: lang,
-                                    audioService: widget.audioService,
-                                    detalle: false,
-                                  ),
                               ],
-                              Align(
-                                alignment: Alignment.centerLeft,
-                                child: TextButton(
-                                  key: const Key('boton_ver_palabras_do_curso'),
-                                  onPressed: () => _verPalabras(programa),
-                                  child: Text(isGl
-                                      ? 'Ver as ${formatarMiles(programa.totalPalabras)} palabras'
-                                      : 'Ver las ${formatarMiles(programa.totalPalabras)} palabras'),
-                                ),
-                              ),
-                            ],
+                            ),
                           ),
-                        ),
-                      ),
+                        );
+                      },
                     ),
                   ),
                 TarxetaHoxe(
@@ -659,14 +678,14 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
                       : 'Lo que se trabaja este mes y sus pasos.',
                   onTap: () => _abrirTarxeta(
                     'mes',
-                    isGl ? 'O mes' : 'El mes',
-                    (context) => Column(
+                    (l) => l == AppLanguage.gl ? 'O mes' : 'El mes',
+                    (context, l, _) => Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
                         TarxetaCurricular(
                           cursoId: widget.cursoId,
                           mesCalendario: _toca.dia.mesCalendario,
-                          language: lang,
+                          language: l,
                           audioService: widget.audioService,
                           conAccesos: false,
                         ),
@@ -674,7 +693,7 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
                           cursoId: widget.cursoId,
                           mesCalendario: _toca.dia.mesCalendario,
                           semana: _toca.dia.semana,
-                          language: lang,
+                          language: l,
                           audioService: widget.audioService,
                         )
                       ],
@@ -740,12 +759,12 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
                         : 'Lo que habéis hecho y lo que queda.',
                     onTap: () => _abrirTarxeta(
                       'practica',
-                      'Lista de práctica',
-                      (context) => ListaDePracticaCard(
+                      (_) => 'Lista de práctica',
+                      (context, l, _) => ListaDePracticaCard(
                         store: cal,
                         perfil: 'aula',
                         dia: widget.agora ?? DateTime.now(),
-                        language: lang,
+                        language: l,
                       ),
                     ),
                   ),
