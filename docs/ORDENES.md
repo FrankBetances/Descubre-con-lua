@@ -1206,7 +1206,7 @@ Fuente: docs/DEFECTOS_ABIERTOS.md y O-20270102-1 (lo pendiente); docs/COORDINACI
 Dónde se ve: la rama claude/sharp-goldberg-rqb2qb en GitHub y, en la app, Inicio, En casa, Hoy.
 - [x] Los textos, los encargos y los dibujos hechos están en la rama · evidencia: tools/encargo_cuentos/, tools/debuxos_02_a.py a tools/debuxos_02_d.py y docs/capturas/hojas/estado.txt
 - [x] Hay un solo prompt vigente, entero, que no pide nada en el ordenador de Frank · evidencia: docs/PROMPTS_ANTIGRAVITY.md, P20; tools/check_prompt_unico.py, tools/check_prompt_vigente.py y tools/check_prompt_local.py en verde
-- [x] Fase 1: al tocar GL o ES dentro de una tarjeta de Hoy, cambia al momento, y Claude Code lo ha revisado · evidencia: test/features/tarxeta_idioma_test.dart; run de Gates 53311026591 en verde sobre 1623465bb; revisión del 02/01/2027: 15 tarjetas abiertas en castellano y pasadas a gallego enseñan lo mismo que abiertas en gallego; las otras tres (domingo y repaso en casa, escena en el aula) no salen ese día y se han mirado en el código
+- [x] Fase 1: al tocar GL o ES dentro de una tarjeta de Hoy, cambia al momento, y Claude Code lo ha revisado · evidencia: test/features/tarxeta_idioma_test.dart (run de Gates 53311026591 en verde sobre 1623465bb, revisión del 02/01/2027: 15 tarjetas abiertas en castellano y pasadas a gallego enseñan lo mismo que abiertas en gallego, las otras tres (domingo y repaso en casa, escena en el aula) no salen ese día y se han mirado en el código)
 - [ ] Fase 2: los dibujos de 0 a 3 años, revisados por Claude Code · evidencia:
 - [ ] Fase 3: los de 4 a 5 años, revisados · evidencia:
 - [ ] Fase 4: los de 5 a 6 años, revisados · evidencia:
