@@ -3,8 +3,8 @@
  "voice": "Sharvard (femenina) · rhasspy/piper-voices",
  "peakDbfs": -3.0,
  "entries": 27552,
- "totalBytes": 380149407,
- "totalSeconds": 67804.69,
+ "totalBytes": 380122230,
+ "totalSeconds": 67799.43,
  "files": [
   {
    "id": "es_slow_1f518b1d_4",
@@ -9847,12 +9847,6 @@
    "bytes": 15863
   },
   {
-   "id": "es_tutor_0eb1ee8f_54",
-   "file": "es_tutor_0eb1ee8f_54.m4a",
-   "seconds": 3.32,
-   "bytes": 18230
-  },
-  {
    "id": "es_tutor_0eb323bc_35",
    "file": "es_tutor_0eb323bc_35.m4a",
    "seconds": 2.08,
@@ -10145,12 +10139,6 @@
    "file": "es_tutor_0f29ce56_29.m4a",
    "seconds": 1.57,
    "bytes": 9198
-  },
-  {
-   "id": "es_tutor_0f2b095b_61",
-   "file": "es_tutor_0f2b095b_61.m4a",
-   "seconds": 3.68,
-   "bytes": 20191
   },
   {
    "id": "es_tutor_0f323d7d_54",
@@ -28243,12 +28231,6 @@
    "bytes": 23621
   },
   {
-   "id": "es_tutor_2b1c14bf_47",
-   "file": "es_tutor_2b1c14bf_47.m4a",
-   "seconds": 2.44,
-   "bytes": 13650
-  },
-  {
    "id": "es_tutor_2b1c4e48_29",
    "file": "es_tutor_2b1c4e48_29.m4a",
    "seconds": 1.59,
@@ -32489,6 +32471,12 @@
    "file": "es_tutor_321bcdf9_23.m4a",
    "seconds": 1.28,
    "bytes": 7770
+  },
+  {
+   "id": "es_tutor_321ce083_60",
+   "file": "es_tutor_321ce083_60.m4a",
+   "seconds": 3.37,
+   "bytes": 18476
   },
   {
    "id": "es_tutor_321e013d_33",
@@ -53657,12 +53645,6 @@
    "file": "es_tutor_523b3d50_46.m4a",
    "seconds": 2.23,
    "bytes": 12471
-  },
-  {
-   "id": "es_tutor_52403136_75",
-   "file": "es_tutor_52403136_75.m4a",
-   "seconds": 4.23,
-   "bytes": 22745
   },
   {
    "id": "es_tutor_524034d6_23",
@@ -84559,12 +84541,6 @@
    "bytes": 3115
   },
   {
-   "id": "es_tutor_81caa38c_65",
-   "file": "es_tutor_81caa38c_65.m4a",
-   "seconds": 3.7,
-   "bytes": 20222
-  },
-  {
    "id": "es_tutor_81cb37d5_6",
    "file": "es_tutor_81cb37d5_6.m4a",
    "seconds": 0.43,
@@ -91699,6 +91675,12 @@
    "bytes": 7349
   },
   {
+   "id": "es_tutor_8cfdc73c_47",
+   "file": "es_tutor_8cfdc73c_47.m4a",
+   "seconds": 2.82,
+   "bytes": 15664
+  },
+  {
    "id": "es_tutor_8cfde062_24",
    "file": "es_tutor_8cfde062_24.m4a",
    "seconds": 1.37,
@@ -97523,6 +97505,12 @@
    "file": "es_tutor_95c8516b_29.m4a",
    "seconds": 1.51,
    "bytes": 9112
+  },
+  {
+   "id": "es_tutor_95c87efa_47",
+   "file": "es_tutor_95c87efa_47.m4a",
+   "seconds": 2.17,
+   "bytes": 12251
   },
   {
    "id": "es_tutor_95ccf949_27",
@@ -130351,12 +130339,6 @@
    "bytes": 23958
   },
   {
-   "id": "es_tutor_c96fde23_82",
-   "file": "es_tutor_c96fde23_82.m4a",
-   "seconds": 4.14,
-   "bytes": 22492
-  },
-  {
    "id": "es_tutor_c970f4c7_68",
    "file": "es_tutor_c970f4c7_68.m4a",
    "seconds": 3.47,
@@ -133499,6 +133481,12 @@
    "file": "es_tutor_ce0a0689_184.m4a",
    "seconds": 9.89,
    "bytes": 51846
+  },
+  {
+   "id": "es_tutor_ce0ce4f6_51",
+   "file": "es_tutor_ce0ce4f6_51.m4a",
+   "seconds": 2.75,
+   "bytes": 15401
   },
   {
    "id": "es_tutor_ce178f07_17",
@@ -145445,6 +145433,12 @@
    "file": "es_tutor_e13a0c4e_44.m4a",
    "seconds": 2.68,
    "bytes": 14950
+  },
+  {
+   "id": "es_tutor_e13dd937_45",
+   "file": "es_tutor_e13dd937_45.m4a",
+   "seconds": 2.82,
+   "bytes": 15566
   },
   {
    "id": "es_tutor_e141e458_55",
@@ -165263,6 +165257,12 @@
    "file": "es_tutor_ffef2fe9_32.m4a",
    "seconds": 1.64,
    "bytes": 9548
+  },
+  {
+   "id": "es_tutor_ffef5a5e_41",
+   "file": "es_tutor_ffef5a5e_41.m4a",
+   "seconds": 2.32,
+   "bytes": 12995
   },
   {
    "id": "es_tutor_fff070d3_21",
