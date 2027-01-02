@@ -22,7 +22,7 @@ String nomeEleccion(EleccionPalabra e, AppLanguage lang) {
 IconData _icono(EleccionPalabra e) => switch (e) {
       EleccionPalabra.repite => Icons.star_rounded,
       EleccionPalabra.lua => Icons.pets_rounded,
-      EleccionPalabra.nonRepite => Icons.do_not_disturb_on_outlined,
+      EleccionPalabra.nonRepite => Icons.do_not_disturb_on_rounded,
     };
 
 /// Las tres opciones, del mismo tamaño, con la elegida rellena.
