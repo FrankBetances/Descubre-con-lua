@@ -370,7 +370,7 @@ def conto_165_s1_2():
 
 
 def conto_165_s1_3():
-    f = cuarto("#f6f0e1", "#dfcfa9", "#a89262", y=68) + bolsa_azul(88, 72, False, 1.0)
+    f = cuarto("#f6f0e1", "#dfcfa9", "#a89262", y=68) + bolsa_azul(88, 82, False, 1.0)
     f += cr5(DUARTE165, 48, 95, 62, man_e=(36, 56), man_d=(52, 56), boca="aberta", ollos="risa")
     f += lua_pano(136, 95, 22, ollos="abertos")
     return f

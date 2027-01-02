@@ -162,7 +162,7 @@ def conto_121_s1_7():
     # mestra sentada nunha cadeira pequena suxeitando o seu brazo erguido!
     f += adulta(MESTRA121, 122, 95, 76, ((110, 52), (112, 24)), ((130, 56), (116, 46)), cadeira=(122, 82), mira=(-1, .1), boca="triste")
     cx, cy, e = cabeza_de(122, 95, 76)
-    f += armazon_lentes(cx, cy, e, "#d8342c")
+    # (lentes xa debuxadas en MESTRA121)
     f += cr4(ANTIA, 32, 95, 56, man_e=(22, 74), man_d=(44, 74), mira=(1, 0), boca="aberta", ollos="risa")
     f += cr4(BRAIS, 62, 95, 56, man_e=(50, 74), man_d=(74, 74), mira=(1, 0), boca="aberta", ollos="risa")
     f += cr4(NOA44, 90, 95, 56, man_e=(78, 74), man_d=(100, 66), mira=(1, 0), boca="aberta", ollos="risa")
@@ -463,7 +463,7 @@ def conto_125_s1_7():
     f = fondo("#cfe9fa") + chao(66, "#d4d9c9", "#9ba38f") + [rrect(94, 76, 52, 12, 2, f="#b9773f", s=LIÑA, sw=1.3)]
     f += adulta(MESTRA121, 120, 94, 76, ((108, 56), (120, 44)), ((132, 58), (134, 68)), cadeira=(120, 80), mira=(-1, 0), boca="o")
     cx, cy, e = cabeza_de(120, 94, 76)
-    f += armazon_lentes(cx, cy, e, "#d8342c")
+    # (lentes xa debuxadas en MESTRA121)
     f += cr4(UXIO, 40, 94, 58, man_e=(28, 74), man_d=(68, 66), mira=(1, 0), boca="aberta", ollos="risa")
     f += cr4(NOA44, 74, 94, 56, man_e=(66, 68), man_d=(82, 68), mira=(1, 0), boca="aberta", ollos="risa")
     f += palmas(74, 62, NOA44["pel"], .18)

@@ -164,7 +164,7 @@ def conto_070_s2_1():
 
 
 def conto_070_s2_2():
-    f = prado() + [ruta("M90 22 L150 20", s="#8a5a2b", sw=5.0)] + comedeiro(128, 42)
+    f = prado() + [rrect(153, 0, 8, 94, 2, f="#8a5a2b", s=LIÑA, sw=1.4), ruta("M96 22 L156 18", s="#8a5a2b", sw=5.0)] + comedeiro(128, 42)
     f += pisco(110, 26, 1.0, voando=True, espello=True) + pisco(140, 16, .8, voando=True, espello=True)
     f += adulta(AVO_LUC, 30, 94, 84, ((18, 58), (18, 68)), ((42, 56), (34, 34)), mira=(1, 0), boca="recta")
     f += cr(LUCAS, 78, 92, 50, man_e=(64, 62), man_d=(92, 62), mira=(1, -.4), boca="aberta", brazos="arriba")
@@ -173,7 +173,7 @@ def conto_070_s2_2():
 
 
 def conto_070_s2_3():
-    f = prado() + [ruta("M90 22 L150 20", s="#8a5a2b", sw=5.0)] + comedeiro(128, 42)
+    f = prado() + [rrect(153, 0, 8, 94, 2, f="#8a5a2b", s=LIÑA, sw=1.4), ruta("M96 22 L156 18", s="#8a5a2b", sw=5.0)] + comedeiro(128, 42)
     f += pisco(116, 20, 1.0, voando=True, espello=True)
     f += adulta(AVO_LUC, 32, 94, 84, ((20, 58), (18, 68)), ((44, 56), (34, 42)), mira=(1, 0), boca="o")
     f += cr(LUCAS, 78, 88, 50, man_e=(66, 68), man_d=(94, 58), mira=(1, -.3), boca="aberta")
@@ -182,7 +182,7 @@ def conto_070_s2_3():
 
 
 def conto_070_s2_4():
-    f = prado() + [ruta("M90 22 L150 20", s="#8a5a2b", sw=5.0)] + comedeiro(128, 42)
+    f = prado() + [rrect(153, 0, 8, 94, 2, f="#8a5a2b", s=LIÑA, sw=1.4), ruta("M96 22 L156 18", s="#8a5a2b", sw=5.0)] + comedeiro(128, 42)
     f += pedra(36, 90, 16, 8) + pedra(78, 90, 14, 7)
     f += adulta(AVO_LUC, 36, 94, 78, ((24, 62), (26, 74)), ((48, 62), (46, 74)), cadeira=(36, 80), mira=(1, 0), boca="recta")
     f += cr_sentada(LUCAS, 78, 94, 48, man_e=(70, 78), man_d=(86, 78), mira=(1, -.2), boca="recta")
@@ -190,7 +190,7 @@ def conto_070_s2_4():
 
 
 def conto_070_s2_5():
-    f = prado() + [ruta("M90 22 L150 20", s="#8a5a2b", sw=5.0)] + comedeiro(128, 42)
+    f = prado() + [rrect(153, 0, 8, 94, 2, f="#8a5a2b", s=LIÑA, sw=1.4), ruta("M96 22 L156 18", s="#8a5a2b", sw=5.0)] + comedeiro(128, 42)
     f += pisco(126, 42, 1.15, espello=True)
     f += pedra(36, 90, 16, 8) + pedra(78, 90, 14, 7)
     f += adulta(AVO_LUC, 36, 94, 78, ((24, 62), (26, 74)), ((48, 62), (46, 74)), cadeira=(36, 80), mira=(1, -.2), boca="sorriso")
@@ -200,7 +200,7 @@ def conto_070_s2_5():
 
 
 def conto_070_s2_6():
-    f = prado() + [ruta("M90 22 L150 20", s="#8a5a2b", sw=5.0)] + comedeiro(128, 42) + pisco(126, 42, .95, espello=True)
+    f = prado() + [rrect(153, 0, 8, 94, 2, f="#8a5a2b", s=LIÑA, sw=1.4), ruta("M96 22 L156 18", s="#8a5a2b", sw=5.0)] + comedeiro(128, 42) + pisco(126, 42, .95, espello=True)
     f += pedra(36, 90, 16, 8) + pedra(84, 90, 14, 7)
     f += adulta(AVO_LUC, 36, 94, 78, ((24, 62), (26, 74)), ((48, 62), (46, 74)), cadeira=(36, 80), mira=(1, 0), boca="triste", ollos="pechados")
     f += [elipse(36, 46, 3.0, 2.2, f="#ef4444")]
@@ -473,8 +473,8 @@ def conto_075_s3_3():
     f = prado()
     f += cr(PAULA, 74, 94, 54, man_e=(60, 58), man_d=(86, 54), mira=(0, -.3), boca="o", ollos="grandes")
     # vaso transparente á altura dos ollos cun chorriño saíndo por abaixo
-    f += [rrect(74, 42, 14, 16, 1.5, f="#dbeafecc", s=LIÑA, sw=1.3),
-          ruta("M81 58 L81 92", s="#38bdf8", sw=2.6)]
+    f += [rrect(84, 46, 14, 16, 1.5, f="#dbeafecc", s=LIÑA, sw=1.3),
+          ruta("M91 62 L91 92", s="#38bdf8", sw=2.6)]
     f += adulta(AVO_PAU, 122, 94, 76, ((108, 60), (102, 70)), ((134, 60), (138, 70)), cadeira=(120, 80), mira=(-1, .1), boca="o")
     return f
 

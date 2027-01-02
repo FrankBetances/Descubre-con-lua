@@ -223,7 +223,7 @@ def conto_138_s2_7():
     # mestra cruzando a ponte baixa a catro patas coas gafas vermellas na punta!
     f += adulta(MESTRA121, 80, 78, 66, ((66, 62), (62, 74)), ((94, 62), (98, 74)), cadeira=(80, 68), mira=(1, .2), boca="o")
     cx, cy, e = cabeza_de(80, 78, 66)
-    f += armazon_lentes(cx + 3, cy + 4, e, "#d8342c")
+    # (lentes xa debuxadas en MESTRA121)
     f += cr4(TOME129, 134, 94, 56, man_e=(122, 68), man_d=(146, 74), mira=(-1, -.1), boca="aberta", ollos="risa")
     f += lua_pano(24, 92, 20, ollos="abertos", cabeza=8)
     return f

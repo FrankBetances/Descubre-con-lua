@@ -344,7 +344,7 @@ def conto_174_s2_8():
 # ============================================================ 175 · A cadea de anelas
 def conto_175_s3_1():
     f = cuarto("#fff5e6", "#d8b384", "#a88052", y=68)
-    f += cr5(LEDICIA, 46, 95, 58, boca="aberta", ollos="risa") + [poli([(38, 52), (54, 52), (46, 34)], f="#e2574c", s=LIÑA, sw=1.1)]
+    f += cr5(LEDICIA, 46, 95, 58, boca="aberta", ollos="risa") + [poli([(38, 42), (54, 42), (46, 26)], f="#e2574c", s=LIÑA, sw=1.1)]
     f += adulta(MAMA175, 96, 95, 80, ((84, 58), (82, 68)), ((108, 58), (110, 68)), boca="sorriso")
     f += adulta(PAPA175, 130, 95, 82, ((118, 58), (116, 68)), ((142, 58), (144, 68)), boca="sorriso")
     return f

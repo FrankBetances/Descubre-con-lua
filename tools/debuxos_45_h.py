@@ -253,7 +253,7 @@ def conto_158_s2_6():
     f += cr4(NELA123, 96, 95, 56, man_d=(108, 36), boca="recta", brazos="arriba")
     f += adulta(MESTRA121, 136, 95, 74, ((124, 60), (122, 70)), ((146, 60), (148, 70)), cadeira=(136, 80), boca="sorriso")
     cx, cy, e = cabeza_de(136, 95, 74)
-    f += armazon_lentes(cx, cy, e, "#d8342c")
+    # (lentes xa debuxadas en MESTRA121)
     return f
 
 

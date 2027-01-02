@@ -4,12 +4,23 @@ from draw_contos_refeitos import *  # noqa: F401,F403
 from contos_figuras import _n, xiro_formas  # noqa: F401
 from debuxos_02_a import liñas
 from debuxos_02_b import cabeza_de, palmas
-from debuxos_02_c import adulta, franxa, cuarto
+from debuxos_02_c import adulta as _adulta0, franxa, cuarto
 from debuxos_02_d import mh
 from debuxos_02_e import gota_auga
 from debuxos_23_a import bigote
 from debuxos_23_c import armazon_lentes
 from debuxos_45_a import cr4, cr4_s, lua_pano, MESTRA121, NELA123, AVO123, XURXO, BRUNO124, venda
+
+def adulta(asp, x, chan_y, alto, ba=None, bd=None, **kw):
+    e = alto / 130
+    hx, hy = kw["cadeira"] if kw.get("cadeira") else (x, chan_y - 52 * e)
+    sx, sy = hx + kw.get("inclina", 0), hy - 46 * e
+    if ba is None:
+        ba = ((sx - 15 * e, sy + 28 * e), (sx - 17 * e, sy + 48 * e))
+    if bd is None:
+        bd = ((sx + 15 * e, sy + 28 * e), (sx + 17 * e, sy + 48 * e))
+    return _adulta0(asp, x, chan_y, alto, ba, bd, **kw)
+
 
 # ------------------------------------------------------------ personaxes
 HUGO131 = dict(pel="#f6c39a", pelo="curto", cor_pelo="#5b3418", roupa="#3b82f6", pantalon="#334155", zapatos="#3f2b1e")
@@ -174,7 +185,7 @@ def conto_131_s3_7():
     f += [rrect(20, 72, 24, 18, 1.5, f=BRANCO, s=LIÑA, sw=1.2)] + estrela(32, 81, 5.5, "#f5c443")
     f += adulta(MESTRA121, 86, 95, 72, ((70, 66), (76, 78)), ((102, 66), (96, 78)), cadeira=(86, 84), mira=(0, .1), boca="triste")
     cx, cy, e = cabeza_de(86, 95, 72)
-    f += armazon_lentes(cx, cy, e, "#d8342c")
+    # (lentes xa debuxadas en MESTRA121)
     f += golpes(86, 88, 8, "#e2574c", 4, -150, -30)
     f += cr4(NELA123, 32, 95, 54, boca="sorriso") + cr4(HUGO131, 134, 95, 56, boca="aberta", ollos="risa")
     return f

@@ -556,8 +556,8 @@ def conto_059_s3_6():
     f = fondo("#cfe9fa") + chao(66, "#cbd5e1", "#94a3b8") + paso_cebra(74, 18, 56, 66, 4)
     f += adulta(PAPA_CAND, 58, 95, 84, ((44, 58), (42, 68)), ((72, 58), (78, 68)), mira=(1, 0), boca="sorriso")
     # barra de pan longa debaixo do brazo coma espada
-    f += [rrect(32, 48, 42, 8.5, 4, f="#d49449", s=LIÑA, sw=1.4),
-          ruta("M40 49 L43 55 M50 49 L53 55 M60 49 L63 55", s="#9c5b22", sw=1.1)]
+    f += [rrect(36, 58, 42, 8.5, 4, f="#d49449", s=LIÑA, sw=1.4),
+          ruta("M44 59 L47 65 M54 59 L57 65 M64 59 L67 65", s="#9c5b22", sw=1.1)]
     f += cr(CANDELA, 92, 95, 50, man_e=(78, 68), man_d=(106, 72), mira=(-1, -.2), boca="aberta", ollos="risa")
     return f
 

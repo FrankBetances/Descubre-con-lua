@@ -4,11 +4,22 @@ from draw_contos_refeitos import *  # noqa: F401,F403
 from contos_figuras import _n, xiro_formas  # noqa: F401
 from debuxos_02_a import liñas
 from debuxos_02_b import cabeza_de
-from debuxos_02_c import adulta, franxa, cuarto
+from debuxos_02_c import adulta as _adulta0, franxa, cuarto
 from debuxos_23_a import bigote
 from debuxos_45_a import lua_pano
 from debuxos_45_f import gaivota_p
 from debuxos_56_a import cr5, cr5_s
+
+def adulta(asp, x, chan_y, alto, ba=None, bd=None, **kw):
+    e = alto / 130
+    hx, hy = kw["cadeira"] if kw.get("cadeira") else (x, chan_y - 52 * e)
+    sx, sy = hx + kw.get("inclina", 0), hy - 46 * e
+    if ba is None:
+        ba = ((sx - 15 * e, sy + 28 * e), (sx - 17 * e, sy + 48 * e))
+    if bd is None:
+        bd = ((sx + 15 * e, sy + 28 * e), (sx + 17 * e, sy + 48 * e))
+    return _adulta0(asp, x, chan_y, alto, ba, bd, **kw)
+
 
 # ------------------------------------------------------------ personaxes
 MATEO191 = dict(pel="#f6c39a", pelo="curto", cor_pelo="#5c3824", roupa="#e0f2fe", pantalon="#334155", zapatos="#3f2b1e")
@@ -121,7 +132,7 @@ def conto_191_s3_1():
     f = cuarto("#e0f2fe", "#c9a87c", "#8a623c", y=68)
     f += [rrect(58, 72, 46, 10, 1, f="#b45309", s=LIÑA, sw=1.1)]
     for ang in (0, 120, 240):
-        f += xiro_formas([rrect(98, 62, 7, 20, 2, f=BRANCO, s=LIÑA, sw=1.0)], 101.5, 72, ang)
+        f += xiro_formas([rrect(98, 62, 7, 20, 2, f=BRANCO, s=LIÑA, sw=1.0)], ang, 101.5, 72)
     f += cr5(MATEO191, 34, 95, 62, boca="triste") + arbore_cam(34, 72)
     f += cr5(IREA191, 130, 95, 62, boca="sorriso")
     return f
@@ -262,7 +273,7 @@ def conto_192_s4_8():
     f = fondo("#bae6fd") + [rrect(0, 58, 160, 42, 0, f="#0284c7"), rrect(18, 64, 124, 22, 5, f=BRANCO, s=LIÑA, sw=1.4)]
     f += adulta(PAPA192, 54, 82, 78, boca="o", bd=((68, 46), (62, 36)))
     f += gaivota_p(114, 22, 1.0) + [rrect(116, 26, 10, 5, 2, f="#fde68a", s=LIÑA, sw=.7)]
-    f += golfino(124, 72, .85)
+    f += golfino(134, 92, .85)
     f += cr5(NOELA192, 86, 80, 56, boca="sorriso")
     return f
 

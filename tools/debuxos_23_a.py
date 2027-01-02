@@ -208,7 +208,7 @@ MESTRA42 = dict(tipo="adulta", pel="#f3c29c", pelo="curto", cor_pelo="#b9b6b0", 
 def conto_042_s2_1():
     f = cuarto("#f2f6ff", "#d4a878", "#9e7244", y=68) + alfombra(80, 90, 74, 11, "#f6d690", "#d49b50")
     f += cr_sentada(ANTON42, 42, 94, 52, man_e=(32, 74), man_d=(52, 74), mira=(1, 0), boca="recta", ollos="enfadado")
-    for bx, by, cor in ((38, 74, "#e2574c"), (46, 74, "#3fa3e8"), (42, 66, "#ffd23f"), (35, 68, "#57b38a"), (49, 68, "#9333ea")):
+    for bx, by, cor in ((34, 86, "#e2574c"), (46, 86, "#3fa3e8"), (40, 78, "#ffd23f"), (28, 79, "#57b38a"), (52, 79, "#9333ea")):
         f += bloque(bx, by, 9, 9, cor)
     f += cr_sentada(NELA42, 98, 94, 50, man_e=(84, 78), man_d=(112, 78), mira=(-1, .1), boca="triste")
     f += cr_sentada(BRAIS42, 134, 94, 50, man_e=(120, 78), man_d=(148, 78), mira=(-1, .1), boca="triste")
@@ -220,7 +220,7 @@ def conto_042_s2_2():
     # torre baixiña de EXACTAMENTE 2 bloques
     f += bloque(82, 86, 12, 12, "#e2574c") + bloque(82, 74, 12, 12, "#3fa3e8")
     f += cr_sentada(ANTON42, 48, 94, 52, man_e=(38, 74), man_d=(66, 70), mira=(1, .1), boca="o", ollos="preocupado")
-    f += bloque(40, 73, 9, 9, "#57b38a") + bloque(47, 68, 9, 9, "#9333ea") + bloque(68, 78, 9, 9, "#ffd23f")
+    f += bloque(34, 85, 9, 9, "#57b38a") + bloque(46, 85, 9, 9, "#9333ea") + bloque(68, 82, 9, 9, "#ffd23f")
     f += liñas("M68 68 L68 72", "#6b4bb0", 1.8)
     f += cr_sentada(NELA42, 122, 94, 50, man_e=(102, 74), man_d=(136, 78), mira=(-1, .1), boca="sorriso")
     return f
@@ -569,7 +569,7 @@ def conto_046_s2_6():
     # camisa de cadros + pelo longo de papá completamente de punta!
     f += [ruta(f"M{vx} 52 L{vx} 73", s="#1f4a8a", sw=1.3) for vx in (108, 114, 120)]
     cx, cy, e = cabeza_de(114, 94, 88, cadeira=(114, 74))
-    f += [ruta(f"M{cx-10} {cy-10} L{cx-14} {cy-26} M{cx-2} {cy-12} L{cx+4} {cy-29} M{cx+8} {cy-10} L{cx+14} {cy-25}", s="#6b3f1c", sw=3.2)]
+    f += [ruta(f"M{cx-11} {cy-10} Q{cx-17} {cy-17} {cx-15} {cy-23} M{cx-6} {cy-12} Q{cx-10} {cy-20} {cx-7} {cy-26} M{cx} {cy-13} Q{cx+2} {cy-21} {cx+1} {cy-27} M{cx+6} {cy-12} Q{cx+10} {cy-20} {cx+8} {cy-26} M{cx+11} {cy-10} Q{cx+17} {cy-17} {cx+15} {cy-23}", s="#6b3f1c", sw=2.2)]
     f += cr(PIO46, 52, 94, 50, mira=(1, -.2), boca="o", man_d=(72, 64))
     f += molinillo(80, 48, .92, 30, rapido=True) + mh((72, 64), PIO46["pel"], 3.0)
     return f

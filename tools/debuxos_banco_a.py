@@ -4,8 +4,19 @@ from draw_contos_refeitos import *  # noqa: F401,F403
 from contos_figuras import _n, xiro_formas  # noqa: F401
 from debuxos_02_a import liñas
 from debuxos_02_b import cabeza_de
-from debuxos_02_c import adulta, franxa, cuarto
+from debuxos_02_c import adulta as _adulta0, franxa, cuarto
 from debuxos_23_a import cr, cr_sentada
+
+def adulta(asp, x, chan_y, alto, ba=None, bd=None, **kw):
+    e = alto / 130
+    hx, hy = kw["cadeira"] if kw.get("cadeira") else (x, chan_y - 52 * e)
+    sx, sy = hx + kw.get("inclina", 0), hy - 46 * e
+    if ba is None:
+        ba = ((sx - 15 * e, sy + 28 * e), (sx - 17 * e, sy + 48 * e))
+    if bd is None:
+        bd = ((sx + 15 * e, sy + 28 * e), (sx + 17 * e, sy + 48 * e))
+    return _adulta0(asp, x, chan_y, alto, ba, bd, **kw)
+
 
 # ------------------------------------------------------------ personaxes
 BEBE006 = dict(pel="#f6c39a", pelo="curto", cor_pelo="#7c4a26", roupa="#facc15", pantalon="#facc15", zapatos="#fef08a")
@@ -40,7 +51,7 @@ def piñeiro(x, chan_y=84, inclina=0):
          poli([(x - 20, chan_y - 14), (x + 20, chan_y - 14), (x, chan_y - 42)], f="#16a34a", s=LIÑA, sw=1.1),
          poli([(x - 16, chan_y - 28), (x + 16, chan_y - 28), (x, chan_y - 54)], f="#22c55e", s=LIÑA, sw=1.1),
          poli([(x - 12, chan_y - 42), (x + 12, chan_y - 42), (x, chan_y - 66)], f="#15803d", s=LIÑA, sw=1.1)]
-    return xiro_formas(f, x, chan_y, inclina) if inclina else f
+    return xiro_formas(f, inclina, x, chan_y) if inclina else f
 
 
 def gorrión(x, y, e=1.0):
@@ -62,7 +73,7 @@ def peixe_f(x, y, cor="#38bdf8", e=1.0, espello=False):
 
 def alga_ancha(x, y_base=88, h=52, w=14, inclina=0):
     f = [ruta(f"M{x} {y_base} Q{x - w} {y_base - h * .35} {x + w * .3} {y_base - h * .65} Q{x + w} {y_base - h * .85} {x} {y_base - h}", s="#16a34a", sw=w)]
-    return xiro_formas(f, x, y_base, inclina) if inclina else f
+    return xiro_formas(f, inclina, x, y_base) if inclina else f
 
 
 def estrela_mar(cx, cy, r=7):
@@ -78,7 +89,7 @@ def paraugas(cx, cy, aberto=True, cor="#facc15", ang=0):
     else:
         f = [ruta(f"M{cx} {cy - 8} L{cx} {cy + 26} Q{cx} {cy + 30} {cx - 5} {cy + 30}", s="#78350f", sw=2.0),
              poli([(cx - 5, cy + 16), (cx + 5, cy + 16), (cx, cy - 12)], f=cor, s=LIÑA, sw=1.2)]
-    return xiro_formas(f, cx, cy + 12, ang) if ang else f
+    return xiro_formas(f, ang, cx, cy + 12) if ang else f
 
 
 # ============================================================ 006 · ¿Quién sopla?
@@ -121,7 +132,7 @@ def b006_5():
     f += adulta(PAPA006, 52, 94, 78, boca="o")
     cx, cy, e = cabeza_de(52, 94, 78)
     f += franxa(cx, cy, e, "#5c3824")
-    f += [elipse(cx - 5, cy + 2, 4, 3.5, f="#f59e0b"), elipse(cx + 5, cy + 2, 4, 3.5, f="#f59e0b")]
+    f += [elipse(cx - 5.5, cy + 4.5, 3.8, 3.0, f="#fda4af"), elipse(cx + 5.5, cy + 4.5, 3.8, 3.0, f="#fda4af")]
     f += liñas("M66 36 L86 42 M66 42 L88 48", "#38bdf8", 1.5)
     f += bb(BEBE006, 108, 94, 44, boca="aberta", man_e=(94, 64), man_d=(122, 64))
     return f
@@ -287,7 +298,7 @@ def campana_020(x=80, y=22, ang=0):
     f = [ruta(f"M{x} 0 L{x} {y - 6}", s="#ef4444", sw=2.0),
          poli([(x - 8, y + 6), (x + 8, y + 6), (x + 5, y - 5), (x - 5, y - 5)], f="#facc15", s=LIÑA, sw=1.1),
          elipse(x, y + 7, 2.4, 2.4, f="#d97706")]
-    return xiro_formas(f, x, y - 5, ang) if ang else f
+    return xiro_formas(f, ang, x, y - 5) if ang else f
 
 
 def b020_1():

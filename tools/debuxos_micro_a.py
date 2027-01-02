@@ -69,7 +69,7 @@ def topo_m(x, y, e=1.0, pano=False, patas_arriba=False):
     if pano:
         f.append(poli([(x - 6 * e, y - 6 * e), (x + 6 * e, y - 6 * e), (x, y - 13 * e)], f="#f472b6", s=LIÑA, sw=.8))
     if patas_arriba:
-        f = xiro_formas(f, x, y, 160)
+        f = xiro_formas(f, 160, x, y)
     return f
 
 
@@ -165,7 +165,7 @@ def gorrión_m(x, y, e=1.0, beber=False):
          rrect(x + 1.5 * e, y - 1 * e, 5 * e, 2.2 * e, .8, f="#facc15", s=LIÑA, sw=.6),
          poli([(x + 6.5 * e, y - 2.5 * e), (x + 10 * e, y - 1.5 * e), (x + 6.5 * e, y - .5 * e)], f="#f59e0b"),
          elipse(x + 5 * e, y - 3 * e, .7 * e, .7 * e, f=NEGRO)]
-    return xiro_formas(f, x, y, 22) if beber else f
+    return xiro_formas(f, 22, x, y) if beber else f
 
 
 def miñoca_m(x, y, e=1.0):
@@ -187,7 +187,7 @@ def raposo_m(x, y, e=1.0):
 
 
 def serpe_m(x, y, e=1.0, lingua=False):
-    f = [ruta(f"M{x - 16 * e} {y} Q{x - 8 * e} {y - 8 * e} {x} {y} Q{x + 8 * e} {y + 8 * e} {x + 16 * e} {y}", s="#4ade80", sw=4.6 * e)]
+    f = [ruta(f"M{x - 16 * e} {y} Q{x - 8 * e} {y - 8 * e} {x} {y} Q{x + 8 * e} {y + 8 * e} {x + 16 * e} {y}", s="#16a34a", sw=5.8 * e), ruta(f"M{x - 16 * e} {y} Q{x - 8 * e} {y - 8 * e} {x} {y} Q{x + 8 * e} {y + 8 * e} {x + 16 * e} {y}", s="#4ade80", sw=4.0 * e)]
     for dx in [-10, -2, 6, 12]:
         f.append(elipse(x + dx * e, y, 1.3 * e, 1.3 * e, f="#facc15"))
     f.append(elipse(x + 16 * e, y, 1.0 * e, 1.0 * e, f=NEGRO))
@@ -201,7 +201,7 @@ def m23_06_1():
     f = fondo("#bae6fd") + [rrect(0, 56, 160, 14, 0, f="#0284c7"), rrect(0, 68, 160, 32, 0, f=BRANCO)]
     f += gaivota_m(52, 24, 1.0) + gaivota_m(112, 20, .95)
     f += osito_polar(58, 78, 1.15)
-    f += lua_icona(116, 90, 26, pose="de_pe", espello=True) + [rrect(108, 72, 16, 12, 2, f="#9333ea", s=LIÑA, sw=.8)]
+    f += lua_icona(116, 90, 26, pose="de_pe", espello=True) + [rrect(111, 80, 10, 4, 1, f="#9333ea", s=LIÑA, sw=.6)]
     return f
 
 
@@ -210,7 +210,7 @@ def m23_06_2():
     f += [elipse(132, 68, 18, 8, f="#64748b", s=LIÑA, sw=1.0)] + gaivota_m(122, 54, .8) + gaivota_m(142, 56, .75)
     f += [elipse(56, 86, 22, 7, f="#e0f2fe")]
     f += osito_polar(56, 78, 1.15)
-    f += lua_icona(98, 90, 26, pose="sentada", espello=True) + [rrect(90, 74, 16, 12, 2, f="#9333ea", s=LIÑA, sw=.8)]
+    f += lua_icona(98, 90, 26, pose="sentada", espello=True) + [rrect(93, 81, 10, 4, 1, f="#9333ea", s=LIÑA, sw=.6)]
     return f
 
 
@@ -219,7 +219,7 @@ def m23_06_3():
     f += [ruta("M12 16 Q80 28 148 12", s="#ef4444", sw=2.0)] + liñas("M18 32 L46 28 M102 36 L132 30", BRANCO, 1.4)
     f += osito_polar(58, 78, 1.15, alas=True)
     f += gaivota_m(116, 28, .85, patas_arriba=True) + gaivota_m(138, 38, .8, patas_arriba=True)
-    f += lua_icona(106, 90, 26, pose="de_pe", espello=True) + [rrect(98, 72, 16, 12, 2, f="#9333ea", s=LIÑA, sw=.8)]
+    f += lua_icona(106, 90, 26, pose="de_pe", espello=True) + [rrect(101, 80, 10, 4, 1, f="#9333ea", s=LIÑA, sw=.6)]
     return f
 
 
@@ -252,7 +252,7 @@ def m23_10_3():
 def m34_02_1():
     f = fondo("#fef3c7") + chao(74, "#a3e635", "#65a30d") + [rrect(14, 18, 12, 58, 1, f="#78350f"), elipse(20, 14, 24, 16, f="#d97706")]
     f += [elipse(80, 42, 13, 7, f="#ef4444", s=LIÑA, sw=1.1)]
-    f += lua_icona(46, 92, 26, pose="de_pe", espello=False) + [rrect(54, 68, 14, 8, 2, f="#f97316", s=LIÑA, sw=.7)]
+    f += lua_icona(46, 92, 26, pose="de_pe", espello=False) + [rrect(52, 80, 12, 3.5, 1, f="#f97316", s=LIÑA, sw=.6)]
     f += caracol_m(122, 88, 1.25, encollido=True)
     return f
 
@@ -260,7 +260,7 @@ def m34_02_1():
 def m34_02_2():
     f = fondo("#fef3c7") + chao(74, "#a3e635", "#65a30d")
     f += liñas("M18 38 L52 38 M22 50 L62 50", BRANCO, 1.6)
-    f += lua_icona(36, 92, 26, pose="de_pe", espello=False) + [rrect(44, 68, 14, 8, 2, f="#f97316", s=LIÑA, sw=.7)]
+    f += lua_icona(36, 92, 26, pose="de_pe", espello=False) + [rrect(42, 80, 12, 3.5, 1, f="#f97316", s=LIÑA, sw=.6)]
     f += [elipse(94, 42, 13, 7, f="#ef4444", s=LIÑA, sw=1.1)]
     f += caracol_m(124, 88, 1.25, encollido=False)
     return f
@@ -268,7 +268,7 @@ def m34_02_2():
 
 def m34_02_3():
     f = fondo("#fef3c7") + chao(74, "#a3e635", "#65a30d")
-    f += lua_icona(48, 92, 26, pose="sentada", espello=False) + [rrect(40, 74, 16, 4, 1, f="#f97316", s=LIÑA, sw=.7)]
+    f += lua_icona(48, 92, 26, pose="sentada", espello=False) + [rrect(43, 81, 10, 3.5, 1, f="#f97316", s=LIÑA, sw=.6)]
     f += caracol_m(112, 88, 1.25, encollido=True)
     f += [elipse(112, 74, 18, 8, f="#ef4444", s=LIÑA, sw=1.1), elipse(112, 65, 4, 4.5, f="#b45309", s=LIÑA, sw=.8)]
     return f
@@ -277,7 +277,7 @@ def m34_02_3():
 # ============================================================ 3_4.03 Castaña saltarina
 def m34_03_1():
     f = fondo("#fef3c7") + [poli([(0, 56), (160, 88), (160, 100), (0, 100)], f="#65a30d")]
-    f += lua_icona(32, 78, 24, pose="de_pe", espello=False) + [rrect(24, 62, 16, 4, 1, f="#2563eb")]
+    f += lua_icona(32, 78, 24, pose="de_pe", espello=False) + [rrect(27, 68, 10, 3.5, 1, f="#2563eb")]
     f += topo_m(62, 74, 1.1)
     f += [elipse(106, 76, 12, 6, f="#4ade80", s=LIÑA, sw=1.0), elipse(108, 46, 5.5, 5, f="#78350f", s=LIÑA, sw=.9)]
     f += liñas("M108 66 L108 54", "#b45309", 1.5)
@@ -287,7 +287,7 @@ def m34_03_1():
 def m34_03_2():
     f = fondo("#fef3c7") + [poli([(0, 52), (160, 88), (160, 100), (0, 100)], f="#65a30d")]
     f += [elipse(132, 76, 14, 12, f="#f97316", s=LIÑA, sw=1.2), elipse(114, 80, 5, 4.5, f="#78350f", s=LIÑA, sw=.8)]
-    f += lua_icona(46, 72, 24, pose="salto", espello=False) + [rrect(38, 56, 16, 4, 1, f="#2563eb")]
+    f += lua_icona(46, 72, 24, pose="salto", espello=False) + [rrect(41, 62, 10, 3.5, 1, f="#2563eb")]
     f += topo_m(82, 78, 1.1)
     return f
 
@@ -366,7 +366,7 @@ def m34_10_3():
 def m45_02_1():
     f = fondo("#fef3c7") + chao(74, "#a3e635", "#65a30d") + [rrect(112, 18, 18, 60, 2, f="#78350f"), elipse(121, 14, 34, 18, f="#d97706")]
     f += [elipse(116, 86, 20, 7, f="#facc15")]
-    f += lua_icona(66, 92, 26, pose="de_pe", espello=False) + [rrect(58, 72, 16, 12, 2, f="#2563eb"), elipse(66, 62, 7.5, 5, f="#ef4444", s=LIÑA, sw=.8)]
+    f += lua_icona(66, 92, 26, pose="de_pe", espello=False) + [rrect(61, 80, 10, 4, 1, f="#2563eb"), elipse(66, 64, 7.5, 4.5, f="#ef4444", s=LIÑA, sw=.8)]
     f += esquio_m(98, 42, 1.05)
     return f
 
@@ -375,7 +375,7 @@ def m45_02_2():
     f = fondo("#fef3c7") + chao(74, "#a3e635", "#65a30d") + [rrect(108, 18, 18, 60, 2, f="#78350f"), ruta("M108 32 L78 24", s="#78350f", sw=5.0)]
     f += liñas("M16 20 L48 20 M24 34 L58 34", BRANCO, 1.6)
     f += [elipse(84, 20, 7, 5, f="#ef4444", s=LIÑA, sw=.8)]
-    f += lua_icona(66, 82, 26, pose="salto", espello=False) + [rrect(58, 62, 16, 12, 2, f="#2563eb")]
+    f += lua_icona(66, 82, 26, pose="salto", espello=False) + [rrect(61, 70, 10, 4, 1, f="#2563eb")]
     f += esquio_m(132, 42, 1.05)
     return f
 
@@ -383,7 +383,7 @@ def m45_02_2():
 def m45_02_3():
     f = fondo("#fef3c7") + chao(74, "#a3e635", "#65a30d") + [rrect(76, 12, 28, 74, 2, f="#78350f"), elipse(106, 88, 14, 5, f="#92400e")]
     f += esquio_m(86, 44, 1.15) + [elipse(98, 38, 6.5, 4.5, f="#ef4444", s=LIÑA, sw=.8)]
-    f += lua_icona(44, 92, 26, pose="de_pe", espello=False) + [rrect(36, 72, 16, 12, 2, f="#2563eb")]
+    f += lua_icona(44, 92, 26, pose="de_pe", espello=False) + [rrect(39, 80, 10, 4, 1, f="#2563eb")]
     return f
 
 
@@ -391,13 +391,13 @@ def m45_02_4():
     f = fondo("#fef3c7") + chao(74, "#a3e635", "#65a30d") + [rrect(22, 62, 54, 16, 2, f="#92400e", s=LIÑA, sw=1.1),
                                                              elipse(108, 86, 10, 5, f="#1f2937"),
                                                              ruta("M108 84 Q118 68 106 60", s="#b45309", sw=6.5)]
-    f += lua_icona(56, 92, 26, pose="de_pe", espello=False) + [rrect(48, 72, 16, 12, 2, f="#2563eb"), elipse(56, 62, 7.5, 5, f="#ef4444", s=LIÑA, sw=.8)]
+    f += lua_icona(56, 92, 26, pose="de_pe", espello=False) + [rrect(51, 80, 10, 4, 1, f="#2563eb"), elipse(56, 64, 7.5, 4.5, f="#ef4444", s=LIÑA, sw=.8)]
     return f
 
 
 # ============================================================ 4_5.08 Lobo que gruñía
 def m45_08_1():
-    f = fondo("#fdba74") + chao(70, "#4ade80", "#16a34a") + [rrect(112, 22, 14, 54, 1, f="#78350f")]
+    f = fondo("#fdba74") + chao(70, "#4ade80", "#16a34a") + [rrect(112, 22, 14, 54, 1, f="#78350f"), elipse(119, 18, 28, 16, f="#15803d")]
     f += liñas("M128 48 L138 44 M128 54 L140 54", "#92400e", 1.4)
     f += lua_icona(46, 92, 24, pose="de_pe", espello=False) + [rrect(50, 74, 10, 12, 2, f="#16a34a", s=LIÑA, sw=.8), elipse(55, 72, 4, 3, f="#facc15")]
     f += ovella_m(82, 84, 1.05)
@@ -405,7 +405,7 @@ def m45_08_1():
 
 
 def m45_08_2():
-    f = fondo("#fdba74") + chao(70, "#4ade80", "#16a34a") + [rrect(116, 18, 16, 56, 1, f="#78350f")]
+    f = fondo("#fdba74") + chao(70, "#4ade80", "#16a34a") + [rrect(116, 18, 16, 56, 1, f="#78350f"), elipse(124, 16, 30, 16, f="#15803d")]
     f += lobo_m(110, 78, 1.15, durmido=True)
     f += lua_icona(44, 92, 24, pose="de_pe", espello=False) + [rrect(48, 74, 10, 12, 2, f="#16a34a")]
     f += ovella_m(72, 84, 1.0, ollos_pechados=True)
@@ -413,7 +413,7 @@ def m45_08_2():
 
 
 def m45_08_3():
-    f = fondo("#fdba74") + chao(70, "#4ade80", "#16a34a") + [rrect(116, 18, 16, 56, 1, f="#78350f")]
+    f = fondo("#fdba74") + chao(70, "#4ade80", "#16a34a") + [rrect(116, 18, 16, 56, 1, f="#78350f"), elipse(124, 16, 30, 16, f="#15803d")]
     f += lobo_m(110, 76, 1.15, durmido=False)
     f += liñas("M98 78 L90 74 M98 84 L90 88", "#ef4444", 1.5)
     f += [ruta("M66 94 L76 92 L82 95", s="#78350f", sw=2.0)]
@@ -423,7 +423,7 @@ def m45_08_3():
 
 
 def m45_08_4():
-    f = fondo("#fdba74") + chao(70, "#4ade80", "#16a34a") + [rrect(116, 18, 16, 56, 1, f="#78350f")]
+    f = fondo("#fdba74") + chao(70, "#4ade80", "#16a34a") + [rrect(116, 18, 16, 56, 1, f="#78350f"), elipse(124, 16, 30, 16, f="#15803d")]
     f += lobo_m(106, 80, 1.2, durmido=True)
     f += ovella_m(106, 66, .95, ollos_pechados=True)
     for mx in [80, 86, 92]:
@@ -538,7 +538,7 @@ def m56_07_4():
 
 # ============================================================ 5_6.08 ¿Dónde está la serpiente?
 def m56_08_1():
-    f = fondo("#bae6fd") + chao(70, "#4ade80", "#16a34a") + [rrect(16, 22, 14, 52, 1, f="#78350f"), elipse(124, 78, 22, 16, f="#15803d", s=LIÑA, sw=1.1)]
+    f = fondo("#bae6fd") + chao(70, "#4ade80", "#16a34a") + [rrect(16, 22, 14, 52, 1, f="#78350f"), elipse(23, 18, 26, 15, f="#22c55e"), elipse(124, 78, 22, 16, f="#15803d", s=LIÑA, sw=1.1)]
     f += raposo_m(40, 82, 1.15)
     f += lua_icona(98, 92, 24, pose="de_pe", espello=False)
     return f

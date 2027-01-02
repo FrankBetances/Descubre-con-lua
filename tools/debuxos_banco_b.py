@@ -4,8 +4,19 @@ from draw_contos_refeitos import *  # noqa: F401,F403
 from contos_figuras import _n, xiro_formas  # noqa: F401
 from debuxos_02_a import liñas
 from debuxos_02_b import cabeza_de
-from debuxos_02_c import adulta, franxa, cuarto
+from debuxos_02_c import adulta as _adulta0, franxa, cuarto
 from debuxos_23_a import cr, cr_sentada, bigote
+
+def adulta(asp, x, chan_y, alto, ba=None, bd=None, **kw):
+    e = alto / 130
+    hx, hy = kw["cadeira"] if kw.get("cadeira") else (x, chan_y - 52 * e)
+    sx, sy = hx + kw.get("inclina", 0), hy - 46 * e
+    if ba is None:
+        ba = ((sx - 15 * e, sy + 28 * e), (sx - 17 * e, sy + 48 * e))
+    if bd is None:
+        bd = ((sx + 15 * e, sy + 28 * e), (sx + 17 * e, sy + 48 * e))
+    return _adulta0(asp, x, chan_y, alto, ba, bd, **kw)
+
 
 # ------------------------------------------------------------ personaxes
 XIANA030 = dict(pel="#f6c39a", pelo="coletas", cor_pelo="#5c3824", roupa="#ef4444", vestido=True, zapatos="#3f2b1e")

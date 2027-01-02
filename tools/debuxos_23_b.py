@@ -601,9 +601,9 @@ def conto_054_s2_4():
 def conto_054_s2_5():
     f = salon54() + caixa(40, 95, 34, 18, "#c89a62")
     f += cr(HUGO54, 22, 95, 48, mira=(1, .2), boca="aberta", man_d=(36, 76))
+    f += paraugas(126, 20, .92, "#d8342c", aberto=True)
     f += adulta(AVOA54, 122, 94, 86, ((104, 58), (108, 68)), ((140, 62), (136, 72)),
                 cadeira=(122, 72), pe_e=(110, 92), pe_d=(134, 92), mira=(-1, .1), boca="sorriso")
-    f += paraugas(122, 26, .95, "#d8342c", aberto=True)
     f += adulta(PAI54, 78, 95, 86, ((60, 70), (62, 86)), ((96, 70), (94, 86)),
                 cadeira=(78, 76), pe_e=(62, 92), pe_d=(94, 92), mira=(0, .5), boca="sorriso")
     return f
@@ -615,9 +615,9 @@ def conto_054_s2_6():
     f += adulta(PAI54, 80, 94, 88, ((62, 54), (76, 44)), ((98, 62), (94, 74)), mira=(0, 0), boca="recta", ollos="grandes")
     # paraugas diminuto de boneca que só tapa o nariz de papá!
     f += paraugas(80, 38, .32, "#f472b6", aberto=True)
+    f += paraugas(134, 20, .86, "#d8342c", aberto=True)
     f += adulta(AVOA54, 130, 94, 86, ((112, 58), (116, 68)), ((148, 62), (144, 72)),
                 cadeira=(130, 72), pe_e=(118, 92), pe_d=(142, 92), mira=(-1, .1), boca="aberta", ollos="risa")
-    f += paraugas(130, 26, .88, "#d8342c", aberto=True)
     return f
 
 

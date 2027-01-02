@@ -4,10 +4,21 @@ from draw_contos_refeitos import *  # noqa: F401,F403
 from contos_figuras import _n, xiro_formas  # noqa: F401
 from debuxos_02_a import liñas
 from debuxos_02_b import cabeza_de
-from debuxos_02_c import adulta, franxa, cuarto
+from debuxos_02_c import adulta as _adulta0, franxa, cuarto
 from debuxos_23_a import bigote
 from debuxos_45_a import lua_pano
 from debuxos_56_a import cr5, cr5_s
+
+def adulta(asp, x, chan_y, alto, ba=None, bd=None, **kw):
+    e = alto / 130
+    hx, hy = kw["cadeira"] if kw.get("cadeira") else (x, chan_y - 52 * e)
+    sx, sy = hx + kw.get("inclina", 0), hy - 46 * e
+    if ba is None:
+        ba = ((sx - 15 * e, sy + 28 * e), (sx - 17 * e, sy + 48 * e))
+    if bd is None:
+        bd = ((sx + 15 * e, sy + 28 * e), (sx + 17 * e, sy + 48 * e))
+    return _adulta0(asp, x, chan_y, alto, ba, bd, **kw)
+
 
 # ------------------------------------------------------------ personaxes
 MARINA181 = dict(pel="#f6c39a", pelo="monos", cor_pelo="#5c3824", roupa="#fde047", puntos="#e2574c", vestido=True, zapatos="#3f2b1e")
@@ -90,7 +101,7 @@ def avion_papel(x, y, e=1.0, ang=0):
     p = [poli([(x, y), (x + 18 * e, y - 4 * e), (x + 4 * e, y + 6 * e)], f=BRANCO, s=LIÑA, sw=1.0),
          poli([(x, y), (x + 18 * e, y - 4 * e), (x + 6 * e, y + 1.5 * e)], f="#e2e8f0", s=LIÑA, sw=.8),
          ruta(f"M{x + 5 * e} {y + 1.2 * e} L{x + 8 * e} {y + 4.5 * e}", s=LIÑA, sw=.7)]
-    return xiro_formas(p, x + 8 * e, y, ang) if ang else p
+    return xiro_formas(p, ang, x + 8 * e, y) if ang else p
 
 
 def claqueta(x, y, aberta=False):
@@ -100,7 +111,7 @@ def claqueta(x, y, aberta=False):
     for i in range(3):
         tapa.append(poli([(x + 2 + i * 5, y - 4.2), (x + 4.5 + i * 5, y - 4.2), (x + 3 + i * 5, y), (x + .5 + i * 5, y)], f=BRANCO))
     if aberta:
-        tapa = xiro_formas(tapa, x, y, -26)
+        tapa = xiro_formas(tapa, -26, x, y)
     return f + tapa
 
 

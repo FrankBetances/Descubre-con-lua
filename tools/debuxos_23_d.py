@@ -380,7 +380,7 @@ def conto_065_s1_2():
 def conto_065_s1_3():
     f = cuarto("#f7efe1", "#e0caa7", "#a88356", y=68) + alfombra(80, 90, 68, 10) + caixa_formas(96, 70, 52, 24)
     f += cr_sentada(ADRIAN, 52, 95, 54, man_e=(40, 68), man_d=(68, 64), mira=(0, .1), boca="o")
-    f += estrela(58, 60, 9.5, "#f5c443") + dedo((68, 64), (63, 56), ADRIAN["pel"], 2.3)
+    f += estrela(72, 54, 9.0, "#f5c443") + dedo((68, 64), (63, 56), ADRIAN["pel"], 2.3)
     return f
 
 

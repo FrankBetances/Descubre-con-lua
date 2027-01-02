@@ -4,7 +4,18 @@ from draw_contos_refeitos import *  # noqa: F401,F403
 from contos_figuras import _n, xiro_formas  # noqa: F401
 from debuxos_02_a import liñas
 from debuxos_02_b import cabeza_de
-from debuxos_02_c import adulta, cuarto
+from debuxos_02_c import adulta as _adulta0, cuarto
+
+def adulta(asp, x, chan_y, alto, ba=None, bd=None, **kw):
+    e = alto / 130
+    hx, hy = kw["cadeira"] if kw.get("cadeira") else (x, chan_y - 52 * e)
+    sx, sy = hx + kw.get("inclina", 0), hy - 46 * e
+    if ba is None:
+        ba = ((sx - 15 * e, sy + 28 * e), (sx - 17 * e, sy + 48 * e))
+    if bd is None:
+        bd = ((sx + 15 * e, sy + 28 * e), (sx + 17 * e, sy + 48 * e))
+    return _adulta0(asp, x, chan_y, alto, ba, bd, **kw)
+
 
 # ------------------------------------------------------------ personaxes
 BRAIS052 = dict(pel="#f6c39a", pelo="curto", cor_pelo="#e8bd55", roupa="#3b82f6", pantalon="#334155", zapatos="#3f2b1e")
@@ -86,7 +97,7 @@ def lanterna(x, y, ang=0, luz=True):
     f = [rrect(x, y, 12, 6, 1.5, f="#1f2937", s=LIÑA, sw=.9), rrect(x + 11, y - 1, 4, 8, .8, f="#facc15", s=LIÑA, sw=.7)]
     if luz:
         f.append(poli([(x + 15, y), (x + 48, y - 14), (x + 48, y + 20)], f="#fef08a"))
-    return xiro_formas(f, x + 6, y + 3, ang) if ang else f
+    return xiro_formas(f, ang, x + 6, y + 3) if ang else f
 
 
 # ============================================================ 052 · Sin reír
