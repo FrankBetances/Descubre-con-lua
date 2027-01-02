@@ -327,7 +327,7 @@ def conto_031_s3_1():
     f += rut(36, 94, 46, mira=(1, .1), boca="sorriso", man_d=(60, 68), man_e=(18, 82), braco=1.3)
     f += feixon(66, 62, 1.05) + mh((59, 68), RUT["pel"], 3.8)
     f += adulta(AVOA31, 126, 95, 92, ((106, 64), (94, 62)), ((144, 66), (138, 76)), **sentada_chan(126, 95, 92, mira=(-1, .5), boca="sorriso"))
-    f += elipse(88, 66, 6, 3.6, f="#6b4423", s=LIÑA, sw=1.1) + mh((94, 62), AVOA31["pel"], 4)
+    f += [elipse(88, 66, 6, 3.6, f="#6b4423", s=LIÑA, sw=1.1)] + mh((94, 62), AVOA31["pel"], 4)
     return f
 
 
@@ -348,7 +348,7 @@ def conto_031_s3_3():
     # primeiro plano do testo: o feixón inchado cun rabiño branco enroscado
     f += rut(34, 84, 52, mira=(1, .2), boca="o", ollos="grandes", man_d=(52, 66), man_e=(18, 76))
     f += testo(82, 99, 76, 38)
-    f += elipse(82, 62, 24, 7.5, f="#4d2f15")
+    f += [elipse(82, 62, 24, 7.5, f="#4d2f15")]
     f += feixon(78, 56, 1.55, rabo=True)
     f += adulta(AVOA31, 136, 96, 96, ((114, 62), (96, 62)), ((152, 68), (146, 78)), **sentada_chan(136, 96, 96, mira=(-1, .4), boca="aberta", ollos="risa"))
     f += dedo((96, 62), (89, 60), AVOA31["pel"], 3.6) + mh((96, 62), AVOA31["pel"], 3.8)
