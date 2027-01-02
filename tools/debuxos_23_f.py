@@ -29,14 +29,14 @@ NENA_B = dict(pel="#e9ad84", pelo="trenzas", cor_pelo="#1f1a1a", lazo="#ffd23f",
 def lago_fondo():
     return (fondo("#bfe5fb") + sol_grande(138, 18, 9) +
             [rrect(0, 56, 160, 44, 0, f="#3a92c4"),
-             ruta("M0 64 Q24 61 48 64 T96 64 T144 64 T160 64", s="#7dd3fc", sw=1.1),
-             ruta("M0 78 Q30 75 60 78 T120 78 T160 78", s="#7dd3fc", sw=1.0)])
+             ruta("M0 64 Q24 61 48 64 Q72 67 96 64 Q120 61 144 64 Q152 65 160 64", s="#7dd3fc", sw=1.1),
+             ruta("M0 78 Q30 75 60 78 Q90 81 120 78 Q140 76 160 78", s="#7dd3fc", sw=1.0)])
 
 
 def praia_fondo():
     return (fondo("#bfe5fb") + sol_grande(138, 18, 9) +
             [rrect(0, 54, 160, 18, 0, f="#38bdf8"),
-             ruta("M0 64 Q26 60 52 64 T104 64 T160 64", s=BRANCO, sw=1.8),
+             ruta("M0 64 Q26 60 52 64 Q78 68 104 64 Q132 60 160 64", s=BRANCO, sw=1.8),
              rrect(0, 70, 160, 30, 0, f="#f3d28f")])
 
 
@@ -89,7 +89,7 @@ def flan_area(x, y, raias=True, cor="#b68a52"):
 
 def bigaro(x, y, t=1.0, cor="#334155"):
     f = [elipse(0, 0, 6.2, 4.8, f=cor, s=LIÑA, sw=1.2),
-         ruta("M-2 -1 m-1.8 0 a1.8 1.8 0 1 0 3.6 0 a.9 .9 0 1 0 -1.8 0", s="#94a3b8", sw=.9),
+         elipse(-2, -1, 2.0, 2.0, f=None, s="#94a3b8", sw=.9),
          ruta("M5 -1 L8 -5.5 M3.5 -2 L5.5 -6.5", s="#1f2937", sw=1.1)]
     return poner(f, e=t, dx=x, dy=y)
 

@@ -204,7 +204,7 @@ def conto_128_s4_1():
 def conto_128_s4_2():
     f = cuarto("#f6f0e1", "#dfcfa9", "#a89262", y=68)
     # caracol debuxado na parede
-    f += [elipse(132, 34, 8, 6.5, f="#c48a4a", s=LIÑA, sw=1.2), ruta("M132 34 m-3 0 a3 3 0 1 0 6 0", s="#7a4c21", sw=1.0)]
+    f += [elipse(132, 34, 8, 6.5, f="#c48a4a", s=LIÑA, sw=1.2), elipse(132, 34, 3.2, 3.2, f=None, s="#7a4c21", sw=1.0)]
     f += cr4(XIANA128, 46, 95, 58, man_e=(36, 76), man_d=(56, 76), mira=(1, 0), boca="triste")
     f += cr4(BRAIS, 108, 95, 58, man_e=(96, 70), man_d=(126, 48), mira=(1, -.3), boca="recta")
     f += lua_pano(78, 95, 22, ollos="abertos", cabeza=-6)

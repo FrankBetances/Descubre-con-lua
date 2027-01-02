@@ -73,7 +73,7 @@ def floco(x, y, r=2.6):
 def venta_neve(x, y, w=58, h=40):
     f = [rrect(x - 2.5, y - 2.5, w + 5, h + 5, 2.5, f="#e5d5ba", s=LIÑA, sw=1.6),
          rrect(x, y, w, h, 1.5, f="#a7c4dc", s=LIÑA, sw=1.2),
-         ruta(f"M{x} {y+h-7} Q{x+w*.3} {y+h-12} {x+w*.6} {y+h-8} T{x+w} {y+h-9} "
+         ruta(f"M{x} {y+h-7} Q{x+w*.3} {y+h-12} {x+w*.6} {y+h-8} Q{x+w*.8} {y+h-6} {x+w} {y+h-9} "
               f"L{x+w} {y+h} L{x} {y+h} Z", f=BRANCO, s="#cbd5e1", sw=.8),
          ruta(f"M{x+w/2} {y} L{x+w/2} {y+h} M{x} {y+h/2} L{x+w} {y+h/2}", s="#e5d5ba", sw=2.1),
          rrect(x - 4, y + h - 1, w + 8, 4.5, 1.5, f="#c9a87e", s=LIÑA, sw=1.2)]
@@ -140,7 +140,7 @@ def caracol(x, y, t=1.0, rastro=False):
         f.append(ruta("M-20 2.6 Q-10 1.5 -3 2.6", s="#a7f3d0cc", sw=1.9))
     f += [elipse(0, 1.4, 6.0, 2.3, f="#e8c89e", s=LIÑA, sw=1.0),
           elipse(-2.0, -2.0, 4.2, 4.0, f="#c48a4a", s=LIÑA, sw=1.2),
-          ruta("M-2.0 -2.0 m-2.1 0 a2.1 2.1 0 1 0 4.2 0 a1.1 1.1 0 1 0 -2.2 0", s="#7a4c21", sw=.9),
+          elipse(-2.0, -2.0, 2.2, 2.2, f=None, s="#7a4c21", sw=.9),
           ruta("M4.6 .4 L7.2 -3.6 M3.5 .1 L4.9 -4.0", s=LIÑA, sw=.9),
           elipse(7.3, -3.8, .75, .75, f=LIÑA), elipse(5.0, -4.1, .75, .75, f=LIÑA)]
     return poner(f, e=t, dx=x, dy=y)
@@ -197,8 +197,8 @@ def gaivota(x, y, t=1.0, voando=False):
 
 def porto(barco_x=None, grua=False, barco_preto=False):
     f = fondo("#b7d2e6") + [rrect(0, 50, 160, 24, 0, f="#8fa8ba"),
-                            ruta("M0 56 Q22 53 44 56 T88 56 T132 56 T160 56", s="#bfd4e3", sw=1.0),
-                            ruta("M0 63 Q25 60 50 63 T100 63 T160 63", s="#bfd4e3", sw=1.0)]
+                            ruta("M0 56 Q22 53 44 56 Q66 59 88 56 Q110 53 132 56 Q146 58 160 56", s="#bfd4e3", sw=1.0),
+                            ruta("M0 63 Q25 60 50 63 Q75 66 100 63 Q130 60 160 63", s="#bfd4e3", sw=1.0)]
     if grua:
         f += [ruta("M122 72 L122 18 L76 24 M122 18 L142 22 M115 72 L129 72", s="#eab308", sw=3.2),
               ruta("M122 30 L113 40 M122 44 L113 54", s="#ca8a04", sw=1.6),
@@ -264,7 +264,7 @@ def sofa(x=74, y=54, w=72, h=34):
 def manta_colgada(x, y, w=36, h=42, cor="#4f9b5e"):
     return [rrect(x - 2.5, y + 12, 5, h - 10, 1.2, f="#b9773f", s=LIÑA, sw=1.2),
             rrect(x + w - 2.5, y + 12, 5, h - 10, 1.2, f="#b9773f", s=LIÑA, sw=1.2),
-            ruta(f"M{x-4} {y} Q{x+w*.25} {y+5} {x+w*.5} {y+2} T{x+w+4} {y} "
+            ruta(f"M{x-4} {y} Q{x+w*.25} {y+5} {x+w*.5} {y+2} Q{x+w*.75} {y-1} {x+w+4} {y} "
                  f"L{x+w+2} {y+h*.72} Q{x+w*.6} {y+h*.82} {x+w*.3} {y+h*.7} L{x-2} {y+h*.78} Z",
                  f=cor, s=LIÑA, sw=1.4),
             ruta(f"M{x+w*.25} {y+7} Q{x+w*.22} {y+h*.42} {x+w*.26} {y+h*.62} "
