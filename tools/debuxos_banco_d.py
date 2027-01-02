@@ -102,7 +102,7 @@ def fogueira(x=118, y=68, e=1.0):
 # ============================================================ 062 · La máquina del tren
 def b062_1():
     f = fondo("#bae6fd") + chao(74, "#cbd5e1", "#64748b")
-    f += adulta(AVOA062, 80, 94, 84, boca="sorriso", ba=(66, 56, (56, 62)), bd=(94, 56, (104, 62)))
+    f += adulta(AVOA062, 80, 94, 84, boca="sorriso", ba=((66, 56), (56, 62)), bd=((94, 56), (104, 62)))
     f += cr4(MARTINO062, 42, 94, 58, boca="aberta", man_d=(56, 62)) + [rrect(32, 54, 12, 16, 2, f="#ef4444", s=LIÑA, sw=.9)]
     f += cr4(IRIA062, 118, 94, 52, boca="sorriso", man_e=(104, 62))
     return f
@@ -215,7 +215,7 @@ def b066_1():
 
 def b066_2():
     f = cuarto("#334155", "#64748b", "#334155", y=68)
-    f += adulta(PAPA066, 48, 95, 86, boca="recta", bd=(62, 54, (74, 52)))
+    f += adulta(PAPA066, 48, 95, 86, boca="recta", bd=((62, 54), (74, 52)))
     cx, cy, e = cabeza_de(48, 95, 86)
     f += franxa(cx, cy, e, "#4a2c1a")
     f += [rrect(72, 48, 12, 6, 1.5, f="#1f2937"), poli([(84, 48), (112, 36), (112, 64)], f="#fef08a")]
@@ -236,7 +236,7 @@ def b066_3():
 def b066_4():
     f = cuarto("#1e293b", "#475569", "#334155", y=68)
     f += [rrect(68, 16, 44, 44, 2, f="#0f172a", s="#94a3b8", sw=2.0), rrect(100, 16, 12, 44, .5, f="#e2e8f0")]
-    f += adulta(PAPA066, 126, 95, 84, boca="sorriso", ba=(112, 46, (104, 36)))
+    f += adulta(PAPA066, 126, 95, 84, boca="sorriso", ba=((112, 46), (104, 36)))
     f += cr4(BRAIS066, 48, 95, 58, boca="aberta", man_e=(54, 58), man_d=(54, 58))
     return f
 

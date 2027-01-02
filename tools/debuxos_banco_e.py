@@ -104,7 +104,7 @@ def b084_7():
 
 def b084_8():
     f = cuarto("#e0f2fe", "#c9a87c", "#8a623c", y=68) + mesa(80, 95, 86, 22)
-    f += adulta(AVOA084, 114, 95, 84, boca="aberta", ba=(100, 56, (94, 62)))
+    f += adulta(AVOA084, 114, 95, 84, boca="aberta", ba=((100, 56), (94, 62)))
     f += [rrect(80, 58, 22, 12, 4, f=BRANCO, s=LIÑA, sw=1.0), elipse(88, 56, 3.5, 4.5, f="#fef3c7", s=LIÑA, sw=.7), elipse(95, 56, 3.5, 4.5, f="#fef3c7", s=LIÑA, sw=.7)]
     f += cr5(ANTIA084, 42, 95, 62, boca="aberta", man_d=(62, 60)) + [rrect(60, 56, 10, 14, 1.5, f="#bae6fd", s=LIÑA, sw=.9)]
     return f
@@ -147,7 +147,7 @@ def b089_3():
 def b089_4():
     f = fondo("#fb923c") + [rrect(0, 54, 160, 22, 0, f="#0284c7"), rrect(0, 72, 160, 28, 0, f="#fcd34d")]
     f += cr5_s(TOME089, 48, 92, 56, boca="sorriso", man_d=(68, 82))
-    f += adulta(AVO089, 114, 92, 76, boca="sorriso", ba=(100, 62, (92, 82)))
+    f += adulta(AVO089, 114, 92, 76, boca="sorriso", ba=((100, 62), (92, 82)))
     cx, cy, e = cabeza_de(114, 92, 76)
     f += bigote(cx, cy, e, "#cbd5e1")
     return f
@@ -185,7 +185,7 @@ def b089_8():
     for fx in [28, 44, 60, 76]:
         f.append(elipse(fx, 86, 4.5, 2.5, f=BRANCO, s="#94a3b8", sw=.6))
     f += [rrect(94, 56, 54, 38, 3, f="#60a5fa", s=LIÑA, sw=1.3)]
-    f += adulta(AVO089, 118, 92, 72, boca="o", ollos="pechados", ba=(104, 62, (98, 60)))
+    f += adulta(AVO089, 118, 92, 72, boca="o", ollos="pechados", ba=((104, 62), (98, 60)))
     cx, cy, e = cabeza_de(118, 92, 72)
     f += bigote(cx, cy, e, "#cbd5e1") + [elipse(98, 60, 5.5, 3, f="#fde68a", s=LIÑA, sw=.8)]
     f += cr5(TOME089, 32, 95, 62, boca="aberta")
