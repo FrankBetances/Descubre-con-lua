@@ -244,7 +244,7 @@ def conto_187_s3_6():
     f += xoanina_7(94, 38, .65)
     f += hexagono(60, 58, 6.5, "#fde047")
     f += espiral_q(94, 58, 6, "#92400e")
-    f += [ruta("M70 34 L70 42", s="#111827", sw=1.5),  # 5? Draw clear tallies/numbers
+    f += [ruta("M73 34 L68 34 L68 38 L72 38 L72 42 L68 42", s="#111827", sw=1.4),  # 5 pétalos
           ruta("M106 34 L112 34 L107 43", s="#111827", sw=1.5),
           ruta("M73 53 Q68 53 68 58 Q68 63 72 63 Q75 63 75 59 Q75 56 68 57", s="#111827", sw=1.4),
           ruta("M105 53 L111 53 L109 57 L112 61 L105 62", s="#111827", sw=1.4)]
@@ -513,14 +513,44 @@ def conto_190_s2_8():
 
 
 ESCENAS = {
-    "conto_186_s2_1": conto_186_s2_1, "conto_186_s2_2": conto_186_s2_2, "conto_186_s2_3": conto_186_s2_3, "conto_186_s2_4": conto_186_s2_4,
-    "conto_186_s2_5": conto_186_s2_5, "conto_186_s2_6": conto_186_s2_6, "conto_186_s2_7": conto_186_s2_7, "conto_186_s2_8": conto_186_s2_8,
-    "conto_187_s3_1": conto_187_s3_1, "conto_187_s3_2": conto_187_s3_2, "conto_187_s3_3": conto_187_s3_3, "conto_187_s3_4": conto_187_s3_4,
-    "conto_187_s3_5": conto_187_s3_5, "conto_187_s3_6": conto_187_s3_6, "conto_187_s3_7": conto_187_s3_7, "conto_187_s3_8": conto_187_s3_8,
-    "conto_188_s4_1": conto_188_s4_1, "conto_188_s4_2": conto_188_s4_2, "conto_188_s4_3": conto_188_s4_3, "conto_188_s4_4": conto_188_s4_4,
-    "conto_188_s4_5": conto_188_s4_5, "conto_188_s4_6": conto_188_s4_6, "conto_188_s4_7": conto_188_s4_7, "conto_188_s4_8": conto_188_s4_8,
-    "conto_189_s1_1": conto_189_s1_1, "conto_189_s1_2": conto_189_s1_2, "conto_189_s1_3": conto_189_s1_3, "conto_189_s1_4": conto_189_s1_4,
-    "conto_189_s1_5": conto_189_s1_5, "conto_189_s1_6": conto_189_s1_6, "conto_189_s1_7": conto_189_s1_7, "conto_189_s1_8": conto_189_s1_8,
-    "conto_190_s2_1": conto_190_s2_1, "conto_190_s2_2": conto_190_s2_2, "conto_190_s2_3": conto_190_s2_3, "conto_190_s2_4": conto_190_s2_4,
-    "conto_190_s2_5": conto_190_s2_5, "conto_190_s2_6": conto_190_s2_6, "conto_190_s2_7": conto_190_s2_7, "conto_190_s2_8": conto_190_s2_8,
+    "conto_186_s2_1": (conto_186_s2_1, "Dúas ás"),
+    "conto_186_s2_2": (conto_186_s2_2, "Con cordel"),
+    "conto_186_s2_3": (conto_186_s2_3, "Unha cousa"),
+    "conto_186_s2_4": (conto_186_s2_4, "Unha á"),
+    "conto_186_s2_5": (conto_186_s2_5, "Abrir"),
+    "conto_186_s2_6": (conto_186_s2_6, "Máis bolboretas"),
+    "conto_186_s2_7": (conto_186_s2_7, "Bigote"),
+    "conto_186_s2_8": (conto_186_s2_8, "Espello"),
+    "conto_187_s3_1": (conto_187_s3_1, "Sen cifras"),
+    "conto_187_s3_2": (conto_187_s3_2, "Unha flor"),
+    "conto_187_s3_3": (conto_187_s3_3, "Xoaniña"),
+    "conto_187_s3_4": (conto_187_s3_4, "Buscar máis"),
+    "conto_187_s3_5": (conto_187_s3_5, "Caracol"),
+    "conto_187_s3_6": (conto_187_s3_6, "O mapa"),
+    "conto_187_s3_7": (conto_187_s3_7, "O pai"),
+    "conto_187_s3_8": (conto_187_s3_8, "Abonda!"),
+    "conto_188_s4_1": (conto_188_s4_1, "Sen verde"),
+    "conto_188_s4_2": (conto_188_s4_2, "Escuro"),
+    "conto_188_s4_3": (conto_188_s4_3, "Máis azul"),
+    "conto_188_s4_4": (conto_188_s4_4, "Unha soa cousa"),
+    "conto_188_s4_5": (conto_188_s4_5, "Tres"),
+    "conto_188_s4_6": (conto_188_s4_6, "Baldosas"),
+    "conto_188_s4_7": (conto_188_s4_7, "O pai"),
+    "conto_188_s4_8": (conto_188_s4_8, "Dous tons"),
+    "conto_189_s1_1": (conto_189_s1_1, "Xa está"),
+    "conto_189_s1_2": (conto_189_s1_2, "Unha cuncha"),
+    "conto_189_s1_3": (conto_189_s1_3, "De pé"),
+    "conto_189_s1_4": (conto_189_s1_4, "De xeonllos"),
+    "conto_189_s1_5": (conto_189_s1_5, "A lupa"),
+    "conto_189_s1_6": (conto_189_s1_6, "Todos agachados"),
+    "conto_189_s1_7": (conto_189_s1_7, "Pesar"),
+    "conto_189_s1_8": (conto_189_s1_8, "Debaixo do sofá"),
+    "conto_190_s2_1": (conto_190_s2_1, "Quero mergullarme"),
+    "conto_190_s2_2": (conto_190_s2_2, "A cámara"),
+    "conto_190_s2_3": (conto_190_s2_3, "Mirar ben"),
+    "conto_190_s2_4": (conto_190_s2_4, "Patas"),
+    "conto_190_s2_5": (conto_190_s2_5, "O mapa"),
+    "conto_190_s2_6": (conto_190_s2_6, "Só fotos"),
+    "conto_190_s2_7": (conto_190_s2_7, "O monstro"),
+    "conto_190_s2_8": (conto_190_s2_8, "A cea"),
 }
