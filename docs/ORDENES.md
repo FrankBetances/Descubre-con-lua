@@ -1206,7 +1206,7 @@ Fuente: docs/PLAN_CUENTOS_FICHAS.md (las fichas de las cinco edades y los 43 cue
 Dónde se ve: Inicio, En casa, un niño de cada edad, Hoy, el cuento de la semana; y los cuentos sueltos, en la biblioteca, el banco y las unidades del mes.
 - [ ] Los 40 cuentos de la semana de 0 a 2 años están rehechos en gallego y castellano, con su dibujo por página, y pasan tools/check_contos_refeitos.py · evidencia:
 - [ ] Los 40 cuentos de la semana de 2 a 3 años, igual · evidencia:
-- [ ] Los 40 cuentos de la semana de 3 a 4 años, igual · evidencia:
+- [x] Los 40 cuentos de la semana de 3 a 4 años, igual · evidencia: assets/content/cuentos/historias_progresivas.json, conto_081_s1 a conto_120_s4; tools/check_contos_refeitos.py en verde; test/features/cuentos/; leídos en las dos lenguas y pasados por un corrector de gallego y otro de castellano; docs/capturas/contos-3a4-es-01.webp a docs/capturas/contos-3a4-gl-10.webp
 - [ ] Los 40 cuentos de la semana de 4 a 5 años, igual · evidencia:
 - [ ] Los 40 cuentos de la semana de 5 a 6 años, igual · evidencia:
 - [ ] Los 43 cuentos sueltos que no se siguen o no enseñan nada están rehechos, sin escenas que un niño pueda imitar con riesgo · evidencia:
@@ -1223,8 +1223,8 @@ Fuente: docs/PLAN_CUENTOS_FICHAS.md (De 3 a 4 años) y, como modelo, conto_097_s
 
 Dónde se ve: Inicio, En casa, un niño de 3 a 4 años, Hoy, el cuento de la semana.
 - [x] Los cinco primeros cuentos están en la rama claude/sharp-goldberg-rqb2qb, con la tanda completa de tests pasada antes · evidencia: assets/content/cuentos/historias_progresivas.json (conto_017_s1, conto_057_s1, conto_097_s1, conto_137_s1 y conto_177_s1); flutter test --exclude-tags capturas, pasado en una copia sin grabaciones y repetidos con ellas los ficheros que las necesitan, sin fallos; tools/check_contos_refeitos.py y tools/generadores_al_dia.sh en verde
-- [ ] Los 40 cuentos de la semana de 3 a 4 años están rehechos en gallego y castellano, con sus misiones y sus preguntas, y pasan tools/check_contos_refeitos.py · evidencia:
-- [ ] Cada página de esos 40 cuentos tiene su dibujo propio, mirado uno a uno · evidencia:
+- [x] Los 40 cuentos de la semana de 3 a 4 años están rehechos en gallego y castellano, con sus misiones y sus preguntas, y pasan tools/check_contos_refeitos.py · evidencia: assets/content/cuentos/historias_progresivas.json, conto_081_s1 a conto_120_s4; tools/check_contos_refeitos.py en verde; test/features/cuentos/; leídos en las dos lenguas y pasados por un corrector de gallego y otro de castellano; docs/capturas/contos-3a4-es-01.webp a docs/capturas/contos-3a4-gl-10.webp
+- [x] Cada página de esos 40 cuentos tiene su dibujo propio, mirado uno a uno · evidencia: tools/draw_contos_refeitos.py, 240 láminas para 240 páginas, tools/check_laminas.py en verde, y docs/capturas/contos-3a4-es-01.webp a docs/capturas/contos-3a4-gl-10.webp, hechas en la app
 - [ ] Frank ve capturas de la app de los 40 cuentos · evidencia:
 
 ## O-20270101-2 · El sí de Frank al plan de los cuentos, del nivel y de la repetición
