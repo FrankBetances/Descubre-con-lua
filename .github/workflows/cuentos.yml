@@ -1,0 +1,97 @@
+name: Cuentos
+
+# Pinta los dibujos de los cuentos, deja una hoja por cuento en
+# docs/capturas/hojas y pone en la app los grupos completos, con sus capturas.
+# Así nadie instala ni corre nada en el ordenador de Frank. Lo que hace y en
+# qué orden: tools/encargo_cuentos/LEEME.txt. No compila ninguna app.
+
+on:
+  push:
+    branches:
+      - claude/**
+    paths:
+      - 'tools/debuxos_*.py'
+      - 'tools/contos_figuras.py'
+      - 'tools/draw_contos_refeitos.py'
+      - 'tools/laminas_pixel/contos_refeitos.py'
+      - 'tools/encargo_cuentos/**'
+      - '.github/workflows/cuentos.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: cuentos-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  hojas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        timeout-minutes: 15
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar lo que usan los guiones
+        timeout-minutes: 5
+        run: pip install numpy Pillow pyyaml av
+
+      - name: Dibujos, hojas y cuentos completos
+        id: monta
+        timeout-minutes: 20
+        run: python3 tools/encargo_cuentos/montar.py
+
+      - name: Set up Flutter
+        if: steps.monta.outputs.contos != ''
+        timeout-minutes: 10
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.47.9'
+          channel: 'stable'
+          cache: true
+
+      - name: Capturas de la app de los cuentos que entran
+        if: steps.monta.outputs.contos != ''
+        timeout-minutes: 30
+        env:
+          CONTOS: ${{ steps.monta.outputs.contos }}
+        run: |
+          set -euo pipefail
+          export SAIDA="$RUNNER_TEMP/tiras"; mkdir -p "$SAIDA"
+          flutter pub get
+          for l in gl es; do LINGUA=$l flutter test --tags capturas test/capturas_contos_test.dart; done
+          python3 tools/encargo_cuentos/tiras.py "$SAIDA"
+
+      - name: Guardar en la rama
+        timeout-minutes: 10
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/brand assets/content voice-corpus.json docs/capturas tools test lib
+          if git diff --cached --quiet; then echo 'Nada nuevo'; exit 0; fi
+          git commit -m 'chore(cuentos): dibujos, hojas y cuentos al día'
+          for i in 1 2 3; do
+            git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep 10
+          done
+          exit 1
+
+      # El commit de arriba no despierta a nadie (política de GitHub): las
+      # voces de los cuentos que entran se piden aquí.
+      - name: Pedir las voces
+        if: steps.monta.outputs.entran == 'si'
+        timeout-minutes: 5
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run voice-assets.yml --ref "$GITHUB_REF_NAME"

@@ -48,7 +48,8 @@ jobs:
     timeout-minutes: 360
     # The commit this workflow pushes also touches the corpus: without this it
     # would trigger itself.
-    if: github.actor != 'github-actions[bot]'
+    # Salvo que lo pida a propósito cuentos.yml, al poner cuentos en la app.
+    if: github.actor != 'github-actions[bot]' || github.event_name == 'workflow_dispatch'
     steps:
       - name: Checkout
         uses: actions/checkout@v4

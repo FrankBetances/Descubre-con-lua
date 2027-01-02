@@ -1,0 +1,4241 @@
+{
+ "2_3.06": {
+  "id": "microcuento.curso_2_3.06",
+  "titulo": {
+   "gl": "O osiño polar quere voar",
+   "es": "El osito polar quiere volar"
+  },
+  "esperaSegundos": 5,
+  "laminas": [
+   {
+    "lamina": "microcuento_2_3_06_1",
+    "encargo": "Paisaje helado muy simple: suelo blanco y mar azul oscuro al fondo. Un osito polar BLANCO con bufanda ROJA (el mismo de las láminas 2 y 3), sentado, mira hacia arriba. En el cielo, dos gaviotas BLANCAS Y GRISES vuelan con las alas abiertas. Lúa, con abrigo MORADO, a su lado, extiende los brazos como alas.",
+    "trama": {
+     "gl": "No país do xeo, un osiño polar cunha bufanda vermella mira as gaivotas. Que ben voan! El tamén quere voar. Lúa abre os brazos coma ás e o osiño fíxase moito: vai probar.",
+     "es": "En el país del hielo, un osito polar con una bufanda roja mira a las gaviotas. ¡Qué bien vuelan! Él también quiere volar. Lúa abre los brazos como alas y el osito se fija mucho: va a probar."
+    },
+    "lua": {
+     "onomatopeia": "Kiaaa, kiaaa!",
+     "ref": "frase.lua.2_3.06.1"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where are the birds? Touch a bird in the sky!",
+      "axuda": {
+       "gl": "Sinala unha gaivota no ceo e agarda.",
+       "es": "Señala una gaviota en el cielo y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you fly like a bird? Flap your wings!",
+      "axuda": {
+       "gl": "Abre os brazos e móveos arriba e abaixo, amodo.",
+       "es": "Abre los brazos y muévelos arriba y abajo, despacio."
+      }
+     },
+     "achegar": {
+      "en": "Do you see seagulls at the beach?",
+      "axuda": {
+       "gl": "Fai cunha man unha gaivota que voa e agarda un xesto ou un si.",
+       "es": "Haz con una mano una gaviota que vuela y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa flies like a bird. Flap, flap!",
+      "axuda": {
+       "gl": "Move ti os brazos coma ás, sen dicir máis.",
+       "es": "Mueve tú los brazos como alas, sin decir más."
+      }
+     },
+     "sinala": {
+      "en": "Yes! A bird! A big white bird!",
+      "axuda": {
+       "gl": "Asente e fai voar o teu dedo polo ceo da lámina.",
+       "es": "Asiente y haz volar tu dedo por el cielo de la lámina."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Gaivota!",
+       "es": "¡Gaviota!"
+      },
+      "acolle": {
+       "gl": "Si, unha gaivota coma as da vila!",
+       "es": "¡Sí, una gaviota como las de la villa!"
+      },
+      "en": "A bird! The bird flies!"
+     },
+     "unhaPalabra": {
+      "di": "Bird!",
+      "en": "Yes, a bird in the sky!"
+     },
+     "formaTorcida": {
+      "di": "Bird flyed!",
+      "en": "Yes, the bird flew! Flap, flap!"
+     }
+    },
+    "casa": {
+     "tipo": "peer",
+     "en": "Where are the birds?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Se as sinala, dille: «Yes, the birds! Fly like a bird!».",
+      "es": "Pregunta y espera. Si las señala, dile: «Yes, the birds! Fly like a bird!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_2_3_06_2",
+    "encargo": "El osito polar BLANCO con bufanda ROJA cae sentado sobre la nieve con los brazos abiertos; alrededor, una nube de nieve que salta. Lúa, con abrigo MORADO, se ríe con las manos en la boca. Las dos gaviotas BLANCAS Y GRISES miran desde una roca.",
+    "trama": {
+     "gl": "O osiño bate os brazos, corre, dá un salto… e pum! Cae sentado na neve. Pesa moito! Bate os pés no chan, pum, pum, e ri. Entón as gaivotas convídano á súa festa.",
+     "es": "El osito bate los brazos, corre, da un salto… y ¡pum! Se cae sentado en la nieve. ¡Pesa mucho! Golpea el suelo con los pies, pum, pum, y se ríe. Entonces las gaviotas lo invitan a su fiesta."
+    },
+    "lua": {
+     "onomatopeia": "Pum, pum!",
+     "ref": "frase.lua.2_3.06.2"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the polar bear? Touch the bear in the snow!",
+      "axuda": {
+       "gl": "Sinala o osiño sentado na neve e agarda.",
+       "es": "Señala el osito sentado en la nieve y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you stomp like a big heavy bear? Stomp, stomp!",
+      "axuda": {
+       "gl": "Pisa forte e amodo, cos brazos pesados.",
+       "es": "Pisa fuerte y despacio, con los brazos pesados."
+      }
+     },
+     "achegar": {
+      "en": "Do you have a teddy bear at home?",
+      "axuda": {
+       "gl": "Fai coma se abrazases un osiño de peluche e agarda.",
+       "es": "Haz como si abrazaras un osito de peluche y espera."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa stomps like a bear. Stomp!",
+      "axuda": {
+       "gl": "Pisa ti forte no chan, amodo, sen dicir máis.",
+       "es": "Pisa tú fuerte en el suelo, despacio, sin decir más."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The polar bear! A big heavy bear!",
+      "axuda": {
+       "gl": "Asente e dá ti dúas pisadas fortes.",
+       "es": "Asiente y da tú dos pisotones fuertes."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Caeu!",
+       "es": "¡Se ha caído!"
+      },
+      "acolle": {
+       "gl": "Si, caeu na neve, pum!",
+       "es": "¡Sí, se ha caído en la nieve, pum!"
+      },
+      "en": "Oh! A big heavy bear in the snow!"
+     },
+     "unhaPalabra": {
+      "di": "Bear!",
+      "en": "Yes, a big polar bear!"
+     },
+     "formaTorcida": {
+      "di": "Bear fall downed!",
+      "en": "Yes, the bear fell down! Pum!"
+     }
+    },
+    "casa": {
+     "tipo": "peer",
+     "en": "Where is the polar bear?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Se o sinala, dille: «Yes, the polar bear! Big heavy bear!».",
+      "es": "Pregunta y espera. Si lo señala, dile: «Yes, the polar bear! Big heavy bear!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_2_3_06_3",
+    "encargo": "Fiesta de Carnaval sobre el hielo: guirnaldas de colores muy simples arriba, inclinadas por la brisa (líneas blancas). El osito polar BLANCO con bufanda ROJA y alas de papel AZULES atadas a los brazos está completamente quieto y muy satisfecho. Las dos gaviotas BLANCAS Y GRISES, torcidas y con las patas en el aire, se van de lado empujadas por la brisa. Lúa, con abrigo MORADO y antifaz, lo señala riéndose.",
+    "trama": {
+     "gl": "Na festa do Entroido, o osiño leva unhas ás de papel azuis. Para a música: todos quietos! Pero chega a brisa e as gaivotas, que pesan pouco, vanse de lado. O osiño nin se menea. Gaña el!",
+     "es": "En la fiesta de Carnaval, el osito lleva unas alas de papel azules. Para la música: ¡todos quietos! Pero llega la brisa y las gaviotas, que pesan poco, se van de lado. El osito ni se menea. ¡Gana él!"
+    },
+    "lua": {
+     "onomatopeia": "Tachán!",
+     "ref": "frase.lua.2_3.06.3"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where are the bear's wings? Touch the blue wings!",
+      "axuda": {
+       "gl": "Sinala as ás azuis do osiño e agarda.",
+       "es": "Señala las alas azules del osito y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you flap your wings and freeze? Flap, flap… freeze!",
+      "axuda": {
+       "gl": "Bate os brazos e para de súpeto, coma unha estatua.",
+       "es": "Bate los brazos y para de golpe, como una estatua."
+      }
+     },
+     "achegar": {
+      "en": "Do you dress up for Carnival?",
+      "axuda": {
+       "gl": "Pon as mans diante dos ollos coma unha máscara e agarda un xesto ou un si.",
+       "es": "Ponte las manos delante de los ojos como un antifaz y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa freezes. Carnival freeze!",
+      "axuda": {
+       "gl": "Para ti nunha postura divertida, sen dicir máis.",
+       "es": "Para tú en una postura divertida, sin decir más."
+      }
+     },
+     "sinala": {
+      "en": "Yes! Blue wings! The polar bear has wings!",
+      "axuda": {
+       "gl": "Asente e bate os brazos un pouquiño.",
+       "es": "Asiente y bate los brazos un poquito."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Estatua!",
+       "es": "¡Estatua!"
+      },
+      "acolle": {
+       "gl": "Si, quietos coma estatuas!",
+       "es": "¡Sí, quietos como estatuas!"
+      },
+      "en": "Freeze! Carnival freeze!"
+     },
+     "unhaPalabra": {
+      "di": "Wings!",
+      "en": "Yes, blue wings! Flap wings!"
+     },
+     "formaTorcida": {
+      "di": "Bear flap wing!",
+      "en": "Yes, the bear flaps his wings!"
+     }
+    },
+    "casa": {
+     "tipo": "peer",
+     "en": "Can you flap your wings like the polar bear?",
+     "axuda": {
+      "gl": "Bate ti os brazos primeiro e agarda. Se o fai, dille: «Flap, flap! Carnival freeze!».",
+      "es": "Bate tú los brazos primero y espera. Si lo hace, dile: «Flap, flap! Carnival freeze!»."
+     }
+    }
+   }
+  ],
+  "ensina": {
+   "gl": "Pesar moito non serve para voar, pero si para quedar quieto.",
+   "es": "Pesar mucho no sirve para volar, pero sí para quedarse quieto."
+  }
+ },
+ "2_3.10": {
+  "id": "microcuento.curso_2_3.10",
+  "titulo": {
+   "gl": "Lúa e o peixiño azul",
+   "es": "Lúa y el pececito azul"
+  },
+  "esperaSegundos": 5,
+  "laminas": [
+   {
+    "lamina": "microcuento_2_3_10_1",
+    "encargo": "Fondo de mar azul liso, sin adornos. Lúa con gafas de buceo flota tranquila en el centro. Abajo a la derecha, entre dos piedras grises, asoma la cola de un pez AZUL CLARO con contorno oscuro (el mismo pez de las láminas 2 y 3). Nada más en la escena.",
+    "trama": {
+     "gl": "Lúa pon as gafas de mergullo e baixa ao fondo do mar. A auga está tranquila, moi tranquila. De súpeto, entre dúas pedras, asoma unha cola azul. Lúa queda moi quieta para ver quen é.",
+     "es": "Lúa se pone las gafas de buceo y baja al fondo del mar. El agua está tranquila, muy tranquila. De repente, entre dos piedras, asoma una cola azul. Lúa se queda muy quieta para ver quién es."
+    },
+    "lua": {
+     "onomatopeia": "Shhh, shhh…",
+     "ref": "frase.lua.2_3.10.1"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the sea? Touch the blue sea!",
+      "axuda": {
+       "gl": "Pasa o dedo pola auga da lámina e agarda.",
+       "es": "Pasa el dedo por el agua de la lámina y espera."
+      }
+     },
+     "imitar": {
+      "en": "Calm sea… Move your hands slowly. Shhh!",
+      "axuda": {
+       "gl": "Move as mans planas, amodo, por riba das pernas.",
+       "es": "Mueve las manos planas, despacio, sobre las piernas."
+      }
+     },
+     "achegar": {
+      "en": "Do you like the water in your bath?",
+      "axuda": {
+       "gl": "Fai coma se te lavases os brazos e agarda o que saia: un xesto, un si, unha palabra.",
+       "es": "Haz como si te lavaras los brazos y espera lo que salga: un gesto, un sí, una palabra."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa touches the sea. Calm sea!",
+      "axuda": {
+       "gl": "Colle a súa man con suavidade e pasade xuntos o dedo pola auga.",
+       "es": "Coge su mano con suavidad y pasad juntos el dedo por el agua."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The sea! The calm blue sea!",
+      "axuda": {
+       "gl": "Asente e sinala ti tamén o mesmo sitio.",
+       "es": "Asiente y señala tú también el mismo sitio."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Auga!",
+       "es": "¡Agua!"
+      },
+      "acolle": {
+       "gl": "Si, a auga do mar!",
+       "es": "¡Sí, el agua del mar!"
+      },
+      "en": "Blue water! A calm sea!"
+     },
+     "unhaPalabra": {
+      "di": "Sea!",
+      "en": "Yes, the calm sea!"
+     },
+     "formaTorcida": {
+      "di": "Sea calm!",
+      "en": "Yes, a calm sea!"
+     }
+    },
+    "casa": {
+     "tipo": "peer",
+     "en": "Where is the sea?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Responda como responda, devólvelle a frase enteira: «Yes, the calm sea!».",
+      "es": "Pregunta y espera. Responda como responda, devuélvele la frase entera: «Yes, the calm sea!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_2_3_10_2",
+    "encargo": "Primer plano del mismo pez AZUL CLARO, grande, que roza con el morro los dedos de Lúa. Lúa, con gafas de buceo, está completamente quieta, con las manos abiertas y cara de aguantar la risa. De la boca del pez suben tres burbujas redondas. Fondo azul liso con dos algas verdes.",
+    "trama": {
+     "gl": "Coas mans quietas, Lúa agarda. E sae un peixiño azul! Glu, glu, glu! Nada amodo, achégase e faille cóxegas nos dedos. Lúa ponse tan contenta que quere bater os brazos.",
+     "es": "Con las manos quietas, Lúa espera. ¡Y sale un pececito azul! ¡Glu, glu, glu! Nada despacio, se acerca y le hace cosquillas en los dedos. Lúa se pone tan contenta que quiere batir los brazos."
+    },
+    "lua": {
+     "onomatopeia": "Glu, glu, glu!",
+     "ref": "frase.lua.2_3.10.2"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the little fish? Touch the fish!",
+      "axuda": {
+       "gl": "Sinala a cola do peixe e agarda.",
+       "es": "Señala la cola del pez y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you swim like the little fish? Swim, swim!",
+      "axuda": {
+       "gl": "Xunta as mans e móveas en zigzag diante do peito.",
+       "es": "Junta las manos y muévelas en zigzag delante del pecho."
+      }
+     },
+     "achegar": {
+      "en": "Can you swim like the little blue fish?",
+      "axuda": {
+       "gl": "Fai coma se chapuzases na auga do baño e agarda.",
+       "es": "Haz como si chapotearas en el agua del baño y espera."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa swims like the fish. Swim, swim!",
+      "axuda": {
+       "gl": "Fai ti o zigzag coas mans, amodo, sen dicir máis.",
+       "es": "Haz tú el zigzag con las manos, despacio, sin decir más."
+      }
+     },
+     "sinala": {
+      "en": "Yes, the little fish! A little blue fish!",
+      "axuda": {
+       "gl": "Asente e pon o teu dedo ao lado do seu.",
+       "es": "Asiente y pon tu dedo al lado del suyo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Peixe!",
+       "es": "¡Pez!"
+      },
+      "acolle": {
+       "gl": "Si, un peixe pequeniño!",
+       "es": "¡Sí, un pez pequeñito!"
+      },
+      "en": "A little fish! Swimming under the sea!"
+     },
+     "unhaPalabra": {
+      "di": "Fish!",
+      "en": "Yes, a little blue fish!"
+     },
+     "formaTorcida": {
+      "di": "Pish!",
+      "en": "Yes, a fish! A little fish!"
+     }
+    },
+    "casa": {
+     "tipo": "peer",
+     "en": "Where is the little fish?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Se o sinala, dille: «Yes, the little fish!».",
+      "es": "Pregunta y espera. Si lo señala, dile: «Yes, the little fish!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_2_3_10_3",
+    "encargo": "Arriba quedan olas grandes de azul más oscuro con espuma blanca; abajo el agua ya está en calma. El mismo pez AZUL CLARO asoma detrás de un alga verde con un mechón de alga en la cabeza como una peluca, y saluda con la cola. Lúa, con gafas de buceo, sonríe con una mano quieta y abierta en señal de adiós.",
+    "trama": {
+     "gl": "Lúa bate os brazos: ondas xigantes! O peixiño foxe detrás dunha alga. Lúa para as mans e a auga acouga. El volve asomar, cunha alga na cabeza coma unha perruca! Adeus coa man, adeus coa cola.",
+     "es": "Lúa bate los brazos: ¡olas gigantes! El pececito huye detrás de un alga. Lúa para las manos y el agua se calma. Él vuelve a asomar, ¡con un alga en la cabeza como una peluca! Adiós con la mano, adiós con la cola."
+    },
+    "lua": {
+     "onomatopeia": "Splash, splash!",
+     "ref": "frase.lua.2_3.10.3"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where are the giant waves? Touch the waves!",
+      "axuda": {
+       "gl": "Pasa a man polas ondas grandes da lámina.",
+       "es": "Pasa la mano por las olas grandes de la lámina."
+      }
+     },
+     "imitar": {
+      "en": "Giant waves! Move your arms like the waves. Splash!",
+      "axuda": {
+       "gl": "Bate os brazos enteiros desde os ombreiros, grande e amodo.",
+       "es": "Bate los brazos enteros desde los hombros, grande y despacio."
+      }
+     },
+     "achegar": {
+      "en": "Who do you wave goodbye to at home?",
+      "axuda": {
+       "gl": "Despídete ti coa man. Se nomea a alguén, devólvello en inglés: «You wave goodbye to grandma!».",
+       "es": "Despídete tú con la mano. Si nombra a alguien, devuélveselo en inglés: «You wave goodbye to grandma!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa waves goodbye. Bye-bye, little fish!",
+      "axuda": {
+       "gl": "Despídete ti coa man, amodo, e agarda.",
+       "es": "Despídete tú con la mano, despacio, y espera."
+      }
+     },
+     "sinala": {
+      "en": "Yes! Giant waves! Big, giant waves!",
+      "axuda": {
+       "gl": "Asente e debuxa unha onda grande no aire co teu brazo.",
+       "es": "Asiente y dibuja una ola grande en el aire con tu brazo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Adeus!",
+       "es": "¡Adiós!"
+      },
+      "acolle": {
+       "gl": "Si, adeus, peixiño!",
+       "es": "¡Sí, adiós, pececito!"
+      },
+      "en": "Wave goodbye, little fish!"
+     },
+     "unhaPalabra": {
+      "di": "Bye!",
+      "en": "Bye-bye, little fish!"
+     },
+     "formaTorcida": {
+      "di": "Goodbye fish waves!",
+      "en": "Yes, we wave goodbye to the fish!"
+     }
+    },
+    "casa": {
+     "tipo": "peer",
+     "en": "Can you wave goodbye to the little fish?",
+     "axuda": {
+      "gl": "Despídete ti primeiro coa man e agarda. Se o fai, dille: «Wave goodbye! Bye-bye, little fish!».",
+      "es": "Despídete tú primero con la mano y espera. Si lo hace, dile: «Wave goodbye! Bye-bye, little fish!»."
+     }
+    }
+   }
+  ],
+  "ensina": {
+   "gl": "Se me movo amodo, o peixe achégase; se fago ondas, escóndese.",
+   "es": "Si me muevo despacio, el pez se acerca; si hago olas, se esconde."
+  }
+ },
+ "3_4.02": {
+  "id": "microcuento.curso_3_4.02",
+  "titulo": {
+   "gl": "Lúa e o caracol friorento",
+   "es": "Lúa y el caracol friolero"
+  },
+  "esperaSegundos": 5,
+  "laminas": [
+   {
+    "lamina": "microcuento_3_4_02_1",
+    "encargo": "Parque en otoño con planos limpios: un roble a la izquierda que suelta hojas. Lúa con una gasa de seda NARANJA en la mano, mirando hacia arriba. En el suelo, a la derecha, un caracol pequeño de concha VERDE, encogido. En el centro cae una hoja ROJA, muy grande.",
+    "trama": {
+     "gl": "É outono no parque. Lúa baila coa súa gasa laranxa e as follas caen da árbore. No chan, un caracol pequeniño treme de frío. Lúa quere facerlle un tellado, e mira: unha folla vermella, enorme, está a baixar!",
+     "es": "Es otoño en el parque. Lúa baila con su gasa naranja y las hojas caen del árbol. En el suelo, un caracol pequeñito tiembla de frío. Lúa quiere hacerle un tejado, y mira: ¡una hoja roja, enorme, está bajando!"
+    },
+    "lua": {
+     "onomatopeia": "Swish, swish…",
+     "ref": "frase.lua.3_4.02.1"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the red leaf? Touch the big leaf!",
+      "axuda": {
+       "gl": "Pasa o dedo pola folla vermella e agarda.",
+       "es": "Pasa el dedo por la hoja roja y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you fall down like a leaf? Down, down… fall down!",
+      "axuda": {
+       "gl": "Baixa amodo, abaneando os brazos, ata sentar no chan.",
+       "es": "Baja despacio, balanceando los brazos, hasta sentarte en el suelo."
+      }
+     },
+     "achegar": {
+      "en": "Do you see leaves in your park?",
+      "axuda": {
+       "gl": "Fai co dedo coma se buscases follas no chan e agarda un xesto ou un si.",
+       "es": "Haz con el dedo como si buscaras hojas en el suelo y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, the leaf falls down. Down, down, down!",
+      "axuda": {
+       "gl": "Baixa ti a man amodo, abaneándoa, sen dicir máis.",
+       "es": "Baja tú la mano despacio, balanceándola, sin decir más."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The leaf! A big red leaf!",
+      "axuda": {
+       "gl": "Asente e sinala ti tamén a folla.",
+       "es": "Asiente y señala tú también la hoja."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Folla!",
+       "es": "¡Hoja!"
+      },
+      "acolle": {
+       "gl": "Si, unha folla vermella!",
+       "es": "¡Sí, una hoja roja!"
+      },
+      "en": "A red leaf! The leaf falls down!"
+     },
+     "unhaPalabra": {
+      "di": "Leaf!",
+      "en": "Yes, a big red leaf!"
+     },
+     "formaTorcida": {
+      "di": "Leaf fall downed!",
+      "en": "Yes, the leaf fell down!"
+     }
+    },
+    "casa": {
+     "tipo": "completar",
+     "en": "A leaf! Fall down…?",
+     "axuda": {
+      "gl": "Di «A leaf! Fall down…» baixando a man e agarda. Se completa con «leaf» ou fai o xesto, devólvelle a frase enteira: «A leaf! Fall down, leaf!».",
+      "es": "Di «A leaf! Fall down…» bajando la mano y espera. Si completa con «leaf» o hace el gesto, devuélvele la frase entera: «A leaf! Fall down, leaf!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_3_4_02_2",
+    "encargo": "Líneas blancas de viento de izquierda a derecha. Lúa, con su gasa NARANJA, sopla con los carrillos hinchados hacia la hoja ROJA, que se aleja dando vueltas (flecha en espiral) en sentido contrario a ella. El caracol de concha VERDE mira desde el suelo con los cuernos muy estirados.",
+    "trama": {
+     "gl": "Fiuuu! O vento leva a folla. Lúa corre detrás e sopra, para traela. Pero a folla vaise máis lonxe! Sopra máis forte… e aínda máis lonxe vai. O caracol mira cos corniños moi estirados.",
+     "es": "¡Fiuuu! El viento se lleva la hoja. Lúa corre detrás y sopla, para traerla. ¡Pero la hoja se va más lejos! Sopla más fuerte… y todavía más lejos va. El caracol mira con los cuernos muy estirados."
+    },
+    "lua": {
+     "onomatopeia": "Fiuuu, fiuuu!",
+     "ref": "frase.lua.3_4.02.2"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the leaf now? Touch the leaf in the air!",
+      "axuda": {
+       "gl": "Sinala a folla no aire e agarda.",
+       "es": "Señala la hoja en el aire y espera."
+      }
+     },
+     "imitar": {
+      "en": "My turn… blow, blow! Your turn! And turn around!",
+      "axuda": {
+       "gl": "Toca o teu peito e sopra; despois sinala con cariño o neno ou a nena, agarda, e dade unha volta enteira.",
+       "es": "Tócate el pecho y sopla; luego señala con cariño al niño o a la niña, espera, y dad una vuelta entera."
+      }
+     },
+     "achegar": {
+      "en": "Can you run after the red leaf? Whoosh!",
+      "axuda": {
+       "gl": "Abanea a man diante da túa cara coma se fose o vento e agarda un xesto ou un si.",
+       "es": "Mueve la mano delante de tu cara como si fuera el viento y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa blows. Blow, blow!",
+      "axuda": {
+       "gl": "Sopra ti amodo cara á lámina e agarda.",
+       "es": "Sopla tú despacio hacia la lámina y espera."
+      }
+     },
+     "sinala": {
+      "en": "Yes, the leaf! It turns around and around!",
+      "axuda": {
+       "gl": "Asente e debuxa unha espiral no aire co dedo.",
+       "es": "Asiente y dibuja una espiral en el aire con el dedo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Dá voltas!",
+       "es": "¡Da vueltas!"
+      },
+      "acolle": {
+       "gl": "Si, dá voltas e máis voltas!",
+       "es": "¡Sí, da vueltas y más vueltas!"
+      },
+      "en": "Turn around, leaf! Around and around!"
+     },
+     "unhaPalabra": {
+      "di": "Blow!",
+      "en": "Yes! Blow, blow the leaf!"
+     },
+     "formaTorcida": {
+      "di": "Turn arow!",
+      "en": "Yes, turn around! The leaf turns around!"
+     }
+    },
+    "casa": {
+     "tipo": "queOnde",
+     "en": "Where is the red leaf?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Se sinala arriba, dille: «Yes! The leaf is up in the air! It turns around!».",
+      "es": "Pregunta y espera. Si señala arriba, dile: «Yes! The leaf is up in the air! It turns around!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_3_4_02_3",
+    "encargo": "Lúa, con su gasa NARANJA alrededor del cuello, agachada, se tapa la boca con las dos patas y los carrillos llenos de aire. La hoja ROJA hace de tejado sobre el caracol de concha VERDE, que duerme debajo; encima de la hoja, una bellota. Fondo liso, sin viento.",
+    "trama": {
+     "gl": "Lúa deixa de soprar e queda quieta. A folla baixa, amodo. Ponlla ao caracol de tellado, cunha landra enriba para que non voe. O caracol, quentiño, dorme. Lúa vai suspirar… e tapa a boca a tempo!",
+     "es": "Lúa deja de soplar y se queda quieta. La hoja baja, despacio. Se la pone al caracol de tejado, con una bellota encima para que no vuele. El caracol, calentito, se duerme. Lúa va a suspirar… ¡y se tapa la boca a tiempo!"
+    },
+    "lua": {
+     "onomatopeia": "Mmm… shhh.",
+     "ref": "frase.lua.3_4.02.3"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the little snail? Touch the snail!",
+      "axuda": {
+       "gl": "Sinala o caracol baixo a folla e agarda.",
+       "es": "Señala el caracol bajo la hoja y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you pick up the leaf? Pick it up… slowly!",
+      "axuda": {
+       "gl": "Agáchate, colle unha folla imaxinaria e lévaa ao colo, moi amodo.",
+       "es": "Agáchate, coge una hoja imaginaria y llévala al regazo, muy despacio."
+      }
+     },
+     "achegar": {
+      "en": "Do you have a warm blanket in your bed?",
+      "axuda": {
+       "gl": "Fai coma se te tapases cunha manta e agarda un xesto ou un si.",
+       "es": "Haz como si te taparas con una manta y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa picks up the leaf. Shh… the snail sleeps.",
+      "axuda": {
+       "gl": "Fai ti o xesto de recoller, amodo, e pousa a man enriba da lámina.",
+       "es": "Haz tú el gesto de recoger, despacio, y apoya la mano encima de la lámina."
+      }
+     },
+     "sinala": {
+      "en": "Yes, the snail! The snail sleeps under the leaf!",
+      "axuda": {
+       "gl": "Asente e acariña co dedo a folla da lámina.",
+       "es": "Asiente y acaricia con el dedo la hoja de la lámina."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Está durmindo!",
+       "es": "¡Está durmiendo!"
+      },
+      "acolle": {
+       "gl": "Si, durme baixo a folla.",
+       "es": "Sí, duerme bajo la hoja."
+      },
+      "en": "Yes! The snail sleeps under the red leaf."
+     },
+     "unhaPalabra": {
+      "di": "Snail!",
+      "en": "Yes, a sleepy little snail!"
+     },
+     "formaTorcida": {
+      "di": "Snail sleeped!",
+      "en": "Yes, the snail slept! Shh…"
+     }
+    },
+    "casa": {
+     "tipo": "peer",
+     "en": "Can you pick up a leaf for the snail?",
+     "axuda": {
+      "gl": "Fai ti primeiro o xesto de recoller e agarda. Se o fai, dille baixiño: «Pick it up! The leaf, here.».",
+      "es": "Haz tú primero el gesto de recoger y espera. Si lo hace, dile bajito: «Pick it up! The leaf, here.»."
+     }
+    }
+   }
+  ],
+  "ensina": {
+   "gl": "Se sopro, a folla vaise máis lonxe; para collela hai que deixar de soprar.",
+   "es": "Si soplo, la hoja se va más lejos; para cogerla hay que dejar de soplar."
+  }
+ },
+ "3_4.03": {
+  "id": "microcuento.curso_3_4.03",
+  "titulo": {
+   "gl": "Lúa e a castaña saltarina",
+   "es": "Lúa y la castaña saltarina"
+  },
+  "esperaSegundos": 5,
+  "laminas": [
+   {
+    "lamina": "microcuento_3_4_03_1",
+    "encargo": "Ladera suave de un castañar, en planos limpios. Lúa con bufanda AZUL y un topo pequeño NEGRO con gafas redondas miran un erizo de castaña VERDE abierto en el suelo. Del erizo sale saltando una castaña MARRÓN brillante (líneas de movimiento hacia arriba).",
+    "trama": {
+     "gl": "É tempo de magosto no souto. Lúa e a súa amiga, a toupa, atopan un ourizo aberto. Boing! Sae dun salto unha castaña brillante e vaise ladeira abaixo. Hai que collela!",
+     "es": "Es tiempo de magosto en el castañar. Lúa y su amigo, el topo, encuentran un erizo abierto. ¡Boing! Sale de un salto una castaña brillante y se va cuesta abajo. ¡Hay que cogerla!"
+    },
+    "lua": {
+     "onomatopeia": "Boing, boing!",
+     "ref": "frase.lua.3_4.03.1"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the chestnut? Touch the shiny chestnut!",
+      "axuda": {
+       "gl": "Sinala a castaña no aire e agarda.",
+       "es": "Señala la castaña en el aire y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you jump like the chestnut? Jump, jump!",
+      "axuda": {
+       "gl": "Dá tres saltiños cos dous pés xuntos, sen présa.",
+       "es": "Da tres saltitos con los dos pies juntos, sin prisa."
+      }
+     },
+     "achegar": {
+      "en": "Do you like chestnuts?",
+      "axuda": {
+       "gl": "Fai coma se pelases unha castaña e agarda un xesto ou un si.",
+       "es": "Haz como si pelaras una castaña y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa jumps like the chestnut. Jump, jump!",
+      "axuda": {
+       "gl": "Fai ti os saltiños, amodo, e agarda.",
+       "es": "Haz tú los saltitos, despacio, y espera."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The chestnut! A shiny brown chestnut!",
+      "axuda": {
+       "gl": "Asente e fai a castaña coas mans pechadas.",
+       "es": "Asiente y haz la castaña con las manos cerradas."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Unha castaña!",
+       "es": "¡Una castaña!"
+      },
+      "acolle": {
+       "gl": "Si, unha castaña saltarina!",
+       "es": "¡Sí, una castaña saltarina!"
+      },
+      "en": "A chestnut! The chestnut jumps!"
+     },
+     "unhaPalabra": {
+      "di": "Chestnut!",
+      "en": "Yes, a jumping chestnut!"
+     },
+     "formaTorcida": {
+      "di": "Chessnut jumped up up!",
+      "en": "Yes, the chestnut jumped up!"
+     }
+    },
+    "casa": {
+     "tipo": "queOnde",
+     "en": "What is jumping?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Se fai o xesto da castaña ou a sinala, dille: «Yes, the chestnut! Jump, jump!».",
+      "es": "Pregunta y espera. Si hace el gesto de la castaña o la señala, dile: «Yes, the chestnut! Jump, jump!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_3_4_03_2",
+    "encargo": "La castaña MARRÓN rueda cuesta abajo (líneas curvas detrás) y se para contra una calabaza NARANJA grande y redonda. Lúa, con su bufanda AZUL, rueda por la hierba riéndose; el topo NEGRO con gafas baja corriendo detrás. Fondo liso.",
+    "trama": {
+     "gl": "A castaña rola soa, rola, rola… Lúa e a toupa baixan rolando detrás, pero non a alcanzan. Ata que, poc!, bate contra unha cabaza laranxa enorme e queda parada. Boa freada!",
+     "es": "La castaña rueda sola, rueda, rueda… Lúa y el topo bajan rodando detrás, pero no la alcanzan. Hasta que ¡poc!, choca contra una calabaza naranja enorme y se queda quieta. ¡Buen frenazo!"
+    },
+    "lua": {
+     "onomatopeia": "Poc!",
+     "ref": "frase.lua.3_4.03.2"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the pumpkin? Touch the big orange pumpkin!",
+      "axuda": {
+       "gl": "Pasa a man arredor da cabaza e agarda.",
+       "es": "Pasa la mano alrededor de la calabaza y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you roll like Lúa? Roll, roll, roll!",
+      "axuda": {
+       "gl": "Xira os brazos un arredor do outro diante do peito; se hai sitio, rolade xuntos pola alfombra.",
+       "es": "Gira los brazos uno alrededor del otro delante del pecho; si hay sitio, rodad juntos por la alfombra."
+      }
+     },
+     "achegar": {
+      "en": "Do you have a pumpkin at home?",
+      "axuda": {
+       "gl": "Fai unha cabaza grande cos brazos e agarda un xesto ou un si.",
+       "es": "Haz una calabaza grande con los brazos y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa rolls. Roll, roll… stop!",
+      "axuda": {
+       "gl": "Xira ti os brazos amodo e para de súpeto.",
+       "es": "Gira tú los brazos despacio y para de golpe."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The pumpkin! A big orange pumpkin!",
+      "axuda": {
+       "gl": "Asente e fai a cabaza cos brazos en círculo.",
+       "es": "Asiente y haz la calabaza con los brazos en círculo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Cabaza!",
+       "es": "¡Calabaza!"
+      },
+      "acolle": {
+       "gl": "Si, unha cabaza ben grande!",
+       "es": "¡Sí, una calabaza muy grande!"
+      },
+      "en": "A pumpkin! A big pumpkin!"
+     },
+     "unhaPalabra": {
+      "di": "Pumpkin!",
+      "en": "Yes, a big orange pumpkin!"
+     },
+     "formaTorcida": {
+      "di": "Pumkin!",
+      "en": "Yes, a pumpkin! A big pumpkin!"
+     }
+    },
+    "casa": {
+     "tipo": "completar",
+     "en": "Roll, roll… the…?",
+     "axuda": {
+      "gl": "Di «Roll, roll… the…» xirando os brazos e agarda. Se completa con «pumpkin» ou fai a cabaza cos brazos, celébrao: «Roll, roll… the pumpkin!».",
+      "es": "Di «Roll, roll… the…» girando los brazos y espera. Si completa con «pumpkin» o hace la calabaza con los brazos, celébralo: «Roll, roll… the pumpkin!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_3_4_03_3",
+    "encargo": "La misma ladera. Una abuela topo NEGRA con pañuelo. Un cucurucho de papel volcado y las castañas MARRONES paradas en fila contra la calabaza NARANJA. El topo NEGRO con gafas, patas arriba, también frenado contra la calabaza. Lúa, con bufanda AZUL, ríe. Sin fuego en la escena.",
+    "trama": {
+     "gl": "No magosto, a avoa toupa reparte castañas xa temperadas. Antes, Lúa pon a cabaza máis abaixo, por se acaso. O cucurucho envorca: poc, poc, poc! Non se escapa ningunha. E a toupa, que rola detrás, tampouco: poc!",
+     "es": "En el magosto, la abuela topo reparte castañas ya templadas. Antes, Lúa pone la calabaza más abajo, por si acaso. El cucurucho se vuelca: ¡poc, poc, poc! No se escapa ninguna. Y el topo, que rueda detrás, tampoco: ¡poc!"
+    },
+    "lua": {
+     "onomatopeia": "Ñam, ñam!",
+     "ref": "frase.lua.3_4.03.3"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where are the warm chestnuts? Touch the chestnuts!",
+      "axuda": {
+       "gl": "Sinala o cucurucho e agarda.",
+       "es": "Señala el cucurucho y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you blow on a warm chestnut? Blow, blow… here you are!",
+      "axuda": {
+       "gl": "Sopra nas mans pechadas e despois ofrece a castaña coa man aberta.",
+       "es": "Sopla en las manos cerradas y luego ofrece la castaña con la mano abierta."
+      }
+     },
+     "achegar": {
+      "en": "Do you eat chestnuts with your family?",
+      "axuda": {
+       "gl": "Fai coma se comeses unha castaña e agarda un xesto ou un si.",
+       "es": "Haz como si comieras una castaña y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa gives a chestnut. Here you are!",
+      "axuda": {
+       "gl": "Ofrécelle ti unha castaña imaxinaria coa man aberta e agarda.",
+       "es": "Ofrécele tú una castaña imaginaria con la mano abierta y espera."
+      }
+     },
+     "sinala": {
+      "en": "Yes! Warm chestnuts! Yummy warm chestnuts!",
+      "axuda": {
+       "gl": "Asente e pon as mans nas meixelas.",
+       "es": "Asiente y ponte las manos en las mejillas."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Quentiña!",
+       "es": "¡Calentita!"
+      },
+      "acolle": {
+       "gl": "Si, está quentiña!",
+       "es": "¡Sí, está calentita!"
+      },
+      "en": "Yes, warm! A warm chestnut!"
+     },
+     "unhaPalabra": {
+      "di": "More!",
+      "en": "More, please! More chestnuts, please!"
+     },
+     "formaTorcida": {
+      "di": "More chestnut, pease!",
+      "en": "More chestnuts, please! Here you are!"
+     }
+    },
+    "casa": {
+     "tipo": "peer",
+     "en": "Do you want a warm chestnut?",
+     "axuda": {
+      "gl": "Ofrécelle unha castaña imaxinaria e agarda. Se a colle ou di algo, devólvelle: «Here you are! A warm chestnut!».",
+      "es": "Ofrécele una castaña imaginaria y espera. Si la coge o dice algo, devuélvele: «Here you are! A warm chestnut!»."
+     }
+    }
+   }
+  ],
+  "ensina": {
+   "gl": "Costa abaixo a castaña rola soa, e para se algo a frea.",
+   "es": "Cuesta abajo la castaña rueda sola, y se para si algo la frena."
+  }
+ },
+ "3_4.05": {
+  "id": "microcuento.curso_3_4.05",
+  "titulo": {
+   "gl": "Lúa, o cadeliño e o paraugas",
+   "es": "Lúa, el perrito y el paraguas"
+  },
+  "esperaSegundos": 5,
+  "laminas": [
+   {
+    "lamina": "microcuento_3_4_05_1",
+    "encargo": "Calle sencilla con lluvia en rayas finas. Lúa con chubasquero AMARILLO y la capucha puesta, con un paraguas AZUL cerrado bajo el brazo, mira hacia un banco lejano donde asoma un rabo BLANCO. Cerca, un charco redondo.",
+    "trama": {
+     "gl": "Plic, plic, plic… comeza a chover! Lúa pon o chubasqueiro amarelo e colle o paraugas azul. As pingas soan coma un tambor. Pero que é ese «ai, ai» debaixo dun banco?",
+     "es": "Plic, plic, plic… ¡empieza a llover! Lúa se pone el chubasquero amarillo y coge el paraguas azul. Las gotas suenan como un tambor. Pero ¿qué es ese «ay, ay» debajo de un banco?"
+    },
+    "lua": {
+     "onomatopeia": "Plic, plic, ploc!",
+     "ref": "frase.lua.3_4.05.1"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the rain? Touch the rain!",
+      "axuda": {
+       "gl": "Pasa os dedos polas raias da choiva e agarda.",
+       "es": "Pasa los dedos por las rayas de la lluvia y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you make rain with your fingers? Rain, rain, rain!",
+      "axuda": {
+       "gl": "Move os dedos por riba da cabeza e baixa amodo, coma choiva fina; logo tamborila nas pernas.",
+       "es": "Mueve los dedos por encima de la cabeza y baja despacio, como lluvia fina; luego tamborilea en las piernas."
+      }
+     },
+     "achegar": {
+      "en": "Do you have a raincoat?",
+      "axuda": {
+       "gl": "Fai coma se puxeses a carapucha e agarda un xesto ou un si.",
+       "es": "Haz como si te pusieras la capucha y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa puts on her raincoat. Rain, rain!",
+      "axuda": {
+       "gl": "Pon ti a carapucha imaxinaria e move os dedos coma choiva.",
+       "es": "Ponte tú la capucha imaginaria y mueve los dedos como lluvia."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The rain! Rain, rain, rain!",
+      "axuda": {
+       "gl": "Asente e tamborila cos dedos na lámina.",
+       "es": "Asiente y tamborilea con los dedos en la lámina."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Chove!",
+       "es": "¡Llueve!"
+      },
+      "acolle": {
+       "gl": "Si, chove moito!",
+       "es": "¡Sí, llueve mucho!"
+      },
+      "en": "Yes, it's raining! Rain, rain!"
+     },
+     "unhaPalabra": {
+      "di": "Raincoat!",
+      "en": "Yes, a yellow raincoat!"
+     },
+     "formaTorcida": {
+      "di": "Rain coat yellow!",
+      "en": "Yes, a yellow raincoat!"
+     }
+    },
+    "casa": {
+     "tipo": "peer",
+     "en": "Can you make rain with your fingers?",
+     "axuda": {
+      "gl": "Fai ti primeiro a choiva cos dedos e agarda. Faga o que faga, devólvelle: «Rain! Rain, rain, rain!».",
+      "es": "Haz tú primero la lluvia con los dedos y espera. Haga lo que haga, devuélvele: «Rain! Rain, rain, rain!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_3_4_05_2",
+    "encargo": "Junto a un banco del parque, Lúa, con su chubasquero AMARILLO, y un perrito BLANCO con una oreja NEGRA, muy pegados, mejilla con mejilla, los dos bajo el paraguas AZUL abierto. Llueve alrededor. Entre los dos, ninguna gota.",
+    "trama": {
+     "gl": "É un cadeliño branco, mollado e a tremer. Lúa tápao co paraugas… pero agora móllanselle a ela os bigotes! Xúntanse ben, fociño con fociño, e caben os dous.",
+     "es": "Es un perrito blanco, mojado y temblando. Lúa lo tapa con el paraguas… ¡pero ahora se le mojan a ella los bigotes! Se juntan bien, hocico con hocico, y caben los dos."
+    },
+    "lua": {
+     "onomatopeia": "Flap!",
+     "ref": "frase.lua.3_4.05.2"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the little dog? Touch the dog!",
+      "axuda": {
+       "gl": "Sinala o cadeliño debaixo do banco e agarda.",
+       "es": "Señala al perrito debajo del banco y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you hold an umbrella? Here you go… your turn!",
+      "axuda": {
+       "gl": "Suxeita un paraugas imaxinario, pásallo ao neno ou á nena coa man aberta e agarda.",
+       "es": "Sostén un paraguas imaginario, pásaselo al niño o a la niña con la mano abierta y espera."
+      }
+     },
+     "achegar": {
+      "en": "Do you have an umbrella at home?",
+      "axuda": {
+       "gl": "Fai coma se abrises un paraugas e agarda un xesto ou un si.",
+       "es": "Haz como si abrieras un paraguas y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa opens the umbrella. Here you go, little dog!",
+      "axuda": {
+       "gl": "Fai ti o xesto de abrir o paraugas e inclínao cara á lámina.",
+       "es": "Haz tú el gesto de abrir el paraguas e inclínalo hacia la lámina."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The little dog! A wet little dog!",
+      "axuda": {
+       "gl": "Asente e acariña co dedo o cadeliño.",
+       "es": "Asiente y acaricia con el dedo al perrito."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Está mollado!",
+       "es": "¡Está mojado!"
+      },
+      "acolle": {
+       "gl": "Si, está moi mollado.",
+       "es": "Sí, está muy mojado."
+      },
+      "en": "Yes, the dog is wet! Here, an umbrella!"
+     },
+     "unhaPalabra": {
+      "di": "Umbrella!",
+      "en": "Yes, a big blue umbrella!"
+     },
+     "formaTorcida": {
+      "di": "Umbella!",
+      "en": "Yes, an umbrella! A blue umbrella!"
+     }
+    },
+    "casa": {
+     "tipo": "queOnde",
+     "en": "What does Lúa have?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Se sinala o paraugas ou fai o xesto, dille: «Yes, an umbrella! A blue umbrella!».",
+      "es": "Pregunta y espera. Si señala el paraguas o hace el gesto, dile: «Yes, an umbrella! A blue umbrella!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_3_4_05_3",
+    "encargo": "Lúa con chubasquero AMARILLO y el perrito BLANCO de oreja NEGRA saltan a la vez dentro de un charco grande, sosteniendo el paraguas AZUL abierto sobre sus cabezas. Las salpicaduras suben desde abajo, por debajo del paraguas, y les mojan las caras. Sigue lloviendo un poco.",
+    "trama": {
+     "gl": "Secos os dous, chegan a unha poza enorme. Un, dous… e tres! Saltan: chap, chap, chap! O paraugas tapa por arriba, pero a auga sobe por abaixo. Mollados ata as orellas e mortos de risa!",
+     "es": "Secos los dos, llegan a un charco enorme. Un, dos… ¡y tres! Saltan: ¡chap, chap, chap! El paraguas tapa por arriba, pero el agua sube por abajo. ¡Mojados hasta las orejas y muertos de risa!"
+    },
+    "lua": {
+     "onomatopeia": "Chap, chap, chap!",
+     "ref": "frase.lua.3_4.05.3"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the big puddle? Touch the puddle!",
+      "axuda": {
+       "gl": "Debuxa co dedo a poza da lámina e agarda.",
+       "es": "Dibuja con el dedo el charco de la lámina y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you jump in the puddle? One, two, three… jump!",
+      "axuda": {
+       "gl": "Debuxa unha poza no chan co pé e salta dentro cos dous pés.",
+       "es": "Dibuja un charco en el suelo con el pie y salta dentro con los dos pies."
+      }
+     },
+     "achegar": {
+      "en": "Do you jump in puddles with your friends?",
+      "axuda": {
+       "gl": "Dá un saltiño no sitio e agarda un xesto ou un si.",
+       "es": "Da un saltito en el sitio y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa jumps in the puddle. Jump! Splash!",
+      "axuda": {
+       "gl": "Dá ti un saltiño, sen dicir máis, e agarda.",
+       "es": "Da tú un saltito, sin decir más, y espera."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The puddle! A big, big puddle!",
+      "axuda": {
+       "gl": "Asente e debuxa unha poza grande no aire.",
+       "es": "Asiente y dibuja un charco grande en el aire."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Saltan!",
+       "es": "¡Saltan!"
+      },
+      "acolle": {
+       "gl": "Si, saltan na poza!",
+       "es": "¡Sí, saltan en el charco!"
+      },
+      "en": "Yes! They jump in the puddle!"
+     },
+     "unhaPalabra": {
+      "di": "Jump!",
+      "en": "Yes, jump in the puddle!"
+     },
+     "formaTorcida": {
+      "di": "Jumped puddle!",
+      "en": "Yes, they jumped in the puddle!"
+     }
+    },
+    "casa": {
+     "tipo": "completar",
+     "en": "A puddle! Jump…?",
+     "axuda": {
+      "gl": "Di «A puddle! Jump…» con cara de ir saltar e agarda. Se salta ou di «jump», celébrao: «A puddle! Jump, jump!».",
+      "es": "Di «A puddle! Jump…» con cara de ir a saltar y espera. Si salta o dice «jump», celébralo: «A puddle! Jump, jump!»."
+     }
+    }
+   }
+  ],
+  "ensina": {
+   "gl": "O paraugas tapa a choiva de arriba, pero non a poza de abaixo.",
+   "es": "El paraguas tapa la lluvia de arriba, pero no el charco de abajo."
+  }
+ },
+ "3_4.10": {
+  "id": "microcuento.curso_3_4.10",
+  "titulo": {
+   "gl": "Lúa e a cuncha que non flota",
+   "es": "Lúa y la concha que no flota"
+  },
+  "esperaSegundos": 5,
+  "laminas": [
+   {
+    "lamina": "microcuento_3_4_10_1",
+    "encargo": "Mar tranquilo de un solo azul y una isla pequeña al fondo. Una barca ROJA con Lúa (camiseta de rayas AZULES y BLANCAS) y una nutria MARRÓN de pecho CLARO, las dos con chaleco salvavidas NARANJA, remando sentadas frente a frente. En el regazo de Lúa, una concha BLANCA. Bajo el agua, un pez AMARILLO con rayas NARANJAS.",
+    "trama": {
+     "gl": "Lúa e a lontra reman nunha barca vermella, as dúas co chaleco. Debaixo nada o seu veciño, o peixe amarelo. Lúa leva no colo unha cuncha branca que soa coma o mar, e pensa: «Se a barca flota, ela tamén».",
+     "es": "Lúa y la nutria reman en una barca roja, las dos con chaleco. Debajo nada su vecino, el pez amarillo. Lúa lleva en el regazo una concha blanca que suena como el mar, y piensa: «Si la barca flota, ella también»."
+    },
+    "lua": {
+     "onomatopeia": "Chof, chof!",
+     "ref": "frase.lua.3_4.10.1"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the red boat? Touch the boat!",
+      "axuda": {
+       "gl": "Pasa o dedo pola barca vermella e agarda.",
+       "es": "Pasa el dedo por la barca roja y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you row the boat with me? Row, row, row!",
+      "axuda": {
+       "gl": "Sentade cara a cara, planta con planta, dádevos as mans e remade adiante e atrás.",
+       "es": "Sentaos cara a cara, planta con planta, daos las manos y remad adelante y atrás."
+      }
+     },
+     "achegar": {
+      "en": "Do you like boats?",
+      "axuda": {
+       "gl": "Abanéate amodo coma nunha barca e agarda un xesto ou un si.",
+       "es": "Balancéate despacio como en una barca y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa rows. Row, row, row the boat!",
+      "axuda": {
+       "gl": "Rema ti amodo, sen dicir máis, e agarda.",
+       "es": "Rema tú despacio, sin decir más, y espera."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The boat! A little red boat!",
+      "axuda": {
+       "gl": "Asente e abanéate un pouco, coma na barca.",
+       "es": "Asiente y balancéate un poco, como en la barca."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Barca!",
+       "es": "¡Barca!"
+      },
+      "acolle": {
+       "gl": "Si, unha barca vermella!",
+       "es": "¡Sí, una barca roja!"
+      },
+      "en": "A boat! A red boat! Row, row!"
+     },
+     "unhaPalabra": {
+      "di": "Boat!",
+      "en": "Yes, a little red boat!"
+     },
+     "formaTorcida": {
+      "di": "Row row boating!",
+      "en": "Yes, row, row, row the boat!"
+     }
+    },
+    "casa": {
+     "tipo": "completar",
+     "en": "Row, row! Row the…?",
+     "axuda": {
+      "gl": "Di «Row, row! Row the…» remando e agarda. Se completa con «boat» ou sinala a barca, devólvelle: «Row, row! Row the boat!».",
+      "es": "Di «Row, row! Row the…» remando y espera. Si completa con «boat» o señala la barca, devuélvele: «Row, row! Row the boat!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_3_4_10_2",
+    "encargo": "La barca ROJA entre olas suaves de azul más oscuro. La concha BLANCA se hunde bajo el agua (línea de burbujas). Lúa, con chaleco NARANJA, sentada dentro de la barca, mira con cara de sorpresa; la nutria MARRÓN de pecho CLARO, con chaleco, también mira.",
+    "trama": {
+     "gl": "Entre as ondas, que soben e baixan, Lúa pousa a cuncha para que navegue. Plof! Baixa, baixa, baixa… entre burbulliñas. Non flota! Lúa estira o brazo, pero non chega.",
+     "es": "Entre las olas, que suben y bajan, Lúa posa la concha para que navegue. ¡Plof! Baja, baja, baja… entre burbujitas. ¡No flota! Lúa estira el brazo, pero no llega."
+    },
+    "lua": {
+     "onomatopeia": "Plof!",
+     "ref": "frase.lua.3_4.10.2"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where are the waves? Touch the big waves!",
+      "axuda": {
+       "gl": "Pasa a man polas ondas da lámina e agarda.",
+       "es": "Pasa la mano por las olas de la lámina y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you make waves with your hands? Up… and down!",
+      "axuda": {
+       "gl": "Sube e baixa as mans amodo, coma ondas.",
+       "es": "Sube y baja las manos despacio, como olas."
+      }
+     },
+     "achegar": {
+      "en": "Do you have a shell at home?",
+      "axuda": {
+       "gl": "Fai unha cuncha coas mans e agarda un xesto ou un si.",
+       "es": "Haz una concha con las manos y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, the waves! Up and down, up and down.",
+      "axuda": {
+       "gl": "Move ti as mans coma ondas, sen dicir máis.",
+       "es": "Mueve tú las manos como olas, sin decir más."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The shell! The white shell is in the water!",
+      "axuda": {
+       "gl": "Asente e sinala ti tamén a auga.",
+       "es": "Asiente y señala tú también el agua."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Caeu!",
+       "es": "¡Se ha caído!"
+      },
+      "acolle": {
+       "gl": "Si, a cuncha caeu á auga!",
+       "es": "¡Sí, la concha se ha caído al agua!"
+      },
+      "en": "Yes, the shell fell in the water! Plop!"
+     },
+     "unhaPalabra": {
+      "di": "Shell!",
+      "en": "Yes, the white shell! Splash!"
+     },
+     "formaTorcida": {
+      "di": "Shell falled!",
+      "en": "Yes, the shell fell! It fell in the water!"
+     }
+    },
+    "casa": {
+     "tipo": "queOnde",
+     "en": "Where is the white shell?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Se sinala a auga, dille: «Yes! In the water!».",
+      "es": "Pregunta y espera. Si señala el agua, dile: «Yes! In the water!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_3_4_10_3",
+    "encargo": "Mar en calma. El pez AMARILLO con rayas NARANJAS asoma junto a la barca ROJA. Lúa tiene la concha BLANCA abrochada dentro de su chaleco NARANJA, asomando por arriba como otra pasajera. La nutria MARRÓN de pecho CLARO, con chaleco, se ríe.",
+    "trama": {
+     "gl": "Pero Lúa sabe quen vive alí abaixo. «Peixe amarelo!». E o peixe sobe coa cuncha na boca. Lúa dálle as grazas e abróchaa dentro do chaleco. Agora a cuncha tamén leva salvavidas!",
+     "es": "Pero Lúa sabe quién vive allí abajo. «¡Pez amarillo!». Y el pez sube con la concha en la boca. Lúa le da las gracias y se la abrocha dentro del chaleco. ¡Ahora la concha también lleva salvavidas!"
+    },
+    "lua": {
+     "onomatopeia": "Glu, glu!",
+     "ref": "frase.lua.3_4.10.3"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the yellow fish? Touch the fish!",
+      "axuda": {
+       "gl": "Sinala o peixe amarelo e agarda.",
+       "es": "Señala el pez amarillo y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you listen to the shell? Shhh… thank you, fish!",
+      "axuda": {
+       "gl": "Pon unha cuncha imaxinaria na orella, pecha os ollos e agarda.",
+       "es": "Ponte una concha imaginaria en la oreja, cierra los ojos y espera."
+      }
+     },
+     "achegar": {
+      "en": "Do you go to the beach with your family?",
+      "axuda": {
+       "gl": "Fai coma se camiñases pola area e agarda un xesto ou un si.",
+       "es": "Haz como si caminaras por la arena y espera un gesto o un sí."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa listens to the shell. Shhh…",
+      "axuda": {
+       "gl": "Pon ti a man na orella, coma unha cuncha, e agarda en silencio.",
+       "es": "Ponte tú la mano en la oreja, como una concha, y espera en silencio."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The fish! A yellow fish with the shell!",
+      "axuda": {
+       "gl": "Asente e abre e pecha a boca coma un peixe.",
+       "es": "Asiente y abre y cierra la boca como un pez."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Un peixe!",
+       "es": "¡Un pez!"
+      },
+      "acolle": {
+       "gl": "Si, un peixe amarelo!",
+       "es": "¡Sí, un pez amarillo!"
+      },
+      "en": "A fish! Thank you, little fish! Goodbye!"
+     },
+     "unhaPalabra": {
+      "di": "Fish!",
+      "en": "Yes, a yellow fish! Thank you, fish!"
+     },
+     "formaTorcida": {
+      "di": "Fishes give shell!",
+      "en": "Yes, the fish gives the shell!"
+     }
+    },
+    "casa": {
+     "tipo": "peer",
+     "en": "Can you hold the shell, like Lúa?",
+     "axuda": {
+      "gl": "Fai coma se colleses unha cuncha coas dúas mans e agarda. Se o fai, dille: «Yes! The white shell! Thank you, little fish!».",
+      "es": "Haz como si cogieras una concha con las dos manos y espera. Si lo hace, dile: «Yes! The white shell! Thank you, little fish!»."
+     }
+    }
+   }
+  ],
+  "ensina": {
+   "gl": "A barca flota e a cuncha vaise ao fondo.",
+   "es": "La barca flota y la concha se va al fondo."
+  }
+ },
+ "4_5.02": {
+  "id": "microcuento.curso_4_5.02",
+  "titulo": {
+   "gl": "Quen chega ata o gorro?",
+   "es": "¿Quién llega hasta el gorro?"
+  },
+  "esperaSegundos": 5,
+  "laminas": [
+   {
+    "lamina": "microcuento_4_5_02_1",
+    "encargo": "Bosque de otoño en planos limpios: un roble grande a la derecha y un montón de hojas amarillas abajo. Lúa en el centro, con abrigo azul y un gorro de lana ROJO muy visible. En una rama del roble, una ardilla MARRÓN de cola grande, con los ojos muy abiertos. Las copas de los árboles inclinadas hacia el mismo lado (viento).",
+    "trama": {
+     "gl": "É unha tarde fresca de outono. Lúa pasea co seu gorro vermello, que lle abriga as orellas, e as follas amarelas renxen baixo os pés. Nun carballo, un esquío marrón agocha unha castaña. Entón empeza a soprar o vento.",
+     "es": "Es una tarde fresca de otoño. Lúa pasea con su gorro rojo, que le abriga las orejas, y las hojas amarillas crujen bajo los pies. En un roble, una ardilla marrón esconde una castaña. Entonces empieza a soplar el viento."
+    },
+    "lua": {
+     "onomatopeia": "Crunch, crunch!",
+     "ref": "frase.lua.4_5.02.1"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is Lúa's red hat? Point to the red hat!",
+      "axuda": {
+       "gl": "Sinala ti o gorro e agarda que o busque.",
+       "es": "Señala tú el gorro y espera a que lo busque."
+      }
+     },
+     "imitar": {
+      "en": "Can you be an alert squirrel? Open your eyes wide!",
+      "axuda": {
+       "gl": "Abre moito os ollos e encolle as mans diante do peito.",
+       "es": "Abre mucho los ojos y encoge las manos delante del pecho."
+      }
+     },
+     "achegar": {
+      "en": "Do you wear a hat when it is cold?",
+      "axuda": {
+       "gl": "Toca a túa cabeza coma se puxeses un gorro e agarda.",
+       "es": "Tócate la cabeza como si te pusieras un gorro y espera."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa points to the squirrel. An alert squirrel!",
+      "axuda": {
+       "gl": "Sinala ti o esquío, amodo, e volve agardar.",
+       "es": "Señala tú la ardilla, despacio, y vuelve a esperar."
+      }
+     },
+     "sinala": {
+      "en": "Yes! That is the squirrel! A little brown squirrel!",
+      "axuda": {
+       "gl": "Asente e pon o teu dedo ao lado do seu.",
+       "es": "Asiente y pon tu dedo al lado del suyo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Un esquío!",
+       "es": "¡Una ardilla!"
+      },
+      "acolle": {
+       "gl": "Si, un esquío!",
+       "es": "¡Sí, una ardilla!"
+      },
+      "en": "A squirrel! An alert squirrel in the tree!"
+     },
+     "unhaPalabra": {
+      "di": "Squirrel!",
+      "en": "Yes, an alert squirrel in the tree!"
+     },
+     "formaTorcida": {
+      "di": "Squirrel see me!",
+      "en": "Yes, the squirrel sees you!"
+     }
+    },
+    "casa": {
+     "tipo": "abrir",
+     "en": "What can you see in the forest?",
+     "axuda": {
+      "gl": "Pregunta, agarda e acolle o que diga, na lingua que sexa: «Yes, a squirrel in the tree!».",
+      "es": "Pregunta, espera y acoge lo que diga, en la lengua que sea: «Yes, a squirrel in the tree!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_4_5_02_2",
+    "encargo": "Líneas blancas de viento cruzan el cielo. El gorro ROJO está enganchado en una rama alta, medio escondido detrás del tronco del roble. Lúa, sin gorro, salta con una ramita en la pata y no llega. La ardilla MARRÓN mira desde el otro lado.",
+    "trama": {
+     "gl": "Fiuuu! O vento quítalle o gorro a Lúa e engánchao nunha póla, detrás do tronco. Lúa salta: non chega. Proba cunha poliña: tampouco. E as orellas, cada vez máis frías.",
+     "es": "¡Fiuuu! El viento le quita el gorro a Lúa y lo engancha en una rama, detrás del tronco. Lúa salta: no llega. Prueba con una ramita: tampoco. Y las orejas, cada vez más frías."
+    },
+    "lua": {
+     "onomatopeia": "Whoosh, whoosh!",
+     "ref": "frase.lua.4_5.02.2"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the tree? Touch the big tree!",
+      "axuda": {
+       "gl": "Pasa o dedo polo tronco da lámina e agarda.",
+       "es": "Pasa el dedo por el tronco de la lámina y espera."
+      }
+     },
+     "imitar": {
+      "en": "The wind is strong! Can you blow like the wind? Whoosh!",
+      "axuda": {
+       "gl": "Sopra forte e move os brazos dun lado a outro.",
+       "es": "Sopla fuerte y mueve los brazos de un lado a otro."
+      }
+     },
+     "achegar": {
+      "en": "Have you ever lost a toy? Where was it?",
+      "axuda": {
+       "gl": "Pon cara de buscar algo e agarda: pode contestar cun xesto ou na súa lingua.",
+       "es": "Pon cara de buscar algo y espera: puede contestar con un gesto o en su lengua."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, the hat is hiding. Behind the tree!",
+      "axuda": {
+       "gl": "Esconde a man detrás da lámina e sácaa amodo.",
+       "es": "Esconde la mano detrás de la lámina y sácala despacio."
+      }
+     },
+     "sinala": {
+      "en": "Yes! Behind the tree! The red hat is behind the tree!",
+      "axuda": {
+       "gl": "Asente e sinala ti tamén detrás do tronco.",
+       "es": "Asiente y señala tú también detrás del tronco."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Detrás!",
+       "es": "¡Detrás!"
+      },
+      "acolle": {
+       "gl": "Si, detrás da árbore!",
+       "es": "¡Sí, detrás del árbol!"
+      },
+      "en": "Behind the tree! The hat is behind the tree!"
+     },
+     "unhaPalabra": {
+      "di": "Hat!",
+      "en": "Yes, the red hat is behind the tree!"
+     },
+     "formaTorcida": {
+      "di": "Hat is behind of tree!",
+      "en": "Yes, the hat is behind the tree!"
+     }
+    },
+    "casa": {
+     "tipo": "recordar",
+     "en": "Where did the hat go?",
+     "axuda": {
+      "gl": "Se non se lembra, sinala a árbore e agarda: «Behind the tree!».",
+      "es": "Si no se acuerda, señala el árbol y espera: «Behind the tree!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_4_5_02_3",
+    "encargo": "Primer plano del tronco del roble. La ardilla MARRÓN trepa con las cuatro patas estiradas y sujeta el gorro ROJO entre los dientes; en la rama, un montón de castañas. Abajo, Lúa con las manos juntas sobre el pecho. Un charco de barro marrón al pie del árbol.",
+    "trama": {
+     "gl": "Lúa pensa e mira arredor: quen pode subir onde ela non chega? O esquío! Pídelle axuda. El rube coas súas patiñas rápidas, de póla en póla, e colle o gorro antes de que o vento o tire á lama.",
+     "es": "Lúa piensa y mira a su alrededor: ¿quién puede subir donde ella no llega? ¡La ardilla! Le pide ayuda. Ella trepa con sus patitas rápidas, de rama en rama, y coge el gorro antes de que el viento lo tire al barro."
+    },
+    "lua": {
+     "onomatopeia": "Hop, hop, hop!",
+     "ref": "frase.lua.4_5.02.3"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the squirrel's tail? Touch the long tail!",
+      "axuda": {
+       "gl": "Sinala a cola do esquío e agarda.",
+       "es": "Señala la cola de la ardilla y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you climb like the squirrel? Climb, climb, and stop!",
+      "axuda": {
+       "gl": "Move brazos e pernas coma se rubises e para de súpeto en «stop».",
+       "es": "Mueve brazos y piernas como si treparas y para de golpe en «stop»."
+      }
+     },
+     "achegar": {
+      "en": "Can you climb a tree like the squirrel?",
+      "axuda": {
+       "gl": "Fai co dedo coma se buscases no parque e agarda.",
+       "es": "Haz con el dedo como si buscaras en el parque y espera."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa climbs like the squirrel. Climb, climb!",
+      "axuda": {
+       "gl": "Fai ti o xesto de rubir, amodo, sen dicir máis.",
+       "es": "Haz tú el gesto de trepar, despacio, sin decir más."
+      }
+     },
+     "sinala": {
+      "en": "Yes, the squirrel! It is climbing so fast!",
+      "axuda": {
+       "gl": "Asente e sube o dedo polo tronco coma o esquío.",
+       "es": "Asiente y sube el dedo por el tronco como la ardilla."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Sube!",
+       "es": "¡Sube!"
+      },
+      "acolle": {
+       "gl": "Si, sube moi rápido!",
+       "es": "¡Sí, sube muy rápido!"
+      },
+      "en": "It climbs! The squirrel climbs the tree!"
+     },
+     "unhaPalabra": {
+      "di": "Climb!",
+      "en": "Yes, the squirrel climbs the tree!"
+     },
+     "formaTorcida": {
+      "di": "Squirrel climbed fastly!",
+      "en": "Yes, the squirrel climbed so fast!"
+     }
+    },
+    "casa": {
+     "tipo": "abrir",
+     "en": "What is the squirrel doing?",
+     "axuda": {
+      "gl": "Agarda moito. Diga o que diga, devólvello nunha frase: «The squirrel climbs the tree!».",
+      "es": "Espera mucho. Diga lo que diga, devuélveselo en una frase: «The squirrel climbs the tree!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_4_5_02_4",
+    "encargo": "Bosque de otoño sin viento. Junto a un banco de madera, un hueco en el suelo del que solo sale la cola MARRÓN de la ardilla, cabeza abajo. Lúa, con el gorro ROJO puesto, se acerca sonriendo con la pata estirada.",
+    "trama": {
+     "gl": "Coas orellas quentiñas, Lúa senta co esquío. Pero a castaña del rola e cae nun oco fondo. O esquío mete a cabeza e non chega: só se lle ve a cola! Quen pode? Lúa, coa súa pata longa. Ñam!",
+     "es": "Con las orejas calentitas, Lúa se sienta con la ardilla. Pero su castaña rueda y cae en un hueco hondo. La ardilla mete la cabeza y no llega: ¡solo se le ve la cola! ¿Quién puede? Lúa, con su pata larga. ¡Ñam!"
+    },
+    "lua": {
+     "onomatopeia": "Munch, munch, crunch!",
+     "ref": "frase.lua.4_5.02.4"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "What is the squirrel holding? Touch the chestnut!",
+      "axuda": {
+       "gl": "Sinala a castaña e agarda.",
+       "es": "Señala la castaña y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you eat like the squirrel? Munch, munch, crunch!",
+      "axuda": {
+       "gl": "Leva as mans á boca e move os dentes coma o esquío.",
+       "es": "Llévate las manos a la boca y mueve los dientes como la ardilla."
+      }
+     },
+     "achegar": {
+      "en": "The squirrel helped Lúa. Who helps you at home?",
+      "axuda": {
+       "gl": "Agarda. Se nomea a alguén na súa lingua, acólleo e devólvello: «Your mum helps you!».",
+       "es": "Espera. Si nombra a alguien en su lengua, acógelo y devuélveselo: «Your mum helps you!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa gives the squirrel a chestnut. Thank you!",
+      "axuda": {
+       "gl": "Fai ti o xesto de dar unha castaña coa man aberta.",
+       "es": "Haz tú el gesto de dar una castaña con la mano abierta."
+      }
+     },
+     "sinala": {
+      "en": "Yes, a chestnut! A brown chestnut for the squirrel!",
+      "axuda": {
+       "gl": "Asente e sinala ti tamén a castaña.",
+       "es": "Asiente y señala tú también la castaña."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Castaña!",
+       "es": "¡Castaña!"
+      },
+      "acolle": {
+       "gl": "Si, unha castaña!",
+       "es": "¡Sí, una castaña!"
+      },
+      "en": "A chestnut! The squirrel eats a chestnut!"
+     },
+     "unhaPalabra": {
+      "di": "Chestnut!",
+      "en": "Yes, a yummy brown chestnut!"
+     },
+     "formaTorcida": {
+      "di": "Squirrel eat chestnut!",
+      "en": "Yes, the squirrel eats the chestnut!"
+     }
+    },
+    "casa": {
+     "tipo": "recordar",
+     "en": "What did Lúa give the squirrel?",
+     "axuda": {
+      "gl": "Se non se lembra, fai o xesto da castaña e agarda: «A chestnut!».",
+      "es": "Si no se acuerda, haz el gesto de la castaña y espera: «A chestnut!»."
+     }
+    }
+   }
+  ],
+  "ensina": {
+   "gl": "Se non chego, penso quen pode chegar.",
+   "es": "Si no llego, pienso quién puede llegar."
+  }
+ },
+ "4_5.08": {
+  "id": "microcuento.curso_4_5.08",
+  "titulo": {
+   "gl": "O lobo que rosmaba de fame",
+   "es": "El lobo que gruñía de hambre"
+  },
+  "esperaSegundos": 5,
+  "laminas": [
+   {
+    "lamina": "microcuento_4_5_08_1",
+    "encargo": "Bosque al atardecer, con pocos troncos y luz naranja suave. Una oveja pequeña BLANCA con un lazo AZUL al cuello y Lúa, con una bolsa de tela VERDE al hombro de la que asoma un pan AMARILLO, caminan juntas y se paran a escuchar. Detrás de un árbol, líneas de sonido.",
+    "trama": {
+     "gl": "Lúa e a súa amiga, a ovella pequeniña, van de visita polo bosque, cun pan de millo na bolsa. De súpeto óese: grrr! «É un lobo enfadado», pensan. E seguen con moito tino.",
+     "es": "Lúa y su amiga, la oveja pequeñita, van de visita por el bosque, con un pan de maíz en la bolsa. De repente se oye: ¡grrr! «Es un lobo enfadado», piensan. Y siguen con mucho cuidado."
+    },
+    "lua": {
+     "onomatopeia": "Mee, mee!",
+     "ref": "frase.lua.4_5.08.1"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the little sheep? Touch the sheep!",
+      "axuda": {
+       "gl": "Sinala a ovella e agarda que a atope.",
+       "es": "Señala la oveja y espera a que la encuentre."
+      }
+     },
+     "imitar": {
+      "en": "Can you be a little sheep? Mee, mee!",
+      "axuda": {
+       "gl": "Fai rizos no aire arredor da cabeza e fai mee, mee.",
+       "es": "Haz rizos en el aire alrededor de la cabeza y haz mee, mee."
+      }
+     },
+     "achegar": {
+      "en": "Who walks home with you?",
+      "axuda": {
+       "gl": "Camiña cos dedos pola mesa e agarda. Se nomea a alguén, devólvello en inglés: «Your grandma walks with you!».",
+       "es": "Camina con los dedos por la mesa y espera. Si nombra a alguien, devuélveselo en inglés: «Your grandma walks with you!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa walks to the sheep. Mee, mee!",
+      "axuda": {
+       "gl": "Fai ti os rizos da ovella, amodo, e sinálaa.",
+       "es": "Haz tú los rizos de la oveja, despacio, y señálala."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The little sheep! It has a blue ribbon!",
+      "axuda": {
+       "gl": "Asente e pon o teu dedo ao lado do seu.",
+       "es": "Asiente y pon tu dedo al lado del suyo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Unha ovella!",
+       "es": "¡Una oveja!"
+      },
+      "acolle": {
+       "gl": "Si, unha ovella pequeniña!",
+       "es": "¡Sí, una oveja pequeñita!"
+      },
+      "en": "A sheep! A little white sheep in the forest!"
+     },
+     "unhaPalabra": {
+      "di": "Sheep!",
+      "en": "Yes, a little white sheep!"
+     },
+     "formaTorcida": {
+      "di": "Sheep have ribbon!",
+      "en": "Yes, the sheep has a ribbon!"
+     }
+    },
+    "casa": {
+     "tipo": "abrir",
+     "en": "What do you think the little sheep wants?",
+     "axuda": {
+      "gl": "Agarda e acolle o que diga, na lingua que sexa, e devólvello nunha frase: «She wants to walk with Lúa!».",
+      "es": "Espera y acoge lo que diga, en la lengua que sea, y devuélveselo en una frase: «She wants to walk with Lúa!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_4_5_08_2",
+    "encargo": "Camino del bosque. Debajo de un árbol, un lobo GRIS grande de hocico CLARO duerme enroscado, con los ojos cerrados y tres «z» saliendo de la boca. Por delante pasa de puntillas Lúa, con la bolsa VERDE, un dedo delante de la boca y la otra mano llevando de la pata a la oveja BLANCA del lazo AZUL, que camina dormida, con los ojos cerrados.",
+    "trama": {
+     "es": "En medio del camino ronca un lobo grande y gris. Rrrr… rrrr… Con esa nana, ¡la oveja se duerme de pie! «Si el lobo se despierta, se va a enfadar», piensa Lúa. Y se la lleva de la pata, de puntillas, muy despacio.",
+     "gl": "No medio do camiño ronca un lobo grande e gris. Rrrr… rrrr… Con ese arrolo, a ovella dorme de pé! «Se o lobo esperta, vaise enfadar», pensa Lúa. E lévaa da pata, de puntiñas, moi amodo."
+    },
+    "lua": {
+     "onomatopeia": "Rrrr… rrrr…",
+     "ref": "frase.lua.4_5.08.2"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the sleeping wolf? Touch the wolf!",
+      "axuda": {
+       "gl": "Sinala o lobo, amodo, e agarda.",
+       "es": "Señala el lobo, despacio, y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you tiptoe like Lúa? Shhh… tiptoe, tiptoe!",
+      "axuda": {
+       "gl": "Camiña de puntas no sitio, moi amodo e en silencio.",
+       "es": "Camina de puntillas en el sitio, muy despacio y en silencio."
+      }
+     },
+     "achegar": {
+      "en": "Who sleeps in your house? Who snores?",
+      "axuda": {
+       "gl": "Fai rrrr coa boca e agarda. Acolle o que diga: «Your grandpa snores!».",
+       "es": "Haz rrrr con la boca y espera. Acoge lo que diga: «Your grandpa snores!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa tiptoes. Shhh, the wolf is sleeping.",
+      "axuda": {
+       "gl": "Fai ti pasos de puntas cos dedos pola lámina.",
+       "es": "Haz tú pasos de puntillas con los dedos por la lámina."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The wolf! A big grey wolf, sleeping!",
+      "axuda": {
+       "gl": "Asente e pon un dedo diante da boca: shhh.",
+       "es": "Asiente y pon un dedo delante de la boca: shhh."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Está durmindo!",
+       "es": "¡Está durmiendo!"
+      },
+      "acolle": {
+       "gl": "Si, o lobo está durmindo!",
+       "es": "¡Sí, el lobo está durmiendo!"
+      },
+      "en": "Yes! The wolf is sleeping! Shhh, tiptoe!"
+     },
+     "unhaPalabra": {
+      "di": "Wolf!",
+      "en": "Yes, the wolf is sleeping under the tree!"
+     },
+     "formaTorcida": {
+      "di": "Wolf is sleep!",
+      "en": "Yes, the wolf is sleeping!"
+     }
+    },
+    "casa": {
+     "tipo": "recordar",
+     "en": "Why do Lúa and the sheep tiptoe?",
+     "axuda": {
+      "gl": "Se non se lembra, pon as mans baixo a cara coma quen dorme e agarda: «Because the wolf is sleeping!».",
+      "es": "Si no se acuerda, pon las manos bajo la cara como quien duerme y espera: «Because the wolf is sleeping!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_4_5_08_3",
+    "encargo": "El mismo árbol. El lobo GRIS de hocico CLARO, sentado, con un ojo abierto, se frota la barriga con la pata; de la barriga salen líneas de ruido («grrr»). Bajo la pata de la oveja BLANCA del lazo AZUL, una rama seca partida. Lúa, con la bolsa VERDE, quieta como una estatua; la oveja, a su lado, dormida de pie con los ojos cerrados. El lobo tiene cara de hambre, no de enfado.",
+    "trama": {
+     "es": "¡Crac, una rama seca! El lobo abre un ojo… ¡grrr, grrr! Lúa se queda quieta como una piedra; la oveja sigue dormida. Pero él no enseña los dientes: se frota la tripa. Aquel grrr no era enfado, ¡era hambre!",
+     "gl": "Crac, unha póla seca! O lobo abre un ollo… grrr, grrr! Lúa queda quieta coma unha pedra; a ovella segue durmida. Pero el non ensina os dentes: frota a barriga. Aquel grrr non era enfado, era fame!"
+    },
+    "lua": {
+     "onomatopeia": "Grrr, grrr!",
+     "ref": "frase.lua.4_5.08.3"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the wolf's tummy? Touch his tummy!",
+      "axuda": {
+       "gl": "Sinala a barriga do lobo e agarda.",
+       "es": "Señala la tripa del lobo y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you be motionless like a stone? One, two, three… not a move!",
+      "axuda": {
+       "gl": "Queda coma unha pedra, sen moverte, e conta ata tres baixiño.",
+       "es": "Quédate como una piedra, sin moverte, y cuenta hasta tres bajito."
+      }
+     },
+     "achegar": {
+      "en": "What do you eat when you are hungry?",
+      "axuda": {
+       "gl": "Frota a barriga en círculos e agarda. Acolle o que diga: «You eat an apple!».",
+       "es": "Frótate la barriga en círculos y espera. Acoge lo que diga: «You eat an apple!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa rubs her tummy. A hungry wolf!",
+      "axuda": {
+       "gl": "Frota ti a barriga amodo e fai grrr baixiño.",
+       "es": "Frótate tú la barriga despacio y haz grrr bajito."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The wolf is awake! He is hungry!",
+      "axuda": {
+       "gl": "Asente e frota a barriga.",
+       "es": "Asiente y frótate la barriga."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Ten fame!",
+       "es": "¡Tiene hambre!"
+      },
+      "acolle": {
+       "gl": "Si, o lobo ten moita fame!",
+       "es": "¡Sí, el lobo tiene mucha hambre!"
+      },
+      "en": "Hungry! The wolf is so hungry!"
+     },
+     "unhaPalabra": {
+      "di": "Hungry!",
+      "en": "Yes, a hungry wolf! Grrr, grrr!"
+     },
+     "formaTorcida": {
+      "di": "Wolf belly is grrr!",
+      "en": "Yes, the wolf's tummy goes grrr!"
+     }
+    },
+    "casa": {
+     "tipo": "recordar",
+     "en": "What did the wolf's tummy do?",
+     "axuda": {
+      "gl": "Se non se lembra, frota a barriga e agarda: «Grrr, grrr! He was hungry!».",
+      "es": "Si no se acuerda, frótate la barriga y espera: «Grrr, grrr! He was hungry!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_4_5_08_4",
+    "encargo": "Bajo el mismo árbol, el lobo GRIS de hocico CLARO duerme hecho un ovillo con la oveja BLANCA del lazo AZUL, dormida sobre su lomo; al lado, migas de pan de maíz AMARILLO. Lúa, de pie, con la bolsa VERDE abierta y más pan dentro, se mira la barriga, de la que salen líneas de ruido, con cara de sorpresa y risa.",
+    "trama": {
+     "es": "Lúa le da pan. ¡Ñam, ñam! El lobo sonríe y se acurruca a dormir con la oveja. Y entonces… ¡grrr, grrr! ¿Otra vez el lobo? No, él duerme. ¡Es la tripa de Lúa! Menos mal que queda pan para la merienda.",
+     "gl": "Lúa dálle pan. Ñam, ñam! O lobo sorrí e enrodélase a durmir coa ovella. E entón… grrr, grrr! Outra vez o lobo? Non, el dorme. É a barriga de Lúa! Menos mal que queda pan para a merenda."
+    },
+    "lua": {
+     "onomatopeia": "Ñam, ñam… zzz…",
+     "ref": "frase.lua.4_5.08.4"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the bread? Touch the yummy bread!",
+      "axuda": {
+       "gl": "Sinala o anaco de broa e agarda.",
+       "es": "Señala el trozo de pan y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you be a calm wolf? Breathe in… breathe out… and sleep.",
+      "axuda": {
+       "gl": "Respira fondo, deixa caer os ombros e pecha os ollos.",
+       "es": "Respira hondo, deja caer los hombros y cierra los ojos."
+      }
+     },
+     "achegar": {
+      "en": "Who do you share your food with?",
+      "axuda": {
+       "gl": "Fai coma se partises un pan e agarda. Acolle o que diga: «You share with your brother!».",
+       "es": "Haz como si partieras un pan y espera. Acoge lo que diga: «You share with your brother!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa gives the bread. Here you are, wolf!",
+      "axuda": {
+       "gl": "Fai ti o xesto de dar algo coa man aberta.",
+       "es": "Haz tú el gesto de dar algo con la mano abierta."
+      }
+     },
+     "sinala": {
+      "en": "Yes! Grrr! Lúa is hungry too!",
+      "axuda": {
+       "gl": "Asente e frota a barriga.",
+       "es": "Asiente y frótate la barriga."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "A barriga de Lúa!",
+       "es": "¡La tripa de Lúa!"
+      },
+      "acolle": {
+       "gl": "Si, Lúa tamén ten fame!",
+       "es": "¡Sí, Lúa también tiene hambre!"
+      },
+      "en": "Oh! Lúa's tummy! Lúa is hungry too!"
+     },
+     "unhaPalabra": {
+      "di": "Calm!",
+      "en": "Yes, a calm wolf, sleeping again!"
+     },
+     "formaTorcida": {
+      "di": "Wolf eat the bread and sleeping!",
+      "en": "Yes, the wolf ate the bread and now he sleeps!"
+     }
+    },
+    "casa": {
+     "tipo": "abrir",
+     "en": "How does the little sheep feel at the end?",
+     "axuda": {
+      "gl": "Agarda moito. Diga o que diga, devólvello nunha frase: «Sleepy! She sleeps next to the wolf!».",
+      "es": "Espera mucho. Diga lo que diga, devuélveselo en una frase: «Sleepy! She sleeps next to the wolf!»."
+     }
+    }
+   }
+  ],
+  "ensina": {
+   "gl": "O lobo non estaba enfadado: era a barriga, que tiña fame.",
+   "es": "El lobo no estaba enfadado: era la tripa, que tenía hambre."
+  }
+ },
+ "5_6.04": {
+  "id": "microcuento.curso_5_6.04",
+  "titulo": {
+   "gl": "Lúa e a luz máis brillante",
+   "es": "Lúa y la luz más brillante"
+  },
+  "esperaSegundos": 5,
+  "laminas": [
+   {
+    "lamina": "microcuento_5_6_04_1",
+    "encargo": "Noche de invierno en azul oscuro, en planos limpios. Lúa sujeta un farol de cristal sin fuego, con una luciérnaga sonriente dentro que da una luz amarilla. A su lado, un ratón GRIS con gorro AZUL la mira con la boca abierta. En el suelo, una cuerda ROJA que se aleja por el camino.",
+    "trama": {
+     "gl": "É a noite máis longa do inverno e escurece moi cedo. Lúa e o rato queren levarlle luz á avoa curuxa. No farol vai o seu amigo, o vagalume: que ben brilla! Unha corda vermella marca o camiño.",
+     "es": "Es la noche más larga del invierno y oscurece muy pronto. Lúa y el ratón quieren llevarle luz a la abuela lechuza. En el farol va su amiga, la luciérnaga: ¡qué bien brilla! Una cuerda roja marca el camino."
+    },
+    "lua": {
+     "onomatopeia": "Flicker, flicker!",
+     "ref": "frase.lua.5_6.04.1"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the firefly? Touch the light!",
+      "axuda": {
+       "gl": "Sinala o vagalume do farol e agarda.",
+       "es": "Señala la luciérnaga del farol y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you be a firefly light? Close your hands… and open! Light!",
+      "axuda": {
+       "gl": "Pecha as mans e ábreas de golpe, coma unha luz que se acende.",
+       "es": "Cierra las manos y ábrelas de golpe, como una luz que se enciende."
+      }
+     },
+     "achegar": {
+      "en": "Do you have a little light in your bedroom at night?",
+      "axuda": {
+       "gl": "Pregunta e agarda. Se di que si, amplíao: «You have a little light! A night light!».",
+       "es": "Pregunta y espera. Si dice que sí, amplíalo: «You have a little light! A night light!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa has a firefly. A little light!",
+      "axuda": {
+       "gl": "Abre ti as mans de golpe e sinala o farol.",
+       "es": "Abre tú las manos de golpe y señala el farol."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The firefly! A little yellow light!",
+      "axuda": {
+       "gl": "Asente e pon o teu dedo ao lado do seu.",
+       "es": "Asiente y pon tu dedo al lado del suyo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Un vagalume!",
+       "es": "¡Una luciérnaga!"
+      },
+      "acolle": {
+       "gl": "Si, un vagalume que brilla!",
+       "es": "¡Sí, una luciérnaga que brilla!"
+      },
+      "en": "A firefly! A firefly in the lantern!"
+     },
+     "unhaPalabra": {
+      "di": "Light!",
+      "en": "Yes, a firefly light!"
+     },
+     "formaTorcida": {
+      "di": "Fire fy!",
+      "en": "Yes, a firefly! A firefly light!"
+     }
+    },
+    "casa": {
+     "tipo": "queOnde",
+     "en": "What is in the lantern?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Se o di na súa lingua, devólvello nunha frase: «A firefly! A little light!».",
+      "es": "Pregunta y espera. Si lo dice en su lengua, devuélveselo en una frase: «A firefly! A little light!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_5_6_04_2",
+    "encargo": "Camino nocturno en azul oscuro, con la cuerda ROJA. El ratón GRIS con gorro AZUL, frenando en seco, sostiene el farol; dentro, la luciérnaga con los ojos en espiral, mareada, con la luz a rayas (parpadeo). Lúa, a su lado, le hace con la pata el gesto de ir despacio.",
+    "trama": {
+     "gl": "O rato corre co farol e a luz pestanexa. «Apágase! Está canso», di. Paran e brilla. Proban outra vez: correndo, pestanexa; amodo e da man, brilla. Non era sono, é que se mareaba!",
+     "es": "El ratón corre con el farol y la luz parpadea. «¡Se apaga! Está cansada», dice. Paran y brilla. Prueban otra vez: corriendo, parpadea; despacio y de la mano, brilla. No era sueño, ¡es que se mareaba!"
+    },
+    "lua": {
+     "onomatopeia": "Tip… tap… tip… tap…",
+     "ref": "frase.lua.5_6.04.2"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the red rope? Touch the rope!",
+      "axuda": {
+       "gl": "Pasa o dedo pola corda vermella e agarda.",
+       "es": "Pasa el dedo por la cuerda roja y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you walk slow like Lúa and the mouse? Slow… slow…",
+      "axuda": {
+       "gl": "Camiña cos dedos pola mesa, moi amodo.",
+       "es": "Camina con los dedos por la mesa, muy despacio."
+      }
+     },
+     "achegar": {
+      "en": "Who do you walk hand in hand with?",
+      "axuda": {
+       "gl": "Dálle a man e agarda. Se nomea a alguén, devólvello: «You walk hand in hand with Dad!».",
+       "es": "Dale la mano y espera. Si nombra a alguien, devuélveselo: «You walk hand in hand with Dad!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa walks slow. Hand in hand!",
+      "axuda": {
+       "gl": "Cóllelle a man con suavidade e camiñade cos dedos, amodo.",
+       "es": "Cógele la mano con suavidad y caminad con los dedos, despacio."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The rope! They walk by the red rope!",
+      "axuda": {
+       "gl": "Asente e segue ti tamén a corda co dedo.",
+       "es": "Asiente y sigue tú también la cuerda con el dedo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Da man!",
+       "es": "¡De la mano!"
+      },
+      "acolle": {
+       "gl": "Si, van da man!",
+       "es": "¡Sí, van de la mano!"
+      },
+      "en": "Hand in hand! Lúa and the mouse walk hand in hand!"
+     },
+     "unhaPalabra": {
+      "di": "Slow!",
+      "en": "Yes, they walk so slow!"
+     },
+     "formaTorcida": {
+      "di": "Walk hand to hand!",
+      "en": "Yes, they walk hand in hand!"
+     }
+    },
+    "casa": {
+     "tipo": "completar",
+     "en": "Slow… walk slow, hand in…?",
+     "axuda": {
+      "gl": "Le a frase de Lúa e para antes da última palabra. Agarda e dálle a man: «…hand! Hand in hand!».",
+      "es": "Lee la frase de Lúa y para antes de la última palabra. Espera y dale la mano: «…hand! Hand in hand!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_5_6_04_3",
+    "encargo": "Un puente pequeño y bajo de madera, con barandilla a los dos lados, sobre un arroyo poco hondo. Lúa y el ratón GRIS con gorro AZUL, de la mano, cruzan despacio; Lúa sostiene el farol con la luciérnaga, que brilla tranquila. Al otro lado, la cuerda ROJA gira a la izquierda hacia una casita lejana con una ventana.",
+    "trama": {
+     "gl": "Chegan a un regato cunha ponte baixiña e con varanda. Crúzana amodo, amodo, e a luz non pestanexa nada. Ao final, a corda xira cara á esquerda… e alá lonxe vese unha fiestra.",
+     "es": "Llegan a un arroyo con un puente bajito y con barandilla. Lo cruzan despacio, despacio, y la luz no parpadea nada. Al final, la cuerda gira hacia la izquierda… y allá lejos se ve una ventana."
+    },
+    "lua": {
+     "onomatopeia": "Creak, creak!",
+     "ref": "frase.lua.5_6.04.3"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the little bridge? Touch the bridge!",
+      "axuda": {
+       "gl": "Pasa o dedo pola ponte, dun lado ao outro, e agarda.",
+       "es": "Pasa el dedo por el puente, de un lado al otro, y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you turn left like Lúa? Turn left… and walk!",
+      "axuda": {
+       "gl": "Ergue a man esquerda e xira cara a ese lado, amodo.",
+       "es": "Levanta la mano izquierda y gira hacia ese lado, despacio."
+      }
+     },
+     "achegar": {
+      "en": "What do you see on your way to school?",
+      "axuda": {
+       "gl": "Agarda. Se o di na súa lingua, devólvello en inglés: «You see the sea!».",
+       "es": "Espera. Si lo dice en su lengua, devuélveselo en inglés: «You see the sea!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, they walk across the bridge. Creak, creak!",
+      "axuda": {
+       "gl": "Fai ti cos dedos o camiño pola ponte, amodo.",
+       "es": "Haz tú con los dedos el camino por el puente, despacio."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The bridge! A little wooden bridge!",
+      "axuda": {
+       "gl": "Asente e cruza ti tamén a ponte co dedo.",
+       "es": "Asiente y cruza tú también el puente con el dedo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "A ponte!",
+       "es": "¡El puente!"
+      },
+      "acolle": {
+       "gl": "Si, cruzan a ponte!",
+       "es": "¡Sí, cruzan el puente!"
+      },
+      "en": "The bridge! They cross the little wooden bridge!"
+     },
+     "unhaPalabra": {
+      "di": "Bridge!",
+      "en": "Yes, across the little bridge!"
+     },
+     "formaTorcida": {
+      "di": "Walk across of the bridge!",
+      "en": "Yes, they walk across the bridge!"
+     }
+    },
+    "casa": {
+     "tipo": "recordar",
+     "en": "What did Lúa and the mouse walk across?",
+     "axuda": {
+      "gl": "Se non se lembra, fai cos dedos o xesto de cruzar unha ponte e agarda: «The bridge! They walked across the bridge!».",
+      "es": "Si no se acuerda, haz con los dedos el gesto de cruzar un puente y espera: «The bridge! They walked across the bridge!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_5_6_04_4",
+    "encargo": "Interior cálido de una casita: la abuela lechuza MARRÓN CLARO con gafas redondas abraza a Lúa. El ratón GRIS con gorro AZUL, quieto sobre un pie como a punto de echar a correr, con la pata cerca del farol. Dentro del farol, en la ventana, la luciérnaga con los brazos cruzados lo mira muy seria y brilla más que las estrellas.",
+    "trama": {
+     "gl": "A avoa curuxa dálles unha aperta. Poñen o farol na fiestra: é a luz máis brillante da noite. O rato, de alegría, quere correr co farol… pero o vagalume mírao moi serio. E o rato queda quieto nun pé!",
+     "es": "La abuela lechuza les da un abrazo. Ponen el farol en la ventana: es la luz más brillante de la noche. El ratón, de alegría, quiere correr con el farol… y la luciérnaga lo mira muy seria. ¡Se queda quieto sobre un pie!"
+    },
+    "lua": {
+     "onomatopeia": "Aww… hug!",
+     "ref": "frase.lua.5_6.04.4"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the brightest light? Touch it!",
+      "axuda": {
+       "gl": "Sinala o farol da fiestra e agarda.",
+       "es": "Señala el farol de la ventana y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you give a big hug like Grandma Owl? Hug, hug!",
+      "axuda": {
+       "gl": "Abre os brazos e abrázate amodo.",
+       "es": "Abre los brazos y abrázate despacio."
+      }
+     },
+     "achegar": {
+      "en": "Who gives you big hugs?",
+      "axuda": {
+       "gl": "Agarda. Se nomea a alguén, devólvello: «Grandma gives you big hugs!».",
+       "es": "Espera. Si nombra a alguien, devuélveselo: «Grandma gives you big hugs!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, the firefly in the window. The brightest light!",
+      "axuda": {
+       "gl": "Sinala a fiestra e abre ti as mans de golpe.",
+       "es": "Señala la ventana y abre tú las manos de golpe."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The window! The brightest light in the forest!",
+      "axuda": {
+       "gl": "Asente e pon o teu dedo ao lado do seu.",
+       "es": "Asiente y pon tu dedo al lado del suyo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Unha aperta!",
+       "es": "¡Un abrazo!"
+      },
+      "acolle": {
+       "gl": "Si, unha aperta moi grande!",
+       "es": "¡Sí, un abrazo muy grande!"
+      },
+      "en": "A hug! A big hug from Grandma Owl!"
+     },
+     "unhaPalabra": {
+      "di": "Hug!",
+      "en": "Yes, a big warm hug!"
+     },
+     "formaTorcida": {
+      "di": "The more bright light!",
+      "en": "Yes, the brightest light!"
+     }
+    },
+    "casa": {
+     "tipo": "achegar",
+     "en": "Who would you like to give a big hug to tonight?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Se nomea a alguén, devólvello: «You give a big hug to Grandpa!».",
+      "es": "Pregunta y espera. Si nombra a alguien, devuélveselo: «You give a big hug to Grandpa!»."
+     }
+    }
+   }
+  ],
+  "ensina": {
+   "gl": "Se corro, a luz pestanexa; se vou amodo, acouga.",
+   "es": "Si corro, la luz parpadea; si voy despacio, se calma."
+  }
+ },
+ "5_6.05": {
+  "id": "microcuento.curso_5_6.05",
+  "titulo": {
+   "gl": "Lúa e a auga dos paxariños",
+   "es": "Lúa y el agua de los pajaritos"
+  },
+  "esperaSegundos": 5,
+  "laminas": [
+   {
+    "lamina": "microcuento_5_6_05_1",
+    "encargo": "Patio en invierno, con el suelo seco y sin hielo. Una fuente pequeña de piedra con el agua congelada (hielo AZUL CLARO). En el borde, tres gorriones MARRONES con bufandas AMARILLAS tiritan. Lúa, al otro extremo de una raya de tiza BLANCA, con un plato AZUL vacío y una jarra de agua al lado.",
+    "trama": {
+     "gl": "Que mañá tan fría de xaneiro! A fonte dos paxariños está xeada e non poden beber. Lúa quere levarlles auga nun prato azul, seguindo a raia de tiza do patio.",
+     "es": "¡Qué mañana tan fría de enero! La fuente de los pajaritos está helada y no pueden beber. Lúa quiere llevarles agua en un plato azul, siguiendo la raya de tiza del patio."
+    },
+    "lua": {
+     "onomatopeia": "Brrr, brrr!",
+     "ref": "frase.lua.5_6.05.1"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the ice? Touch the frozen fountain!",
+      "axuda": {
+       "gl": "Pasa o dedo polo xeo da fonte e agarda.",
+       "es": "Pasa el dedo por el hielo de la fuente y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you shiver like the little birds? Brrr!",
+      "axuda": {
+       "gl": "Encolle os ombreiros e treme un pouquiño.",
+       "es": "Encoge los hombros y tiembla un poquito."
+      }
+     },
+     "achegar": {
+      "en": "Do you see birds near your home?",
+      "axuda": {
+       "gl": "Pregunta e agarda. Se di que si, amplíao: «You see little birds! Tweet, tweet!».",
+       "es": "Pregunta y espera. Si dice que sí, amplíalo: «You see little birds! Tweet, tweet!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, the water is ice. Cold, cold!",
+      "axuda": {
+       "gl": "Frega ti os brazos coma con frío e sinala a fonte.",
+       "es": "Frótate tú los brazos como con frío y señala la fuente."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The fountain! It's frozen and cold!",
+      "axuda": {
+       "gl": "Asente e pon o teu dedo ao lado do seu.",
+       "es": "Asiente y pon tu dedo al lado del suyo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Xeo!",
+       "es": "¡Hielo!"
+      },
+      "acolle": {
+       "gl": "Si, a auga está xeada!",
+       "es": "¡Sí, el agua está helada!"
+      },
+      "en": "Ice! The water is cold ice!"
+     },
+     "unhaPalabra": {
+      "di": "Cold!",
+      "en": "Yes, so cold! Cold water!"
+     },
+     "formaTorcida": {
+      "di": "Birds is cold!",
+      "en": "Yes, the birds are cold!"
+     }
+    },
+    "casa": {
+     "tipo": "abrir",
+     "en": "What can Lúa do for the little birds?",
+     "axuda": {
+      "gl": "Pregunta e agarda moito: aquí todo serve. Acolle a idea e devólvella nunha frase: «Lúa can give them water!».",
+      "es": "Pregunta y espera mucho: aquí vale todo. Acoge la idea y devuélvesela en una frase: «Lúa can give them water!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_5_6_05_2",
+    "encargo": "Lúa corre por la raya de tiza BLANCA con el plato AZUL; el agua salta por los lados y deja charquitos detrás. Al fondo, los tres gorriones MARRONES con bufandas AMARILLAS miran el plato casi vacío desde la fuente helada.",
+    "trama": {
+     "gl": "Lúa enche o prato ata o bordo e bota a correr. Plis, plas! A auga salta por todas partes e o prato chega baleiro. Volve á xerra: desta vez irá con moito coidado.",
+     "es": "Lúa llena el plato hasta el borde y echa a correr. ¡Plis, plas! El agua salta por todas partes y el plato llega vacío. Vuelve a la jarra: esta vez irá con mucho cuidado."
+    },
+    "lua": {
+     "onomatopeia": "Wobble, wobble!",
+     "ref": "frase.lua.5_6.05.2"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the blue plate? Touch the water!",
+      "axuda": {
+       "gl": "Sinala o prato azul e agarda.",
+       "es": "Señala el plato azul y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you walk carefully like Lúa? Slow, slow…",
+      "axuda": {
+       "gl": "Leva un prato imaxinario coas dúas mans e camiña moi amodo.",
+       "es": "Lleva un plato imaginario con las dos manos y camina muy despacio."
+      }
+     },
+     "achegar": {
+      "en": "What do you carry carefully at home?",
+      "axuda": {
+       "gl": "Agarda. Se o di na súa lingua, devólvello en inglés: «You carry your cup carefully!».",
+       "es": "Espera. Si lo dice en su lengua, devuélveselo en inglés: «You carry your cup carefully!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa walks carefully. Careful, careful!",
+      "axuda": {
+       "gl": "Fai ti que levas un prato e camiña cos dedos moi amodo.",
+       "es": "Haz tú como que llevas un plato y camina con los dedos muy despacio."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The plate! A blue plate with water!",
+      "axuda": {
+       "gl": "Asente e sinala ti tamén a auga do prato.",
+       "es": "Asiente y señala tú también el agua del plato."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Con coidado!",
+       "es": "¡Con cuidado!"
+      },
+      "acolle": {
+       "gl": "Si, con moito coidado!",
+       "es": "¡Sí, con mucho cuidado!"
+      },
+      "en": "Careful! Lúa is careful with the water!"
+     },
+     "unhaPalabra": {
+      "di": "Careful!",
+      "en": "Yes, careful with the water!"
+     },
+     "formaTorcida": {
+      "di": "Lúa walk carefuls!",
+      "en": "Yes, Lúa walks carefully!"
+     }
+    },
+    "casa": {
+     "tipo": "achegar",
+     "en": "What do you do when it is very cold outside?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Acolle o que diga e devólvello nunha frase: «You wear your gloves!».",
+      "es": "Pregunta y espera. Acoge lo que diga y devuélveselo en una frase: «You wear your gloves!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_5_6_05_3",
+    "encargo": "Primer plano: Lúa camina por la raya de tiza BLANCA, un pie delante del otro, con los brazos estirados sosteniendo el plato AZUL, que lleva agua hasta la mitad; detrás, unas gotas en el suelo. Los tres gorriones MARRONES con bufandas AMARILLAS miran atentos.",
+    "trama": {
+     "gl": "Outra vez ata o bordo, e agora amodiño, un pé diante do outro pola raia. A auga abanea: plis… plas! Chega só a metade. E se o enche menos?",
+     "es": "Otra vez hasta el borde, y ahora muy despacio, un pie delante del otro por la raya. El agua se mece: ¡plis… plas! Llega solo la mitad. ¿Y si lo llena menos?"
+    },
+    "lua": {
+     "onomatopeia": "Splish… splosh!",
+     "ref": "frase.lua.5_6.05.3"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the line? Touch Lúa's white line!",
+      "axuda": {
+       "gl": "Pasa o dedo pola raia de tiza e agarda.",
+       "es": "Pasa el dedo por la raya de tiza y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you balance like Lúa? Arms out… balance!",
+      "axuda": {
+       "gl": "Abre os brazos e fai que te balanceas, sen levantar os pés do chan.",
+       "es": "Abre los brazos y haz como que te balanceas, sin levantar los pies del suelo."
+      }
+     },
+     "achegar": {
+      "en": "Where do you like to balance?",
+      "axuda": {
+       "gl": "Agarda. Se o di na súa lingua, devólvello en inglés: «You balance on the line in the park!».",
+       "es": "Espera. Si lo dice en su lengua, devuélveselo en inglés: «You balance on the line in the park!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa balances. Step… step… balance!",
+      "axuda": {
+       "gl": "Abre ti os brazos e fai que camiñas por unha raia.",
+       "es": "Abre tú los brazos y haz como que caminas por una raya."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The line! Lúa walks on the line!",
+      "axuda": {
+       "gl": "Asente e percorre a raia co dedo.",
+       "es": "Asiente y recorre la raya con el dedo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Equilibrio!",
+       "es": "¡Equilibrio!"
+      },
+      "acolle": {
+       "gl": "Si, que equilibrio!",
+       "es": "¡Sí, qué equilibrio!"
+      },
+      "en": "Balance! Lúa balances the plate on the line!"
+     },
+     "unhaPalabra": {
+      "di": "Balance!",
+      "en": "Yes, Lúa balances the plate!"
+     },
+     "formaTorcida": {
+      "di": "Step acrossed!",
+      "en": "Yes, she stepped across!"
+     }
+    },
+    "casa": {
+     "tipo": "recordar",
+     "en": "What did Lúa carry along the line?",
+     "axuda": {
+      "gl": "Se non se lembra, fai o xesto de levar un prato coas dúas mans e agarda: «A plate of water!».",
+      "es": "Si no se acuerda, haz el gesto de llevar un plato con las dos manos y espera: «A plate of water!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_5_6_05_4",
+    "encargo": "Lúa sentada junto al plato AZUL, al lado de la fuente helada. Dos gorriones MARRONES con bufanda AMARILLA beben; el tercero, con el pico abierto para cantar, deja caer un chorro de agua y pone cara de sorpresa. Lúa se ríe.",
+    "trama": {
+     "gl": "Medio prato e amodo: chega toda! Os paxariños beben, glu, glu. Un lambón enche o peteiro ata arriba, quere cantar e… chof! Bótaa toda. Tamén el o encheu de máis!",
+     "es": "Medio plato y despacio: ¡llega toda! Los pajaritos beben, glu, glu. Un glotón se llena el pico hasta arriba, quiere cantar y… ¡chof! La tira toda. ¡También él lo llenó demasiado!"
+    },
+    "lua": {
+     "onomatopeia": "Glug, glug, tweet!",
+     "ref": "frase.lua.5_6.05.4"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where are the little birds? Touch a bird!",
+      "axuda": {
+       "gl": "Sinala un paxariño e agarda.",
+       "es": "Señala un pajarito y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you drink like the little birds? Peck, peck, glug!",
+      "axuda": {
+       "gl": "Fai un pico cos dedos e lévao á boca: glu, glu.",
+       "es": "Haz un pico con los dedos y llévatelo a la boca: glu, glu."
+      }
+     },
+     "achegar": {
+      "en": "What do you drink when you are thirsty?",
+      "axuda": {
+       "gl": "Agarda. Se o di na súa lingua, devólvello en inglés: «You drink water!».",
+       "es": "Espera. Si lo dice en su lengua, devuélveselo en inglés: «You drink water!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, the birds drink the water. Glug, glug!",
+      "axuda": {
+       "gl": "Fai ti o pico cos dedos e bebe coma os paxariños.",
+       "es": "Haz tú el pico con los dedos y bebe como los pajaritos."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The birds! Three little birds drink!",
+      "axuda": {
+       "gl": "Asente e conta ti os paxariños co dedo.",
+       "es": "Asiente y cuenta tú los pajaritos con el dedo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Beben!",
+       "es": "¡Beben!"
+      },
+      "acolle": {
+       "gl": "Si, beben auga!",
+       "es": "¡Sí, beben agua!"
+      },
+      "en": "They drink! The little birds drink the water!"
+     },
+     "unhaPalabra": {
+      "di": "Water!",
+      "en": "Yes, water for the birds!"
+     },
+     "formaTorcida": {
+      "di": "Birds drinked!",
+      "en": "Yes, the birds drank the water!"
+     }
+    },
+    "casa": {
+     "tipo": "completar",
+     "en": "Here is your…?",
+     "axuda": {
+      "gl": "Le a frase de Lúa e para antes da última palabra. Agarda e move os dedos coma auga: «…water! Here is your water!».",
+      "es": "Lee la frase de Lúa y para antes de la última palabra. Espera y mueve los dedos como agua: «…water! Here is your water!»."
+     }
+    }
+   }
+  ],
+  "ensina": {
+   "gl": "Con menos auga e máis amodo, non se derrama.",
+   "es": "Con menos agua y más despacio, no se derrama."
+  }
+ },
+ "5_6.07": {
+  "id": "microcuento.curso_5_6.07",
+  "titulo": {
+   "gl": "O gromo da cabeza caída",
+   "es": "El brote de la cabeza caída"
+  },
+  "esperaSegundos": 5,
+  "laminas": [
+   {
+    "lamina": "microcuento_5_6_07_1",
+    "encargo": "Mesa de jardín al aire libre, fondo liso con un sol pequeño. Lúa con delantal AMARILLO sostiene una maceta MARRÓN de cartón vacía y, en la otra mano, una semilla pequeña. Del saco de tierra asoma una lombriz ROSA con gafas redondas.",
+    "trama": {
+     "gl": "Chegou a primavera e Lúa quere sementar. Ten un testo de cartón e unha semente pequeniña, pero falta a terra. Do saco sae unha miñoca rosa: «Podo axudar?»",
+     "es": "Ha llegado la primavera y Lúa quiere sembrar. Tiene una maceta de cartón y una semilla pequeñita, pero falta la tierra. Del saco sale una lombriz rosa: «¿Puedo ayudar?»"
+    },
+    "lua": {
+     "onomatopeia": "Pop!",
+     "ref": "frase.lua.5_6.07.1"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the small seed? Touch the seed!",
+      "axuda": {
+       "gl": "Sinala a semente da man de Lúa e agarda.",
+       "es": "Señala la semilla de la mano de Lúa y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you be a small seed? Curl up small!",
+      "axuda": {
+       "gl": "Encóllete moito, coma unha semente, e agarda.",
+       "es": "Encógete mucho, como una semilla, y espera."
+      }
+     },
+     "achegar": {
+      "en": "Do you have plants at your house?",
+      "axuda": {
+       "gl": "Pregunta e agarda. Se di que si, amplíao: «You have plants! Green plants!».",
+       "es": "Pregunta y espera. Si dice que sí, amplíalo: «You have plants! Green plants!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, a small seed. So small!",
+      "axuda": {
+       "gl": "Pecha ti o puño coma unha semente e sinala a lámina.",
+       "es": "Cierra tú el puño como una semilla y señala la lámina."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The seed! A small brown seed!",
+      "axuda": {
+       "gl": "Asente e pon o teu dedo ao lado do seu.",
+       "es": "Asiente y pon tu dedo al lado del suyo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Unha semente!",
+       "es": "¡Una semilla!"
+      },
+      "acolle": {
+       "gl": "Si, unha semente pequeniña!",
+       "es": "¡Sí, una semilla pequeñita!"
+      },
+      "en": "A seed! A small seed for the pot!"
+     },
+     "unhaPalabra": {
+      "di": "Seed!",
+      "en": "Yes, a small seed!"
+     },
+     "formaTorcida": {
+      "di": "A smalls seed!",
+      "en": "Yes, a small seed!"
+     }
+    },
+    "casa": {
+     "tipo": "queOnde",
+     "en": "What is in Lúa's hand?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Se o di na súa lingua, devólvello nunha frase: «A seed! A small seed!».",
+      "es": "Pregunta y espera. Si lo dice en su lengua, devuélveselo en una frase: «A seed! A small seed!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_5_6_07_2",
+    "encargo": "Primer plano de la maceta MARRÓN llena de tierra hasta arriba. Lúa con delantal AMARILLO echa el último puñado de tierra. La lombriz ROSA con gafas redondas asoma la cabeza por el centro de la tierra, haciendo un agujerito. Migas de tierra en la mesa.",
+    "trama": {
+     "gl": "Lúa enche o testo de terra, puñado a puñado. A miñoca fura que fura e deixa un buraquiño no medio. Alí cae a semente, e agora toca agardar na fiestra.",
+     "es": "Lúa llena la maceta de tierra, puñado a puñado. La lombriz excava que te excava y deja un agujerito en el medio. Allí cae la semilla, y ahora toca esperar en la ventana."
+    },
+    "lua": {
+     "onomatopeia": "Scoop, scoop!",
+     "ref": "frase.lua.5_6.07.2"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the little hole? Touch the soil!",
+      "axuda": {
+       "gl": "Sinala o buraquiño no medio da terra e agarda.",
+       "es": "Señala el agujerito en el medio de la tierra y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you dig like the worm? Wiggle, wiggle, dig!",
+      "axuda": {
+       "gl": "Move un dedo coma unha miñoca e fai que furas na mesa.",
+       "es": "Mueve un dedo como una lombriz y haz como que excavas en la mesa."
+      }
+     },
+     "achegar": {
+      "en": "Where do you play with soil?",
+      "axuda": {
+       "gl": "Agarda. Se o di na súa lingua, devólvello en inglés: «You play with soil in the garden!».",
+       "es": "Espera. Si lo dice en su lengua, devuélveselo en inglés: «You play with soil in the garden!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa fills the pot. Soil, soil, soil!",
+      "axuda": {
+       "gl": "Fai ti o xesto de botar terra, puñado a puñado.",
+       "es": "Haz tú el gesto de echar tierra, puñado a puñado."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The soil! Brown soil in the pot!",
+      "axuda": {
+       "gl": "Asente e frega as mans coma con terra.",
+       "es": "Asiente y frótate las manos como con tierra."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Terra!",
+       "es": "¡Tierra!"
+      },
+      "acolle": {
+       "gl": "Si, terra marrón!",
+       "es": "¡Sí, tierra marrón!"
+      },
+      "en": "Soil! Lúa fills the pot with soil!"
+     },
+     "unhaPalabra": {
+      "di": "Soil!",
+      "en": "Yes, soil in the pot!"
+     },
+     "formaTorcida": {
+      "di": "Fill pot soiling!",
+      "en": "Yes, she fills the pot with soil!"
+     }
+    },
+    "casa": {
+     "tipo": "recordar",
+     "en": "Who made the little hole for the seed?",
+     "axuda": {
+      "gl": "Se non se lembra, move un dedo coma unha miñoca e agarda: «The worm made the hole!».",
+      "es": "Si no se acuerda, mueve un dedo como una lombriz y espera: «The worm made the hole!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_5_6_07_3",
+    "encargo": "La maceta MARRÓN en la ventana, con un brote VERDE pequeño que se va levantando (dibujado en dos posiciones, caído y derecho). Arriba, un sol grande y AMARILLO. A un lado, una hoja de papel grande que se usó para darle sombra. Lúa con delantal AMARILLO inclina una regadera AZUL; la lombriz ROSA con gafas redondas mira desde el borde.",
+    "trama": {
+     "gl": "Sae un gromo verde! Pero un día de calor ten a cabeza caída. Terá sono? Fanlle sombra: segue caído. Entón Lúa colle a regadeira e fai de choiva: chis, chis. O gromo érguese. Tiña sede!",
+     "es": "¡Sale un brote verde! Pero un día de calor tiene la cabeza caída. ¿Tendrá sueño? Le tapan el sol: sigue caído. Entonces Lúa coge la regadera y hace de lluvia: chis, chis. El brote se levanta. ¡Tenía sed!"
+    },
+    "lua": {
+     "onomatopeia": "Sprinkle, sprinkle!",
+     "ref": "frase.lua.5_6.07.3"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the green sprout? Touch it!",
+      "axuda": {
+       "gl": "Sinala o gromo verde e agarda.",
+       "es": "Señala el brote verde y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you water the plants? Tip the watering can… sprinkle!",
+      "axuda": {
+       "gl": "Inclina unha regadeira imaxinaria, amodo, e fai chis, chis.",
+       "es": "Inclina una regadera imaginaria, despacio, y haz chis, chis."
+      }
+     },
+     "achegar": {
+      "en": "What do you do when it is hot?",
+      "axuda": {
+       "gl": "Agarda. Se o di na súa lingua, devólvello en inglés: «You eat ice cream!».",
+       "es": "Espera. Si lo dice en su lengua, devuélveselo en inglés: «You eat ice cream!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa waters the plant. It's hot!",
+      "axuda": {
+       "gl": "Abánate coa man e despois inclina a regadeira, sen dicir máis.",
+       "es": "Abanícate con la mano y después inclina la regadera, sin decir más."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The sprout! A little green sprout!",
+      "axuda": {
+       "gl": "Asente e pon o teu dedo ao lado do seu.",
+       "es": "Asiente y pon tu dedo al lado del suyo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Auga!",
+       "es": "¡Agua!"
+      },
+      "acolle": {
+       "gl": "Si, auga para a planta!",
+       "es": "¡Sí, agua para la planta!"
+      },
+      "en": "Water! Lúa waters the little plant!"
+     },
+     "unhaPalabra": {
+      "di": "Hot!",
+      "en": "Yes, it's hot! We water the plants!"
+     },
+     "formaTorcida": {
+      "di": "Plant drinking waters!",
+      "en": "Yes, the plant drinks water!"
+     }
+    },
+    "casa": {
+     "tipo": "completar",
+     "en": "If it's hot, we water the…?",
+     "axuda": {
+      "gl": "Le a frase de Lúa e para antes da última palabra. Agarda e fai co brazo unha regadeira: «…plants! We water the plants!».",
+      "es": "Lee la frase de Lúa y para antes de la última palabra. Espera y haz con el brazo una regadera: «…plants! We water the plants!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_5_6_07_4",
+    "encargo": "Jardín con la planta ya crecida en la tierra: hojas VERDES anchas, más alta que Lúa, y una flor ROJA arriba. Al lado, una ventana con una maceta y una flor AMARILLA que se endereza. Lúa con delantal AMARILLO riega; la lombriz ROSA con gafas redondas deja caer la cabeza debajo del chorro, con un ojo abierto y cara de pilla.",
+    "trama": {
+     "gl": "No xardín, a planta medra ata ser máis alta ca Lúa, cunha flor vermella. Un día, a flor da fiestra ten a cabeza caída. Xa saben! Auga. E a miñoca deixa caer a súa, para que a reguen tamén!",
+     "es": "En el jardín, la planta crece hasta ser más alta que Lúa, con una flor roja. Un día, la flor de la ventana tiene la cabeza caída. ¡Ya saben! Agua. Y la lombriz deja caer la suya, ¡para que la rieguen también!"
+    },
+    "lua": {
+     "onomatopeia": "Aaah… zzz.",
+     "ref": "frase.lua.5_6.07.4"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the big plant? Touch the red flower!",
+      "axuda": {
+       "gl": "Sinala a flor vermella e agarda.",
+       "es": "Señala la flor roja y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you grow like the plant? Small… small… BIG!",
+      "axuda": {
+       "gl": "Encóllete moito e érguete amodo ata abrir os brazos.",
+       "es": "Encógete mucho y levántate despacio hasta abrir los brazos."
+      }
+     },
+     "achegar": {
+      "en": "What would you like to plant at your house?",
+      "axuda": {
+       "gl": "Agarda. Se o di na súa lingua, devólvello en inglés: «You would like to plant tomatoes!».",
+       "es": "Espera. Si lo dice en su lengua, devuélveselo en inglés: «You would like to plant tomatoes!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, the plant is big now. So big!",
+      "axuda": {
+       "gl": "Abre ti os brazos moito, coma unha planta xigante.",
+       "es": "Abre tú mucho los brazos, como una planta gigante."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The flower! A big red flower!",
+      "axuda": {
+       "gl": "Asente e debuxa a flor no aire co dedo.",
+       "es": "Asiente y dibuja la flor en el aire con el dedo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "É grande!",
+       "es": "¡Es grande!"
+      },
+      "acolle": {
+       "gl": "Si, moi grande!",
+       "es": "¡Sí, muy grande!"
+      },
+      "en": "Big! The plant is big now!"
+     },
+     "unhaPalabra": {
+      "di": "Big!",
+      "en": "Yes, a big, big plant!"
+     },
+     "formaTorcida": {
+      "di": "The plant growed!",
+      "en": "Yes, the plant grew so big!"
+     }
+    },
+    "casa": {
+     "tipo": "abrir",
+     "en": "What do you think can grow from a seed?",
+     "axuda": {
+      "gl": "Pregunta e agarda moito: aquí todo serve. Acolle a idea e devólvella nunha frase: «A big tree from a small seed!».",
+      "es": "Pregunta y espera mucho: aquí vale todo. Acoge la idea y devuélvesela en una frase: «A big tree from a small seed!»."
+     }
+    }
+   }
+  ],
+  "ensina": {
+   "gl": "A planta coa cabeza caída érguese cando lle dan auga.",
+   "es": "La planta con la cabeza caída se levanta cuando le dan agua."
+  }
+ },
+ "5_6.08": {
+  "id": "microcuento.curso_5_6.08",
+  "titulo": {
+   "gl": "Onde está a serpe?",
+   "es": "¿Dónde está la serpiente?"
+  },
+  "esperaSegundos": 5,
+  "laminas": [
+   {
+    "lamina": "microcuento_5_6_08_1",
+    "encargo": "Prado de primavera con hierba VERDE y un arbusto redondo a la derecha. Un zorro NARANJA de orejas puntiagudas cuenta tapándose los ojos, apoyado en un árbol. Lúa tiene la cabeza metida dentro del arbusto y el cuerpo y el rabo enteros fuera.",
+    "trama": {
+     "gl": "Lúa e o raposo xogan ás agachadas. El conta: un, dous, tres… Ela mete a cabeza nun arbusto e xa non ve nada. «Ninguén me ve!», pensa. E o rabo, que?",
+     "es": "Lúa y el zorro juegan al escondite. Él cuenta: uno, dos, tres… Ella mete la cabeza en un arbusto y ya no ve nada. «¡Nadie me ve!», piensa. ¿Y el rabo?"
+    },
+    "lua": {
+     "onomatopeia": "Shhh…",
+     "ref": "frase.lua.5_6.08.1"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the fox? Touch his pointy ears!",
+      "axuda": {
+       "gl": "Sinala as orellas do raposo e agarda.",
+       "es": "Señala las orejas del zorro y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you make pointy ears like the fox? Hands up… pointy!",
+      "axuda": {
+       "gl": "Pon as mans na cabeza coma orellas en punta.",
+       "es": "Pon las manos en la cabeza como orejas en punta."
+      }
+     },
+     "achegar": {
+      "en": "Where do you hide when you play?",
+      "axuda": {
+       "gl": "Agarda. Se o di na súa lingua, devólvello en inglés: «You hide behind the sofa!».",
+       "es": "Espera. Si lo dice en su lengua, devuélveselo en inglés: «You hide behind the sofa!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, Lúa hides. Hide, hide!",
+      "axuda": {
+       "gl": "Esconde ti as mans detrás das costas e agarda.",
+       "es": "Esconde tú las manos detrás de la espalda y espera."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The fox! An orange fox with pointy ears!",
+      "axuda": {
+       "gl": "Asente e pon as mans na cabeza coma orellas en punta.",
+       "es": "Asiente y ponte las manos en la cabeza como orejas en punta."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Escóndese!",
+       "es": "¡Se esconde!"
+      },
+      "acolle": {
+       "gl": "Si, escóndese detrás do arbusto!",
+       "es": "¡Sí, se esconde detrás del arbusto!"
+      },
+      "en": "She hides! Lúa hides behind the bush!"
+     },
+     "unhaPalabra": {
+      "di": "Fox!",
+      "en": "Yes, the fox with pointy ears!"
+     },
+     "formaTorcida": {
+      "di": "Lúa is hiding behind of bush!",
+      "en": "Yes, Lúa is hiding behind the bush!"
+     }
+    },
+    "casa": {
+     "tipo": "achegar",
+     "en": "Who plays hide-and-seek with you?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Se nomea a alguén, devólvello: «You play hide-and-seek with Grandma!».",
+      "es": "Pregunta y espera. Si nombra a alguien, devuélveselo: «You play hide-and-seek with Grandma!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_5_6_08_2",
+    "encargo": "Lúa sale del arbusto riéndose. En la hierba VERDE alta, casi del mismo color, una serpiente VERDE con lunares AMARILLOS muy pequeños, sonriente y quieta. El zorro NARANJA, con la pata sobre los ojos como visera, mira hacia otro lado.",
+    "trama": {
+     "gl": "«Vexo un rabo!», di o raposo. Chega unha serpe verde que quere xogar. Quédase na herba verde, sen moverse… O raposo mira e mira, e non a ve. E ti?",
+     "es": "«¡Veo un rabo!», dice el zorro. Llega una serpiente verde que quiere jugar. Se queda en la hierba verde, sin moverse… El zorro mira y mira, y no la ve. ¿Y tú?"
+    },
+    "lua": {
+     "onomatopeia": "Sss, sss, sss!",
+     "ref": "frase.lua.5_6.08.2"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the green snake? Touch the snake!",
+      "axuda": {
+       "gl": "Pasa o dedo en zigzag pola serpe e agarda.",
+       "es": "Pasa el dedo en zigzag por la serpiente y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you slither like the snake? Sss… zigzag!",
+      "axuda": {
+       "gl": "Move o brazo en zigzag pola mesa e fai sss.",
+       "es": "Mueve el brazo en zigzag por la mesa y haz sss."
+      }
+     },
+     "achegar": {
+      "en": "Have you ever seen a snake? Where?",
+      "axuda": {
+       "gl": "Agarda. Se o di na súa lingua, devólvello en inglés: «You saw a snake in a book!».",
+       "es": "Espera. Si lo dice en su lengua, devuélveselo en inglés: «You saw a snake in a book!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, a snake. It slithers. Sss!",
+      "axuda": {
+       "gl": "Move ti o brazo en zigzag, amodo, sen dicir máis.",
+       "es": "Mueve tú el brazo en zigzag, despacio, sin decir más."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The snake! A green snake slithering!",
+      "axuda": {
+       "gl": "Asente e segue a serpe co dedo.",
+       "es": "Asiente y sigue la serpiente con el dedo."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Unha serpe!",
+       "es": "¡Una serpiente!"
+      },
+      "acolle": {
+       "gl": "Si, unha serpe amiga!",
+       "es": "¡Sí, una serpiente amiga!"
+      },
+      "en": "A snake! A friendly green snake!"
+     },
+     "unhaPalabra": {
+      "di": "Snake!",
+      "en": "Yes, a green snake slithering!"
+     },
+     "formaTorcida": {
+      "di": "Snake slithers-ing!",
+      "en": "Yes, the snake is slithering!"
+     }
+    },
+    "casa": {
+     "tipo": "queOnde",
+     "en": "What is moving in the tall grass?",
+     "axuda": {
+      "gl": "Pregunta e agarda. Se o di na súa lingua ou move o brazo en zigzag, devólvello: «A snake! A green snake!».",
+      "es": "Pregunta y espera. Si lo dice en su lengua o mueve el brazo en zigzag, devuélveselo: «A snake! A green snake!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_5_6_08_3",
+    "encargo": "Cielo GRIS con gotas grandes de lluvia. Una roca grande con un hueco bajo, como una cueva pequeña. El zorro NARANJA y Lúa entran a gatas; la serpiente VERDE CLARO con lunares AMARILLOS se desliza por el lomo del zorro sin que él se dé cuenta. La hierba VERDE brilla mojada.",
+    "trama": {
+     "gl": "Plof, plof! Comeza a chover e corren a un oco da rocha. Lúa e o raposo entran a gatas. E a serpe? O raposo non a ve por ningures, pero ela vai con eles, moi calada.",
+     "es": "¡Plof, plof! Empieza a llover y corren a un hueco de la roca. Lúa y el zorro entran a gatas. ¿Y la serpiente? El zorro no la ve por ningún sitio, pero ella va con ellos, muy callada."
+    },
+    "lua": {
+     "onomatopeia": "Plop, plop, plop!",
+     "ref": "frase.lua.5_6.08.3"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the little cave? Touch the rock!",
+      "axuda": {
+       "gl": "Sinala o oco da rocha e agarda.",
+       "es": "Señala el hueco de la roca y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you crawl like Lúa and the fox? Crawl, crawl!",
+      "axuda": {
+       "gl": "Move as mans pola mesa coma se andases a gatas.",
+       "es": "Mueve las manos por la mesa como si gatearas."
+      }
+     },
+     "achegar": {
+      "en": "Where do you go when it rains?",
+      "axuda": {
+       "gl": "Agarda. Se o di na súa lingua, devólvello en inglés: «You go under your umbrella!».",
+       "es": "Espera. Si lo dice en su lengua, devuélveselo en inglés: «You go under your umbrella!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, the fox crawls in. Crawl, crawl!",
+      "axuda": {
+       "gl": "Fai ti cos dedos que andas a gatas ata a rocha.",
+       "es": "Haz tú con los dedos como que gateas hasta la roca."
+      }
+     },
+     "sinala": {
+      "en": "Yes! The cave! They crawl into the cave!",
+      "axuda": {
+       "gl": "Asente e mete ti tamén o dedo no oco.",
+       "es": "Asiente y mete tú también el dedo en el hueco."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Chove!",
+       "es": "¡Llueve!"
+      },
+      "acolle": {
+       "gl": "Si, chove moito!",
+       "es": "¡Sí, llueve mucho!"
+      },
+      "en": "It rains! They crawl into the little cave!"
+     },
+     "unhaPalabra": {
+      "di": "Rain!",
+      "en": "Yes, rain! Big drops of rain!"
+     },
+     "formaTorcida": {
+      "di": "Fox crawl in the cave!",
+      "en": "Yes, the fox crawls into the cave!"
+     }
+    },
+    "casa": {
+     "tipo": "abrir",
+     "en": "Snake, snake… what rhymes with snake? A cake? A lake?",
+     "axuda": {
+      "gl": "Xoga coa rima, sen présa. Acolle o que diga, rime ou non, e engade outra: «Snake, cake… and lake!».",
+      "es": "Juega con la rima, sin prisa. Acoge lo que diga, rime o no, y añade otra: «Snake, cake… and lake!»."
+     }
+    }
+   },
+   {
+    "lamina": "microcuento_5_6_08_4",
+    "encargo": "Dentro del hueco de la roca, en penumbra cálida. El zorro NARANJA levanta una piedra pequeña buscando; lleva enroscada al cuello, como una bufanda, a la serpiente VERDE CLARO con lunares AMARILLOS, que le saca la lengua junto a la oreja. Lúa se tapa la boca de risa. Fuera, lluvia.",
+    "trama": {
+     "gl": "Xa secos, o raposo busca a serpe debaixo das pedras, detrás de Lúa… «Onde estará? Menos mal que teño esta bufanda tan quentiña». E a bufanda contesta: sss! Está viva!",
+     "es": "Ya secos, el zorro busca a la serpiente debajo de las piedras, detrás de Lúa… «¿Dónde estará? Menos mal que tengo esta bufanda tan calentita». Y la bufanda contesta: ¡sss! ¡Está viva!"
+    },
+    "lua": {
+     "onomatopeia": "Zzz… plink, plink.",
+     "ref": "frase.lua.5_6.08.4"
+    },
+    "triada": {
+     "sinalar": {
+      "en": "Where is the snake now? Touch the snake on the fox!",
+      "axuda": {
+       "gl": "Sinala a serpe enriba do raposo e agarda.",
+       "es": "Señala la serpiente encima del zorro y espera."
+      }
+     },
+     "imitar": {
+      "en": "Can you curl up like the snake? Round and round… sleep.",
+      "axuda": {
+       "gl": "Enrola un brazo arredor do outro e pecha os ollos.",
+       "es": "Enrosca un brazo alrededor del otro y cierra los ojos."
+      }
+     },
+     "achegar": {
+      "en": "What do you sleep with at night?",
+      "axuda": {
+       "gl": "Agarda. Se o di na súa lingua, devólvello en inglés: «You sleep with your teddy bear!».",
+       "es": "Espera. Si lo dice en su lengua, devuélveselo en inglés: «You sleep with your teddy bear!»."
+      }
+     }
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, the snake is on the fox. Shhh…",
+      "axuda": {
+       "gl": "Pousa ti unha man enriba da outra e fala baixiño.",
+       "es": "Posa tú una mano encima de la otra y habla bajito."
+      }
+     },
+     "sinala": {
+      "en": "Yes! On the fox! The snake is on the fox!",
+      "axuda": {
+       "gl": "Asente e pon a túa man enriba da súa, con suavidade.",
+       "es": "Asiente y pon tu mano encima de la suya, con suavidad."
+      }
+     },
+     "linguaCasa": {
+      "di": {
+       "gl": "Enriba!",
+       "es": "¡Encima!"
+      },
+      "acolle": {
+       "gl": "Si, enriba do raposo!",
+       "es": "¡Sí, encima del zorro!"
+      },
+      "en": "On the fox! The snake is on the fox!"
+     },
+     "unhaPalabra": {
+      "di": "On!",
+      "en": "Yes, the snake is on the fox!"
+     },
+     "formaTorcida": {
+      "di": "Snake is in on fox!",
+      "en": "Yes, the snake is on the fox!"
+     }
+    },
+    "casa": {
+     "tipo": "completar",
+     "en": "Oh! The snake is on the…?",
+     "axuda": {
+      "gl": "Le a frase de Lúa e para antes da última palabra. Agarda e pon unha man enriba da outra: «…fox! The snake is on the fox!».",
+      "es": "Lee la frase de Lúa y para antes de la última palabra. Espera y pon una mano encima de la otra: «…fox! The snake is on the fox!»."
+     }
+    }
+   }
+  ],
+  "ensina": {
+   "gl": "Cando me agocho, quen me busca non ve o mesmo ca min.",
+   "es": "Cuando me escondo, quien me busca no ve lo mismo que yo."
+  }
+ },
+ "HIS-001": {
+  "id": "HIS-001",
+  "cohorte": "2_3",
+  "unidade": "T2.U1",
+  "titulo": {
+   "gl": "O peixe que contaba burbullas",
+   "es": "El pez que contaba burbujas",
+   "en": "The Fish Who Counted Bubbles"
+  },
+  "parametros": {
+   "escenario": "ESC-06",
+   "desafio": {
+    "gl": "Perda e busca: un peixiño agóchase entre as pedras e só sae cando ve as burbullas de Lúa, que cre que son outros peixes.",
+    "es": "Pérdida y búsqueda: un pececito se esconde entre las piedras y solo sale cuando ve las burbujas de Lúa, que cree que son otros peces."
+   },
+   "accion": "ACT-01",
+   "resolucion": {
+    "gl": "Aperta ou contacto de apego: o peixiño toca co nariz o nariz de Lúa, que non fai pop, e despídense contentos.",
+    "es": "Abrazo o contacto de apego: el pececito toca con la nariz la nariz de Lúa, que no hace pop, y se despiden contentos."
+   }
+  },
+  "palabrasDiana": [
+   "fish",
+   "splash"
+  ],
+  "fraseLua": {
+   "en": "Hello, little fish! Swim, swim, little fish!",
+   "gl": "Ola, peixiño! Nada, nada, peixiño!",
+   "es": "¡Hola, pececito! ¡Nada, nada, pececito!"
+  },
+  "laminas": [
+   {
+    "papel": "planteamento",
+    "dibujo": {
+     "gl": "Fondo mariño azul cobalto sen adornos. Lúa, con gafas de mergullo, mira arredor; da súa boca sae unha burbulla grande e redonda. Na esquina inferior dereita, entre dúas pedras, asoma a aleta dun peixe azul celeste con contorno branco.",
+     "es": "Fondo marino azul cobalto sin adornos. Lúa, con gafas de buceo, mira a su alrededor; de su boca sale una burbuja grande y redonda. En la esquina inferior derecha, entre dos piedras, asoma la aleta de un pez azul celeste con contorno blanco."
+    },
+    "narracion": {
+     "gl": "Hoxe Lúa pon as gafas de mergullo e baixa ata o fondo do mar. A auga está fresquiña e todo arredor é azul. Entre dúas pedras asoma unha aleta… e escóndese! Lúa quere ver quen é. Mentres, mira arredor, e da boca escápaselle unha burbulla. Di:",
+     "es": "Hoy Lúa se pone las gafas de buceo y baja hasta el fondo del mar. El agua está fresquita y todo alrededor es azul. Entre dos piedras asoma una aleta… ¡y se esconde! Lúa quiere ver quién es. Mientras, mira alrededor, y de la boca se le escapa una burbuja. Dice:"
+    },
+    "lua": {
+     "en": "Look! The sea! The blue sea!",
+     "gl": "Mira! O mar! O mar azul!",
+     "es": "¡Mira! ¡El mar! ¡El mar azul!"
+    },
+    "onomatopeia": "Splash, splash!",
+    "crowd": {
+     "nivel1": {
+      "en": "Where is the blue sea? Touch the water with your finger!",
+      "gl": "Onde está o mar azul? Toca a auga co dedo!",
+      "es": "¿Dónde está el mar azul? ¡Toca el agua con el dedo!",
+      "axuda": {
+       "gl": "Pregunta de base da lámina: faise sempre e pódese volver a ela. Se o neno ou a nena non atopa o sitio, a persoa adulta sinálao co seu dedo e agarda.",
+       "es": "Pregunta de base de la lámina: se hace siempre y se puede volver a ella. Si el niño o la niña no encuentra el sitio, la persona adulta lo señala con su dedo y espera."
+      }
+     },
+     "nivel2": {
+      "en": "Can you move your arms like the soft waves? Swish, swish!",
+      "gl": "Podes mover os brazos coma as ondas suaves? Swish, swish!",
+      "es": "¿Puedes mover los brazos como las olas suaves? ¡Swish, swish!",
+      "axuda": {
+       "gl": "Despois do nivel 1. A persoa adulta fai o xesto primeiro, grande e amodo (as ondas suaves cos brazos, dun lado a outro); o neno ou a nena imítao se quere.",
+       "es": "Después del nivel 1. La persona adulta hace el gesto primero, grande y despacio (las olas suaves con los brazos, de un lado a otro); el niño o la niña lo imita si quiere."
+      }
+     },
+     "nivel3": {
+      "en": "Do you like the water when you splash in the bath?",
+      "gl": "Gústache a auga cando chapoteas no baño?",
+      "es": "¿Te gusta el agua cuando chapoteas en el baño?",
+      "axuda": {
+       "gl": "Só de cando en vez, se o neno ou a nena segue con ganas; se non, vólvese ao nivel 1. Vale calquera resposta: un xesto, unha palabra en galego, en castelán ou en inglés.",
+       "es": "Solo de vez en cuando, si el niño o la niña sigue con ganas; si no, se vuelve al nivel 1. Vale cualquier respuesta: un gesto, una palabra en gallego, en castellano o en inglés."
+      }
+     }
+    },
+    "espera": {
+     "gl": "Primeiro tempo: calar de 3 a 5 segundos, mirando a lámina, coa man propia aberta a un lado da lámina, sen adiantar a resposta. Segundo tempo: no turno seguinte, devolver a resposta co recast que corresponda. Terceiro tempo: outra espera curta antes de celebrar.",
+     "es": "Primer tiempo: callar de 3 a 5 segundos, mirando la lámina, con la mano propia abierta a un lado de la lámina, sin adelantar la respuesta. Segundo tiempo: en el turno siguiente, devolver la respuesta con el recast que corresponda. Tercer tiempo: otra espera corta antes de celebrar."
+    },
+    "recast": {
+     "silencio": {
+      "en": "Yes, water! You are touching the blue sea! Soft and cool!",
+      "gl": "Si, auga! Estás tocando o mar azul! Suave e fresquiña!",
+      "es": "¡Sí, agua! ¡Estás tocando el mar azul! ¡Suave y fresquita!"
+     },
+     "linguaCasa": {
+      "en": "Blue water! Splashing water! Splash, splash!",
+      "gl": "Auga azul! Auga que salpica! Chap, chap!",
+      "es": "¡Agua azul! ¡Agua que salpica! ¡Chap, chap!"
+     },
+     "aproximacion": {
+      "en": "Yes, water! Blue water! A little fish is coming!",
+      "gl": "Si, auga! Auga azul! Vén un peixiño!",
+      "es": "¡Sí, agua! ¡Agua azul! ¡Viene un pececito!"
+     }
+    },
+    "imaxe": "assets/brand/contos/his001_1.png"
+   },
+   {
+    "papel": "nó",
+    "dibujo": {
+     "gl": "No centro, un peixe azul de ollos grandes toca co nariz unha burbulla que estoupa en risquiños («pop»). Pon cara de sorpresa. Lúa, ao lado, sopra outra burbulla.",
+     "es": "En el centro, un pez azul de ojos grandes toca con la nariz una burbuja que estalla en rayitas («pop»). Pone cara de sorpresa. Lúa, al lado, sopla otra burbuja."
+    },
+    "narracion": {
+     "gl": "O peixiño ve a burbulla e sae disparado: cre que é outro peixe! Movendo a cola sen parar, quere saudalo e dálle co nariz… pop! Xa non está. Lúa ri, sopra outra burbulla e dille ao peixiño:",
+     "es": "El pececito ve la burbuja y sale disparado: ¡cree que es otro pez! Moviendo la cola sin parar, quiere saludarlo y le da con la nariz… ¡pop! Ya no está. Lúa se ríe, sopla otra burbuja y le dice al pececito:"
+    },
+    "lua": {
+     "en": "Hello, little fish! Swim, swim, little fish!",
+     "gl": "Ola, peixiño! Nada, nada, peixiño!",
+     "es": "¡Hola, pececito! ¡Nada, nada, pececito!"
+    },
+    "onomatopeia": "Splash, splash!",
+    "crowd": {
+     "nivel1": {
+      "en": "Where is the fish? Touch the little fish's tail!",
+      "gl": "Onde está o peixe? Toca a cola do peixiño!",
+      "es": "¿Dónde está el pez? ¡Toca la cola del pececito!",
+      "axuda": {
+       "gl": "Pregunta de base da lámina: faise sempre e pódese volver a ela. Se o neno ou a nena non atopa o sitio, a persoa adulta sinálao co seu dedo e agarda.",
+       "es": "Pregunta de base de la lámina: se hace siempre y se puede volver a ella. Si el niño o la niña no encuentra el sitio, la persona adulta lo señala con su dedo y espera."
+      }
+     },
+     "nivel2": {
+      "en": "Can you swim like the fish? Show me your hands! Splash, splash!",
+      "gl": "Podes nadar coma o peixe? Amósame as mans! Chap, chap!",
+      "es": "¿Puedes nadar como el pez? ¡Enséñame las manos! ¡Chap, chap!",
+      "axuda": {
+       "gl": "Despois do nivel 1. A persoa adulta fai o xesto primeiro, grande e amodo (palmadas rítmicas e suaves sobre os muslos); o neno ou a nena imítao se quere.",
+       "es": "Después del nivel 1. La persona adulta hace el gesto primero, grande y despacio (palmadas rítmicas y suaves sobre los muslos); el niño o la niña lo imita si quiere."
+      }
+     },
+     "nivel3": {
+      "en": "Do you splash in the bath, like the little fish?",
+      "gl": "Ti tamén chapoteas no baño, coma o peixiño?",
+      "es": "¿Tú también chapoteas en el baño, como el pececito?",
+      "axuda": {
+       "gl": "Só de cando en vez, se o neno ou a nena segue con ganas; se non, vólvese ao nivel 1. Vale calquera resposta: un xesto, unha palabra en galego, en castelán ou en inglés.",
+       "es": "Solo de vez en cuando, si el niño o la niña sigue con ganas; si no, se vuelve al nivel 1. Vale cualquier respuesta: un gesto, una palabra en gallego, en castellano o en inglés."
+      }
+     }
+    },
+    "espera": {
+     "gl": "Primeiro tempo: calar de 3 a 5 segundos, mirando a lámina, mentres se modela o aleteo coas mans sobre os xeonllos. Segundo tempo: no turno seguinte, devolver a resposta co recast que corresponda. Terceiro tempo: outra espera curta antes de celebrar.",
+     "es": "Primer tiempo: callar de 3 a 5 segundos, mirando la lámina, mientras se modela el aleteo con las manos sobre las rodillas. Segundo tiempo: en el turno siguiente, devolver la respuesta con el recast que corresponda. Tercer tiempo: otra espera corta antes de celebrar."
+    },
+    "recast": {
+     "silencio": {
+      "en": "You are swimming so fast! Splash, splash! A fast little fish!",
+      "gl": "Estás nadando moi rápido! Chap, chap! Un peixiño rápido!",
+      "es": "¡Estás nadando muy rápido! ¡Chap, chap! ¡Un pececito rápido!"
+     },
+     "linguaCasa": {
+      "en": "A little blue fish swimming in the water!",
+      "gl": "Un peixiño azul nadando na auga!",
+      "es": "¡Un pececito azul nadando en el agua!"
+     },
+     "aproximacion": {
+      "en": "Yes, fish! A little blue fish! Splash, splash!",
+      "gl": "Si, peixe! Un peixiño azul! Chap, chap!",
+      "es": "¡Sí, pez! ¡Un pececito azul! ¡Chap, chap!"
+     }
+    },
+    "imaxe": "assets/brand/contos/his001_2.png"
+   },
+   {
+    "papel": "desenlace",
+    "dibujo": {
+     "gl": "Lúa e o peixiño fronte a fronte, co nariz do peixe apoiado no nariz de Lúa. O peixe abre moitísimo os ollos. Arredor, tres estrelliñas de burbullas estouradas.",
+     "es": "Lúa y el pececito frente a frente, con la nariz del pez apoyada en la nariz de Lúa. El pez abre muchísimo los ojos. Alrededor, tres estrellitas de burbujas estalladas."
+    },
+    "narracion": {
+     "gl": "O peixiño perdeu todo o medo. Lúa sopra tres burbullas e o peixiño cóntaas co nariz: unha, pop; dúas, pop; tres, pop! Despois toca o nariz de Lúa… e non fai pop! Que sorpresa! Rin os dous e Lúa di:",
+     "es": "El pececito ha perdido todo el miedo. Lúa sopla tres burbujas y el pececito las cuenta con la nariz: una, ¡pop!; dos, ¡pop!; tres, ¡pop! Después toca la nariz de Lúa… ¡y no hace pop! ¡Qué sorpresa! Los dos se ríen y Lúa dice:"
+    },
+    "lua": {
+     "en": "Bye-bye, sweet fish! Splash, splash! Happy fish!",
+     "gl": "Adeus, peixiño querido! Chap, chap! Peixe feliz!",
+     "es": "¡Adiós, pececito querido! ¡Chap, chap! ¡Pez feliz!"
+    },
+    "onomatopeia": "Pop, pop, pop!",
+    "crowd": {
+     "nivel1": {
+      "en": "Touch Lúa's nose! And now touch the fish's nose!",
+      "gl": "Toca o nariz de Lúa! E agora toca o nariz do peixe!",
+      "es": "¡Toca la nariz de Lúa! ¡Y ahora toca la nariz del pez!",
+      "axuda": {
+       "gl": "Pregunta de base da lámina: faise sempre e pódese volver a ela. Se o neno ou a nena non atopa o sitio, a persoa adulta sinálao co seu dedo e agarda.",
+       "es": "Pregunta de base de la lámina: se hace siempre y se puede volver a ella. Si el niño o la niña no encuentra el sitio, la persona adulta lo señala con su dedo y espera."
+      }
+     },
+     "nivel2": {
+      "en": "Let's blow big round bubbles! Blow with your mouth: Pop, pop, pop!",
+      "gl": "Imos facer burbullas grandes e redondas! Sopra coa boca: pop, pop, pop!",
+      "es": "¡Vamos a hacer burbujas grandes y redondas! Sopla con la boca: ¡pop, pop, pop!",
+      "axuda": {
+       "gl": "Despois do nivel 1. A persoa adulta fai o xesto primeiro, grande e amodo (soprar burbullas coa boca redonda); o neno ou a nena imítao se quere.",
+       "es": "Después del nivel 1. La persona adulta hace el gesto primero, grande y despacio (soplar burbujas con la boca redonda); el niño o la niña lo imita si quiere."
+      }
+     },
+     "nivel3": {
+      "en": "Lúa loves the fish. Can you give yourself a big, warm hug?",
+      "gl": "Lúa quere moito ao peixe. Podes darte unha aperta grande e quentiña?",
+      "es": "Lúa quiere mucho al pez. ¿Puedes darte un abrazo grande y calentito?",
+      "axuda": {
+       "gl": "Só de cando en vez, se o neno ou a nena segue con ganas; se non, vólvese ao nivel 1. Vale calquera resposta: un xesto, unha palabra en galego, en castelán ou en inglés.",
+       "es": "Solo de vez en cuando, si el niño o la niña sigue con ganas; si no, se vuelve al nivel 1. Vale cualquier respuesta: un gesto, una palabra en gallego, en castellano o en inglés."
+      }
+     }
+    },
+    "espera": {
+     "gl": "Primeiro tempo: calar de 3 a 5 segundos, mirando a lámina, despois de facer o son «Pop, pop». Segundo tempo: no turno seguinte, devolver a resposta co recast que corresponda. Terceiro tempo: outra espera curta antes de celebrar.",
+     "es": "Primer tiempo: callar de 3 a 5 segundos, mirando la lámina, después de hacer el sonido «Pop, pop». Segundo tiempo: en el turno siguiente, devolver la respuesta con el recast que corresponda. Tercer tiempo: otra espera corta antes de celebrar."
+    },
+    "recast": {
+     "silencio": {
+      "en": "What a wonderful hug! Lúa is so happy with her little friend! Splash, splash!",
+      "gl": "Que aperta tan bonita! Lúa está moi contenta co seu amiguiño! Chap, chap!",
+      "es": "¡Qué abrazo tan bonito! ¡Lúa está muy contenta con su amiguito! ¡Chap, chap!"
+     },
+     "linguaCasa": {
+      "en": "A big bubble that goes pop! Pop, pop, pop! Bye-bye, fish!",
+      "gl": "Unha burbulla grande que fai pop! Pop, pop, pop! Adeus, peixe!",
+      "es": "¡Una burbuja grande que hace pop! ¡Pop, pop, pop! ¡Adiós, pez!"
+     },
+     "aproximacion": {
+      "en": "Yes, fish! Happy fish! Splash, splash!",
+      "gl": "Si, peixe! Peixe feliz! Chap, chap!",
+      "es": "¡Sí, pez! ¡Pez feliz! ¡Chap, chap!"
+     }
+    },
+    "imaxe": "assets/brand/contos/his001_3.png"
+   }
+  ],
+  "fonte": "biblioteca-cuentos-dialogicos-bilingues.txt:354-389",
+  "ensina": {
+   "es": "Una burbuja hace pop cuando la tocas; un pez o una nariz, no.",
+   "gl": "Unha burbulla fai pop cando a tocas; un peixe ou un nariz, non."
+  }
+ },
+ "HIS-019": {
+  "id": "HIS-019",
+  "cohorte": "2_3",
+  "unidade": "T2.U2",
+  "titulo": {
+   "gl": "A folla que cae",
+   "es": "La hoja que cae",
+   "en": "The Falling Leaf"
+  },
+  "parametros": {
+   "escenario": "ESC-04",
+   "desafio": {
+    "gl": "Descubrimento inesperado: Lúa quere un asento brando e cunha folla, ou con dúas, o chan segue duro.",
+    "es": "Descubrimiento inesperado: Lúa quiere un asiento blando y con una hoja, o con dos, el suelo sigue duro."
+   },
+   "accion": "ACT-06",
+   "resolucion": {
+    "gl": "Paso ao repouso e á calma: Lúa xunta moitas follas, húndese no montón brando e descansa.",
+    "es": "Transición al reposo y a la calma: Lúa junta muchas hojas, se hunde en el montón blando y descansa."
+   }
+  },
+  "palabrasDiana": [
+   "leaf",
+   "drop"
+  ],
+  "fraseLua": {
+   "en": "Whoosh! The leaves drop, drop!",
+   "gl": "Whoosh! As follas caen, caen!",
+   "es": "¡Whoosh! ¡Las hojas caen, caen!"
+  },
+  "laminas": [
+   {
+    "papel": "planteamento",
+    "dibujo": {
+     "gl": "Céspede e terra, e unha árbore grande con follas laranxas. Lúa sentada no chan sobre unha soa folla laranxa, con cara de que está duro.",
+     "es": "Césped y tierra, y un árbol grande con hojas naranjas. Lúa sentada en el suelo sobre una sola hoja naranja, con cara de que está duro."
+    },
+    "narracion": {
+     "gl": "É outono no parque. Lúa quere sentar, pero o chan está duro. De súpeto cáelle unha folla na cabeza! Pona no chan e senta nela: ai!, segue duro. Lúa di:",
+     "es": "Es otoño en el parque. Lúa quiere sentarse, pero el suelo está duro. ¡De repente le cae una hoja en la cabeza! La pone en el suelo y se sienta encima: ¡ay!, sigue duro. Lúa dice:"
+    },
+    "lua": {
+     "en": "Oh! A leaf! Drop!",
+     "gl": "Oh! Unha folla! Caeu!",
+     "es": "¡Oh! ¡Una hoja! ¡Ha caído!"
+    },
+    "onomatopeia": "Whoosh, whoosh!",
+    "crowd": {
+     "nivel1": {
+      "en": "Where is the leaf? Touch the orange leaf!",
+      "gl": "Onde está a folla? Toca a folla laranxa!",
+      "es": "¿Dónde está la hoja? ¡Toca la hoja naranja!",
+      "axuda": {
+       "gl": "Pregunta de base da lámina: faise sempre e pódese volver a ela. Se o neno ou a nena non atopa o sitio, a persoa adulta sinálao co seu dedo e agarda.",
+       "es": "Pregunta de base de la lámina: se hace siempre y se puede volver a ella. Si el niño o la niña no encuentra el sitio, la persona adulta lo señala con su dedo y espera."
+      }
+     },
+     "nivel2": {
+      "en": "Can you look up like Lúa? Up, up!",
+      "gl": "Podes mirar para arriba coma Lúa? Arriba, arriba!",
+      "es": "¿Puedes mirar hacia arriba como Lúa? ¡Arriba, arriba!",
+      "axuda": {
+       "gl": "Despois do nivel 1. A persoa adulta fai o xesto primeiro, grande e amodo (levantar a cabeza e mirar ao teito); o neno ou a nena imítao se quere.",
+       "es": "Después del nivel 1. La persona adulta hace el gesto primero, grande y despacio (levantar la cabeza y mirar al techo); el niño o la niña lo imita si quiere."
+      }
+     },
+     "nivel3": {
+      "en": "Do you see leaves in the park?",
+      "gl": "Ves follas no parque?",
+      "es": "¿Ves hojas en el parque?",
+      "axuda": {
+       "gl": "Só de cando en vez, se o neno ou a nena segue con ganas; se non, vólvese ao nivel 1. Vale calquera resposta: un xesto, unha palabra en galego, en castelán ou en inglés.",
+       "es": "Solo de vez en cuando, si el niño o la niña sigue con ganas; si no, se vuelve al nivel 1. Vale cualquier respuesta: un gesto, una palabra en gallego, en castellano o en inglés."
+      }
+     }
+    },
+    "espera": {
+     "gl": "Primeiro tempo: calar de 3 a 5 segundos, mirando a lámina, co dedo preto da folla, sen tocala. Segundo tempo: no turno seguinte, devolver a resposta co recast que corresponda. Terceiro tempo: outra espera curta antes de celebrar.",
+     "es": "Primer tiempo: callar de 3 a 5 segundos, mirando la lámina, con el dedo cerca de la hoja, sin tocarla. Segundo tiempo: en el turno siguiente, devolver la respuesta con el recast que corresponda. Tercer tiempo: otra espera corta antes de celebrar."
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look! A leaf! The leaf drops on Lúa's head!",
+      "gl": "Mira! Unha folla! A folla cae na cabeza de Lúa!",
+      "es": "¡Mira! ¡Una hoja! ¡La hoja cae en la cabeza de Lúa!"
+     },
+     "linguaCasa": {
+      "en": "Yes! A leaf! An orange leaf!",
+      "gl": "Si! Unha folla! Unha folla laranxa!",
+      "es": "¡Sí! ¡Una hoja! ¡Una hoja naranja!"
+     },
+     "aproximacion": {
+      "en": "Yes, leaf! The leaf drops!",
+      "gl": "Si, folla! A folla cae!",
+      "es": "¡Sí, hoja! ¡La hoja cae!"
+     }
+    },
+    "imaxe": "assets/brand/contos/his019_1.png"
+   },
+   {
+    "papel": "nó",
+    "dibujo": {
+     "gl": "Liñas brancas de vento. Follas laranxas caendo en curva. Lúa cos brazos abertos arrastra follas ata un montón que vai medrando.",
+     "es": "Líneas blancas de viento. Hojas naranjas cayendo en curva. Lúa con los brazos abiertos arrastra hojas hasta un montón que va creciendo."
+    },
+    "narracion": {
+     "gl": "Lúa pon dúas follas e senta: duro! Entón sopra o vento: fuuu! Caen moitas, unha, outra e outra. Lúa abre os brazos e comeza a xuntalas todas nun montón. Di:",
+     "es": "Lúa pone dos hojas y se sienta: ¡duro! Entonces sopla el viento: ¡fuuu! Caen muchas, una, otra y otra. Lúa abre los brazos y empieza a juntarlas todas en un montón. Dice:"
+    },
+    "lua": {
+     "en": "Whoosh! The leaves drop, drop!",
+     "gl": "Whoosh! As follas caen, caen!",
+     "es": "¡Whoosh! ¡Las hojas caen, caen!"
+    },
+    "onomatopeia": "Whoosh, whoosh!",
+    "crowd": {
+     "nivel1": {
+      "en": "Where is a big leaf? Touch it!",
+      "gl": "Onde hai unha folla grande? Tócaa!",
+      "es": "¿Dónde hay una hoja grande? ¡Tócala!",
+      "axuda": {
+       "gl": "Pregunta de base da lámina: faise sempre e pódese volver a ela. Se o neno ou a nena non atopa o sitio, a persoa adulta sinálao co seu dedo e agarda.",
+       "es": "Pregunta de base de la lámina: se hace siempre y se puede volver a ella. Si el niño o la niña no encuentra el sitio, la persona adulta lo señala con su dedo y espera."
+      }
+     },
+     "nivel2": {
+      "en": "Can you fall like the leaf? Down, down, down!",
+      "gl": "Podes caer coma a folla? Abaixo, abaixo!",
+      "es": "¿Puedes caer como la hoja? ¡Abajo, abajo!",
+      "axuda": {
+       "gl": "Despois do nivel 1. A persoa adulta fai o xesto primeiro, grande e amodo (os brazos estirados facendo ondas amplas no aire); o neno ou a nena imítao se quere.",
+       "es": "Después del nivel 1. La persona adulta hace el gesto primero, grande y despacio (los brazos estirados trazando ondas amplias en el aire); el niño o la niña lo imita si quiere."
+      }
+     },
+     "nivel3": {
+      "en": "Is it windy outside today?",
+      "gl": "Hoxe vai vento fóra?",
+      "es": "¿Hoy hace viento fuera?",
+      "axuda": {
+       "gl": "Só de cando en vez, se o neno ou a nena segue con ganas; se non, vólvese ao nivel 1. Vale calquera resposta: un xesto, unha palabra en galego, en castelán ou en inglés.",
+       "es": "Solo de vez en cuando, si el niño o la niña sigue con ganas; si no, se vuelve al nivel 1. Vale cualquier respuesta: un gesto, una palabra en gallego, en castellano o en inglés."
+      }
+     }
+    },
+    "espera": {
+     "gl": "Primeiro tempo: calar de 3 a 5 segundos, mirando a lámina, cos brazos parados no aire despois do «whoosh». Segundo tempo: no turno seguinte, devolver a resposta co recast que corresponda. Terceiro tempo: outra espera curta antes de celebrar.",
+     "es": "Primer tiempo: callar de 3 a 5 segundos, mirando la lámina, con los brazos parados en el aire después del «whoosh». Segundo tiempo: en el turno siguiente, devolver la respuesta con el recast que corresponda. Tercer tiempo: otra espera corta antes de celebrar."
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look! The leaves drop! Whoosh, whoosh!",
+      "gl": "Mira! As follas caen! Whoosh, whoosh!",
+      "es": "¡Mira! ¡Las hojas caen! ¡Whoosh, whoosh!"
+     },
+     "linguaCasa": {
+      "en": "Yes! Wind! The leaves drop!",
+      "gl": "Si! Vento! As follas caen!",
+      "es": "¡Sí! ¡Viento! ¡Las hojas caen!"
+     },
+     "aproximacion": {
+      "en": "Yes, drop! Drop, drop, leaf!",
+      "gl": "Si, cae! Cae, cae, folla!",
+      "es": "¡Sí, cae! ¡Cae, cae, hoja!"
+     }
+    },
+    "imaxe": "assets/brand/contos/his019_2.png"
+   },
+   {
+    "papel": "desenlace",
+    "dibujo": {
+     "gl": "Montón grande de follas laranxas do que só saen as orellas e o rabo de Lúa. Unha folliña baixa nunha liña curva e pousa nunha orella.",
+     "es": "Montón grande de hojas naranjas del que solo salen las orejas y el rabo de Lúa. Una hojita baja en una línea curva y se posa en una oreja."
+    },
+    "narracion": {
+     "gl": "Lúa senta no montón e… plof! Que brando! Afúndese tanto que só se lle ven as orellas e o rabo. Unha folliña baixa amodo e pousa xusto na punta dunha orella. Lúa di:",
+     "es": "Lúa se sienta en el montón y… ¡plof! ¡Qué blandito! Se hunde tanto que solo se le ven las orejas y el rabo. Una hojita baja despacio y se posa justo en la punta de una oreja. Lúa dice:"
+    },
+    "lua": {
+     "en": "Shhh... Drop, little leaf.",
+     "gl": "Chis... Cae, folliña.",
+     "es": "Chis... Cae, hojita."
+    },
+    "onomatopeia": "Whoosh, whoosh!",
+    "crowd": {
+     "nivel1": {
+      "en": "Where is the little leaf? Touch it!",
+      "gl": "Onde está a folliña? Tócaa!",
+      "es": "¿Dónde está la hojita? ¡Tócala!",
+      "axuda": {
+       "gl": "Pregunta de base da lámina: faise sempre e pódese volver a ela. Se o neno ou a nena non atopa o sitio, a persoa adulta sinálao co seu dedo e agarda.",
+       "es": "Pregunta de base de la lámina: se hace siempre y se puede volver a ella. Si el niño o la niña no encuentra el sitio, la persona adulta lo señala con su dedo y espera."
+      }
+     },
+     "nivel2": {
+      "en": "Let's be a leaf! Down, down, slowly... and rest.",
+      "gl": "Imos ser unha folla! Abaixo, abaixo, amodo... e descansar.",
+      "es": "¡Vamos a ser una hoja! Abajo, abajo, despacio... y a descansar.",
+      "axuda": {
+       "gl": "Despois do nivel 1. A persoa adulta fai o xesto primeiro, grande e amodo (baixar as mans amodo, coma unha folla, ata o colo); o neno ou a nena imítao se quere.",
+       "es": "Después del nivel 1. La persona adulta hace el gesto primero, grande y despacio (bajar las manos despacio, como una hoja, hasta el regazo); el niño o la niña lo imita si quiere."
+      }
+     },
+     "nivel3": {
+      "en": "Do you like to rest after playing?",
+      "gl": "Gústache descansar despois de xogar?",
+      "es": "¿Te gusta descansar después de jugar?",
+      "axuda": {
+       "gl": "Só de cando en vez, se o neno ou a nena segue con ganas; se non, vólvese ao nivel 1. Vale calquera resposta: un xesto, unha palabra en galego, en castelán ou en inglés.",
+       "es": "Solo de vez en cuando, si el niño o la niña sigue con ganas; si no, se vuelve al nivel 1. Vale cualquier respuesta: un gesto, una palabra en gallego, en castellano o en inglés."
+      }
+     }
+    },
+    "espera": {
+     "gl": "Primeiro tempo: calar de 3 a 5 segundos, mirando a lámina, coas mans baixando amodo ata o colo. Segundo tempo: no turno seguinte, devolver a resposta co recast que corresponda. Terceiro tempo: outra espera curta antes de celebrar.",
+     "es": "Primer tiempo: callar de 3 a 5 segundos, mirando la lámina, con las manos bajando despacio hasta el regazo. Segundo tiempo: en el turno siguiente, devolver la respuesta con el recast que corresponda. Tercer tiempo: otra espera corta antes de celebrar."
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look! The little leaf drops. Slowly, slowly.",
+      "gl": "Mira! A folliña cae. Amodo, amodo.",
+      "es": "¡Mira! La hojita cae. Despacio, despacio."
+     },
+     "linguaCasa": {
+      "en": "Yes! Lúa rests on the leaves. Shhh.",
+      "gl": "Si! Lúa descansa nas follas. Chis.",
+      "es": "¡Sí! Lúa descansa en las hojas. Chis."
+     },
+     "aproximacion": {
+      "en": "Yes, leaf! The leaf drops down.",
+      "gl": "Si, folla! A folla cae ao chan.",
+      "es": "¡Sí, hoja! La hoja cae al suelo."
+     }
+    },
+    "imaxe": "assets/brand/contos/his019_3.png"
+   }
+  ],
+  "fonte": "biblioteca-cuentos-dialogicos-bilingues.txt:13-57,107-151,158-162",
+  "ensina": {
+   "es": "Una hoja sola no ablanda el suelo; muchas juntas, sí.",
+   "gl": "Unha folla soa non fai brando o chan; moitas xuntas, si."
+  }
+ },
+ "HIS-083": {
+  "id": "HIS-083",
+  "cohorte": "4_6",
+  "unidade": "T3.U4.2",
+  "titulo": {
+   "gl": "O cabaliño que non se deixa levar",
+   "es": "El caballito que no se deja llevar",
+   "en": "The Seahorse That Holds On"
+  },
+  "parametros": {
+   "escenario": "ESC-06",
+   "desafio": {
+    "gl": "Descubrimento: cando o mar se revolve, a corrente leva a Lúa, e o cabaliño queda no seu sitio.",
+    "es": "Descubrimiento: cuando el mar se revuelve, la corriente se lleva a Lúa, y el caballito se queda en su sitio."
+   },
+   "accion": "ACT-06",
+   "resolucion": {
+    "gl": "Abrazo e contacto de apego: Lúa agárrase á mesma alga ca el e, coa calma, o cabaliño enrosca o rabo no seu dedo.",
+    "es": "Abrazo y contacto de apego: Lúa se agarra a la misma alga que él y, con la calma, el caballito enrosca la cola en su dedo."
+   }
+  },
+  "palabrasDiana": [
+   "stormy",
+   "windy",
+   "Share"
+  ],
+  "fraseLua": {
+   "en": "It is stormy up there! The shell will protect you!",
+   "gl": "Arriba hai treboada! A cuncha vaite protexer!",
+   "es": "¡Arriba hay tormenta! ¡La concha te va a proteger!"
+  },
+  "laminas": [
+   {
+    "papel": "motivacion",
+    "dibujo": {
+     "gl": "Fondo do mar azul claro e area lisa, cunha cuncha rosa grande e algas verdes. Lúa coas gafas de mergullo e un cabaliño de mar laranxa de rabo enroscado, cara a cara. Na parte alta, a superficie con ondas escuras.",
+     "es": "Fondo del mar azul claro y arena lisa, con una concha rosa grande y algas verdes. Lúa con las gafas de buceo y un caballito de mar naranja de cola enroscada, cara a cara. En la parte alta, la superficie con olas oscuras."
+    },
+    "narracion": {
+     "gl": "Lúa mergúllase no mar e atopa o seu amigo, un cabaliño de mar laranxa co rabo enroscado. Xogan a dar voltas entre as algas e unha cuncha rosa. Pero arriba as ondas móvense moito. Lúa di:",
+     "es": "Lúa se sumerge en el mar y encuentra a su amigo, un caballito de mar naranja con la cola enroscada. Juegan a dar vueltas entre las algas y una concha rosa. Pero arriba las olas se mueven mucho. Lúa dice:"
+    },
+    "lua": {
+     "en": "Hello, little seahorse! Look up! It is windy up there!",
+     "gl": "Ola, cabaliño de mar! Mira arriba! Alí arriba vai vento!",
+     "es": "¡Hola, caballito de mar! ¡Mira arriba! ¡Allí arriba hace viento!"
+    },
+    "onomatopeia": "Whoosh, whoosh!",
+    "crowd": {
+     "nivel1": {
+      "en": "Where is the orange seahorse? Touch its curly tail!",
+      "gl": "Onde está o cabaliño de mar laranxa? Toca o seu rabo enroscado!",
+      "es": "¿Dónde está el caballito de mar naranja? ¡Toca su cola enroscada!",
+      "axuda": {
+       "gl": "Debuxa ti unha espiral no aire co dedo e agarda.",
+       "es": "Dibuja tú una espiral en el aire con el dedo y espera."
+      }
+     },
+     "nivel2": {
+      "en": "Can you move your arms like big waves? Whoosh, whoosh!",
+      "gl": "Podes mover os brazos coma ondas grandes? Fuuu, fuuu!",
+      "es": "¿Puedes mover los brazos como olas grandes? ¡Fuuu, fuuu!",
+      "axuda": {
+       "gl": "Fai ti ondas amplas cos dous brazos, de lado a lado.",
+       "es": "Haz tú olas amplias con los dos brazos, de lado a lado."
+      }
+     },
+     "nivel3": {
+      "en": "Have you been to the beach on a windy day?",
+      "gl": "Estiveches na praia nun día de vento?",
+      "es": "¿Has estado en la playa en un día de viento?",
+      "axuda": {
+       "gl": "Asente e nega coa cabeza e agarda a resposta.",
+       "es": "Asiente y niega con la cabeza y espera la respuesta."
+      }
+     }
+    },
+    "espera": {
+     "gl": "Tres tempos. (1) Fai a pregunta e cala de 3 a 5 segundos, cos brazos quietos despois da última onda. (2) Se chega resposta —un xesto, un son ou unha palabra—, devólvea ben dita no turno seguinte. (3) Agarda uns 3 segundos máis antes de celebrar ou de pasar á pregunta seguinte.",
+     "es": "Tres tiempos. (1) Haz la pregunta y calla de 3 a 5 segundos, con los brazos quietos después de la última ola. (2) Si llega respuesta —un gesto, un sonido o una palabra—, devuélvela bien dicha en el turno siguiente. (3) Espera unos 3 segundos más antes de celebrar o de pasar a la pregunta siguiente."
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, big waves up there. Whoosh, whoosh! It is windy.",
+      "gl": "Mira, ondas grandes alí arriba. Fuuu, fuuu! Vai vento.",
+      "es": "Mira, olas grandes allí arriba. ¡Fuuu, fuuu! Hace viento."
+     },
+     "linguaCasa": {
+      "en": "Yes, waves! It is windy and the waves are big.",
+      "gl": "Si, ondas! Vai vento e as ondas son grandes.",
+      "es": "¡Sí, olas! Hace viento y las olas son grandes."
+     },
+     "aproximacion": {
+      "en": "Yes, seahorse! An orange seahorse with a curly tail.",
+      "gl": "Si, cabaliño de mar! Un cabaliño laranxa co rabo enroscado.",
+      "es": "¡Sí, caballito de mar! Un caballito naranja con la cola enroscada."
+     }
+    },
+    "imaxe": "assets/brand/contos/his083_1.png"
+   },
+   {
+    "papel": "peripecia",
+    "dibujo": {
+     "gl": "As algas verdes inclinadas todas cara a un lado pola corrente. Lúa patas arriba, dando voltas, coas gafas torcidas. O cabaliño non se ve.",
+     "es": "Las algas verdes inclinadas todas hacia un lado por la corriente. Lúa patas arriba, dando vueltas, con las gafas torcidas. El caballito no se ve."
+    },
+    "narracion": {
+     "gl": "Agora a auga revólvese tamén abaixo. Fuuu! As algas dobran, a area levántase en remuíños e a corrente leva a Lúa coma unha pelota. Ela dá voltas e voltas, e xa non ve o seu amigo. Onde estará? Lúa chama:",
+     "es": "Ahora el agua se revuelve también abajo. ¡Fuuu! Las algas se doblan, la arena se levanta en remolinos y la corriente se lleva a Lúa como una pelota. Ella da vueltas y vueltas, y ya no ve a su amigo. ¿Dónde estará? Lúa llama:"
+    },
+    "lua": {
+     "en": "Whoosh! A stormy sea! Seahorse? Where are you?",
+     "gl": "Fuuu! Un mar de treboada! Cabaliño? Onde estás?",
+     "es": "¡Fuuu! ¡Un mar de tormenta! ¿Caballito? ¿Dónde estás?"
+    },
+    "onomatopeia": "Whoosh, whoosh!",
+    "crowd": {
+     "nivel1": {
+      "en": "Where are the green algae? Touch the longest one!",
+      "gl": "Onde están as algas verdes? Toca a máis longa!",
+      "es": "¿Dónde están las algas verdes? ¡Toca la más larga!",
+      "axuda": {
+       "gl": "Pasa o dedo polas algas sen parar en ningunha.",
+       "es": "Pasa el dedo por las algas sin pararte en ninguna."
+      }
+     },
+     "nivel2": {
+      "en": "Can you sway like the algae in the storm? Whoosh... whoosh!",
+      "gl": "Podes abanearte coma as algas na treboada? Fuuu... fuuu!",
+      "es": "¿Puedes balancearte como las algas en la tormenta? Fuuu... ¡fuuu!",
+      "axuda": {
+       "gl": "Abanea ti o corpo enteiro dun lado ao outro cos brazos arriba.",
+       "es": "Balancea tú el cuerpo entero de un lado a otro con los brazos arriba."
+      }
+     },
+     "nivel3": {
+      "en": "What do you do at home when it is stormy outside?",
+      "gl": "Que fas na casa cando fóra hai treboada?",
+      "es": "¿Qué haces en casa cuando fuera hay tormenta?",
+      "axuda": {
+       "gl": "Mira cara á fiestra e agarda.",
+       "es": "Mira hacia la ventana y espera."
+      }
+     }
+    },
+    "espera": {
+     "gl": "Tres tempos. (1) Fai a pregunta e cala de 3 a 5 segundos, co corpo quieto despois de abanearte. (2) Se chega resposta —un xesto, un son ou unha palabra—, devólvea ben dita no turno seguinte. (3) Agarda uns 3 segundos máis antes de celebrar ou de pasar á pregunta seguinte.",
+     "es": "Tres tiempos. (1) Haz la pregunta y calla de 3 a 5 segundos, con el cuerpo quieto después de balancearte. (2) Si llega respuesta —un gesto, un sonido o una palabra—, devuélvela bien dicha en el turno siguiente. (3) Espera unos 3 segundos más antes de celebrar o de pasar a la pregunta siguiente."
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, the algae go whoosh, whoosh. A stormy sea!",
+      "gl": "Mira, as algas fan fuuu, fuuu. Un mar de treboada!",
+      "es": "Mira, las algas hacen fuuu, fuuu. ¡Un mar de tormenta!"
+     },
+     "linguaCasa": {
+      "en": "Yes, it is gone! The seahorse is gone in the stormy sea.",
+      "gl": "Si, marchou! O cabaliño desapareceu no mar de treboada.",
+      "es": "¡Sí, se fue! El caballito desapareció en el mar de tormenta."
+     },
+     "aproximacion": {
+      "en": "Yes, stormy! A stormy sea.",
+      "gl": "Si, treboada! Un mar de treboada.",
+      "es": "¡Sí, tormenta! Un mar de tormenta."
+     }
+    },
+    "imaxe": "assets/brand/contos/his083_2.png"
+   },
+   {
+    "papel": "climax",
+    "dibujo": {
+     "gl": "Detrás dunha cuncha rosa grande, o cabaliño laranxa co rabo enroscado nunha alga verde, dereito e tranquilo. Lúa, ao lado, agarrada á mesma alga coas dúas mans, cos pés flotando.",
+     "es": "Detrás de una concha rosa grande, el caballito naranja con la cola enroscada en un alga verde, derecho y tranquilo. Lúa, al lado, agarrada a la misma alga con las dos manos, con los pies flotando."
+    },
+    "narracion": {
+     "es": "¡Allí está, tan tranquilo, detrás de la concha, que frena el agua! Además tiene la cola enroscada en un alga, como quien se sujeta a un pasamanos. Lúa se pone a su lado y se agarra a la misma alga con las dos manos. ¡Ya no da vueltas! Y dice:",
+     "gl": "Alí está, tan tranquilo, detrás da cuncha, que frea a auga! Ademais ten o rabo enroscado nunha alga, coma quen se suxeita a un pasamáns. Lúa ponse ao seu lado e agárrase á mesma alga coas dúas mans. Xa non dá voltas! E di:"
+    },
+    "lua": {
+     "en": "There you are! It is stormy up there! The shell will protect you!",
+     "gl": "Aí estás! Arriba hai treboada! A cuncha vaite protexer!",
+     "es": "¡Ahí estás! ¡Arriba hay tormenta! ¡La concha te va a proteger!"
+    },
+    "onomatopeia": "Whoosh, whoosh!",
+    "crowd": {
+     "nivel1": {
+      "en": "Look closely! What is the seahorse holding? Touch it!",
+      "gl": "Mira ben! A que se agarra o cabaliño? Tócao!",
+      "es": "¡Mira bien! ¿A qué se agarra el caballito? ¡Tócalo!",
+      "axuda": {
+       "gl": "Sinala o rabo do cabaliño e agarda.",
+       "es": "Señala la cola del caballito y espera."
+      }
+     },
+     "nivel2": {
+      "en": "Can you hold on tight like the seahorse? Hold, hold!",
+      "gl": "Podes agarrarte forte coma o cabaliño? Forte, forte!",
+      "es": "¿Puedes agarrarte fuerte como el caballito? ¡Fuerte, fuerte!",
+      "axuda": {
+       "gl": "Agarra ti a beira da cadeira coas dúas mans e abanea o corpo.",
+       "es": "Agarra tú el borde de la silla con las dos manos y balancea el cuerpo."
+      }
+     },
+     "nivel3": {
+      "en": "Where is your cozy place at home?",
+      "gl": "Cal é o teu recuncho quentiño na casa?",
+      "es": "¿Cuál es tu rincón calentito en casa?",
+      "axuda": {
+       "gl": "Fai o xesto de taparte cunha manta e agarda.",
+       "es": "Haz el gesto de taparte con una manta y espera."
+      }
+     }
+    },
+    "espera": {
+     "gl": "Tres tempos. (1) Fai a pregunta e cala de 3 a 5 segundos, coas mans agarradas forte e quietas. (2) Se chega resposta —un xesto, un son ou unha palabra—, devólvea ben dita no turno seguinte. (3) Agarda uns 3 segundos máis antes de celebrar ou de pasar á pregunta seguinte.",
+     "es": "Tres tiempos. (1) Haz la pregunta y calla de 3 a 5 segundos, con las manos agarradas fuerte y quietas. (2) Si llega respuesta —un gesto, un sonido o una palabra—, devuélvela bien dicha en el turno siguiente. (3) Espera unos 3 segundos más antes de celebrar o de pasar a la pregunta siguiente."
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, the seahorse holds on with its tail.",
+      "gl": "Mira, o cabaliño agárrase co rabo.",
+      "es": "Mira, el caballito se agarra con la cola."
+     },
+     "linguaCasa": {
+      "en": "Yes, the seaweed! The seahorse holds on to the seaweed.",
+      "gl": "Si, a alga! O cabaliño agárrase á alga.",
+      "es": "¡Sí, el alga! El caballito se agarra al alga."
+     },
+     "aproximacion": {
+      "en": "Yes, shell! A big pink shell.",
+      "gl": "Si, cuncha! Unha cuncha rosa e grande.",
+      "es": "¡Sí, concha! Una concha rosa y grande."
+     }
+    },
+    "imaxe": "assets/brand/contos/his083_3.png"
+   },
+   {
+    "papel": "desenlace",
+    "dibujo": {
+     "gl": "Auga tranquila e luminosa; as algas, dereitas. Lúa aínda agarrada a unha alga cunha man, cun só dedo da outra estirado; o cabaliño enrosca o rabo nel. Os dous sorrín.",
+     "es": "Agua tranquila y luminosa; las algas, derechas. Lúa todavía agarrada a un alga con una mano, con un solo dedo de la otra estirado; el caballito enrosca la cola en él. Los dos sonríen."
+    },
+    "narracion": {
+     "gl": "Pouco a pouco a auga acouga, as algas quedan dereitas e o cabaliño solta a súa. Lúa aínda está agarrada, ben forte, por se acaso! El ri e ofrécelle o rabo. Ela solta un dedo, só un, e el enróscase nel. Lúa di:",
+     "es": "Poco a poco el agua se calma, las algas se ponen derechas y el caballito suelta la suya. ¡Lúa todavía está agarrada, bien fuerte, por si acaso! Él se ríe y le ofrece la cola. Ella suelta un dedo, solo uno, y él se enrosca en él. Lúa dice:"
+    },
+    "lua": {
+     "en": "Are you ready? The storm is over! A tail hug!",
+     "gl": "Preparado? A treboada acabou! Unha aperta co rabo!",
+     "es": "¿Preparado? ¡La tormenta se acabó! ¡Un abrazo con la cola!"
+    },
+    "onomatopeia": "Whoosh, whoosh!",
+    "crowd": {
+     "nivel1": {
+      "en": "Touch the seahorse's tail around Lúa's finger!",
+      "gl": "Toca o rabo do cabaliño arredor do dedo de Lúa!",
+      "es": "¡Toca la cola del caballito alrededor del dedo de Lúa!",
+      "axuda": {
+       "gl": "Ensina ti o teu dedo índice e agarda.",
+       "es": "Enseña tú tu dedo índice y espera."
+      }
+     },
+     "nivel2": {
+      "en": "Let's hug with our arms like the curly tail: round and round... hug!",
+      "gl": "Imos abrazar cos brazos coma o rabo enroscado: volta e volta... aperta!",
+      "es": "¡Vamos a abrazar con los brazos como la cola enroscada: vuelta y vuelta... abrazo!",
+      "axuda": {
+       "gl": "Enrosca ti os brazos arredor do corpo amodo e solta.",
+       "es": "Enrosca tú los brazos alrededor del cuerpo despacio y suelta."
+      }
+     },
+     "nivel3": {
+      "en": "Do you remember what the seahorse was holding?",
+      "gl": "Lembras a que se agarraba o cabaliño?",
+      "es": "¿Te acuerdas de a qué se agarraba el caballito?",
+      "axuda": {
+       "gl": "Sinala a alga e agarda, sen nomeala.",
+       "es": "Señala el alga y espera, sin nombrarla."
+      }
+     }
+    },
+    "espera": {
+     "gl": "Tres tempos. (1) Fai a pregunta e cala de 3 a 5 segundos, cos brazos enroscados e en silencio. (2) Se chega resposta —un xesto, un son ou unha palabra—, devólvea ben dita no turno seguinte. (3) Agarda uns 3 segundos máis antes de celebrar ou de pasar á pregunta seguinte.",
+     "es": "Tres tiempos. (1) Haz la pregunta y calla de 3 a 5 segundos, con los brazos enroscados y en silencio. (2) Si llega respuesta —un gesto, un sonido o una palabra—, devuélvela bien dicha en el turno siguiente. (3) Espera unos 3 segundos más antes de celebrar o de pasar a la pregunta siguiente."
+    },
+    "recast": {
+     "silencio": {
+      "en": "Look, a tail hug. Round and round... hug!",
+      "gl": "Mira, unha aperta co rabo. Volta e volta... aperta!",
+      "es": "Mira, un abrazo con la cola. Vuelta y vuelta... ¡abrazo!"
+     },
+     "linguaCasa": {
+      "en": "Yes, a hug! The seahorse hugs Lúa with its tail.",
+      "gl": "Si, unha aperta! O cabaliño aperta a Lúa co rabo.",
+      "es": "¡Sí, un abrazo! El caballito abraza a Lúa con la cola."
+     },
+     "aproximacion": {
+      "en": "Yes, the seaweed! The seahorse held on to the seaweed.",
+      "gl": "Si, a alga! O cabaliño agarrábase á alga.",
+      "es": "¡Sí, el alga! El caballito se agarraba al alga."
+     }
+    },
+    "imaxe": "assets/brand/contos/his083_4.png"
+   }
+  ],
+  "fonte": "biblioteca-cuentos-dialogicos-bilingues.txt:43-47,137-141,160-162,174-185,339-351,390-435",
+  "ensina": {
+   "gl": "Cando a auga se revolve, o cabaliño de mar agárrase co rabo para que non o leve.",
+   "es": "Cuando el agua se revuelve, el caballito de mar se agarra con la cola para que no lo lleve."
+  }
+ }
+}

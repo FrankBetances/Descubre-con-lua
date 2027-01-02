@@ -1196,6 +1196,22 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20270102-2 · Antigravity termina lo pendiente y Claude Code revisa
+Estado: abierta
+> (02/01/2027) «Súbelo, me quedan pocos créditos, vamos a cambiar la forma de trabajo, le vamos a encargar a antigravity neón que termine todo lo que queda pendiente, y tu función serás revisar que lo ha hecho correctamente, dame el prompt para pasárselo a anti Gravity»
+
+Lo que queda pendiente es O-20270102-1. El permiso de subir vale para la rama de trabajo; main y el build siguen cerrados hasta que todo esté terminado.
+Fuente: docs/DEFECTOS_ABIERTOS.md y O-20270102-1 (lo pendiente); docs/COORDINACION-IOS.md, D5 (en el ordenador de Frank no se instala ni se corre nada); docs/PROMPTS_ANTIGRAVITY.md, P19, como modelo.
+
+Dónde se ve: la rama claude/sharp-goldberg-rqb2qb en GitHub y, en la app, Inicio, En casa, Hoy.
+- [x] Los textos, los encargos y los dibujos hechos están en la rama · evidencia: tools/encargo_cuentos/, tools/debuxos_02_a.py a tools/debuxos_02_d.py y docs/capturas/hojas/estado.txt
+- [x] Hay un solo prompt vigente, entero, que no pide nada en el ordenador de Frank · evidencia: docs/PROMPTS_ANTIGRAVITY.md, P20; tools/check_prompt_unico.py, tools/check_prompt_vigente.py y tools/check_prompt_local.py en verde
+- [ ] Fase 1: al tocar GL o ES dentro de una tarjeta de Hoy, cambia al momento, y Claude Code lo ha revisado · evidencia:
+- [ ] Fase 2: los dibujos de 0 a 3 años, revisados por Claude Code · evidencia:
+- [ ] Fase 3: los de 4 a 5 años, revisados · evidencia:
+- [ ] Fase 4: los de 5 a 6 años, revisados · evidencia:
+- [ ] Fase 5: los de los 43 cuentos sueltos, revisados · evidencia:
+
 ## O-20270102-1 · Todas las edades terminadas y un único build al final
 Estado: abierta
 > (02/01/2027) «Termina todas las edades, solo se puede enviar un único build cuando todo esté listo»

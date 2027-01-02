@@ -1,0 +1,27 @@
+CÓMO SE TERMINAN LOS CUENTOS
+
+Qué hay aquí
+  reglas_dibujos.md   Cómo se dibuja. Se lee entero antes de empezar.
+  dibujos/NN.md       Los encargos, del 01 al 35. Cada uno dice sus cuentos y el fichero que se escribe.
+  textos/*.json       Los cuentos en gallego y castellano. En cada página, «debuxo» o «dibujo» es la guía,
+                      «sinalar» lo que se pide tocar y «explicar» lo que se pregunta.
+  personajes/*.txt    Cómo es cada persona, para que salga igual en todas sus páginas.
+  correcciones.txt    Lo que Claude Code ha devuelto. Se arregla antes de seguir.
+  montar.py, svg.py, tiras.py, app_0_2, app_sueltos   Los usa GitHub. No se tocan.
+
+Qué hace GitHub en cada subida que toca un dibujo (.github/workflows/cuentos.yml)
+  1. Pinta los dibujos y deja una hoja por cuento en docs/capturas/hojas.
+  2. Escribe en docs/capturas/hojas/estado.txt cuántos dibujos faltan y cuál es el siguiente.
+  3. Cuando a un grupo no le falta ninguno (0 a 2, 2 a 3, 4 a 5, 5 a 6 años, cuentos sueltos), pone sus
+     cuentos en la app, hace las capturas en docs/capturas/cuentos y pide las voces que falten.
+  4. Lo guarda todo en la rama. Después de cada subida hay que traer la rama con git pull.
+
+Si el flujo Cuentos sale en rojo, casi siempre es un error en el fichero de dibujos que se acaba de subir:
+el registro del paso «Dibujos, hojas y cuentos completos» dice la línea.
+
+Los nombres
+  Cuentos de la semana: tools/debuxos_<edad>_<letra>.py, una función por página, conto_029_s1_1.
+  Sueltos del banco: tools/debuxos_banco_<letra>.py, con el id entero del cuento y el número de página.
+  Microcuentos: tools/debuxos_micro_a.py, con el nombre exacto de «lamina».
+  Biblioteca: tools/laminas_pixel/contos_refeitos.py, que pinta las diez imágenes en píxeles.
+  Todos los debuxos_*.py acaban con su ESCENAS; los ficheros se recogen solos.

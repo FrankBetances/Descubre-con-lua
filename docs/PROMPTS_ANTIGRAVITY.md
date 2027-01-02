@@ -1770,7 +1770,7 @@ CIERRE
 - Informe final a Frank, que empieza así, con números: «De la orden falta: …» (por ejemplo: «de T3, T4, T5 y T7, hechas 2, en curso 1, bloqueadas 1, por esto»). Después, una línea por tarea con su evidencia: el commit, el número de run y las capturas. Nada de «visto en iOS».
 ```
 
-## P19 · O-20261209-1 · iOS, lado B: igual que P18, y Neon sigue los runs de Mac y TestFlight hasta que salgan en verde (9/12/2026, vigente)
+## P19 · O-20261209-1 · iOS, lado B: igual que P18, y Neon sigue los runs de Mac y TestFlight hasta que salgan en verde (9/12/2026, sustituido por P20 el 2/1/2027)
 
 Se pega en Antigravity: Gemini Neon dirige y Gemini Hydrogen ejecuta. Sustituye a P18 (y al prompt de iOS que Claude Code dio en el chat el 9/12/2026, F-20261209-1). Si se agotan los tokens, se vuelve a pegar este mismo prompt y sigue desde docs/COORDINACION-IOS.md §5.
 
@@ -1850,4 +1850,55 @@ GUARDADO Y RELEVO (docs/COORDINACION-IOS.md §2 y §3)
 CIERRE
 - Al acabar el SEGUIMIENTO (simulador y TestFlight en verde) y T4, T3, T7 y T5, o al quedarte sin créditos, el último push deja §5 y §6 al día.
 - Informe final a Frank, que empieza así, con números: «De la orden falta: …» (por ejemplo: «simulador en verde sí/no, TestFlight en verde sí/no; de T3, T4, T5 y T7, hechas 3, en curso 1»). Después, una línea por tarea con su evidencia: el commit, el número de run y las capturas. Nada de «visto en iOS».
+```
+
+## P20 · O-20270102-2 · Terminar los cuentos: los dibujos que faltan y el idioma de las tarjetas de Hoy (2/1/2027, vigente)
+
+Se pega en Antigravity. Los dibujos, las hojas, las capturas y las voces los hace GitHub (.github/workflows/cuentos.yml); en el ordenador de Frank no se instala ni se corre nada. Para al final de cada fase, porque Claude Code la revisa. Si se agotan los tokens, se vuelve a pegar este mismo prompt y sigue desde docs/capturas/hojas/estado.txt.
+
+Mejoras aprobadas antes, ya cumplidas y en main con P11 (O-20261126-1 y -2), que este prompt no toca ni rehace: M1 · marcar en diez segundos, M2 · rutinas de casa, M3 · reto de hermanos, M4 · cuántas veces la ha oído, M5 · tarjeta para la escuela.
+
+```text
+PROMPT ÚNICO · P20 · O-20270102-2 · Terminar los cuentos de Descubre con Lúa
+
+Trabajas en el repositorio FrankBetances/Descubre-con-lua, rama claude/sharp-goldberg-rqb2qb. Tu trabajo es dibujar los 1.104 dibujos que faltan de los cuentos y arreglar un fallo de idioma. Claude Code revisa cada fase.
+
+REGLAS
+1. En el ordenador de Frank no se instala, no se compila y no se pasan pruebas. Tú editas ficheros, usas git y miras imágenes. Lo demás lo hace GitHub solo con cada subida.
+2. Los textos de los cuentos están cerrados. No cambies ni una palabra. Si ves un error, apúntalo y díselo a Frank.
+3. Se dibuja con código, con las figuras de tools/contos_figuras.py y el estilo de los cuentos de 3 a 4 años, que es el aprobado. Nada de imágenes generadas por inteligencia artificial ni traídas de fuera.
+4. Un dibujo propio por página. Tapando el texto, se tiene que entender lo que pasa. Cuenta manos y piernas, que nada tape una cara y que se encuentre a la primera lo que el cuento pide señalar.
+5. Ninguna de las 3569 palabras pierde su gesto, lámina, escena, pregunta, cuento ni lección.
+6. No borres contenido ni pantallas, no añadas nada que no esté en este encargo, y no toques main, las carpetas .claude y .agents, los frenos ni las pruebas que ya existen. No lances builds ni publiques en ninguna tienda.
+7. No digas que algo está bien sin haber abierto y mirado la imagen.
+
+PASO 0. PREPARAR
+1. Trae la rama: git fetch origin, git checkout claude/sharp-goldberg-rqb2qb, git pull.
+2. Lee CLAUDE.md y después, enteros, tools/encargo_cuentos/LEEME.txt, tools/encargo_cuentos/reglas_dibujos.md y tools/encargo_cuentos/correcciones.txt.
+3. Mira docs/capturas/hojas/estado.txt: dice cuántos dibujos faltan y cuál es el siguiente. Si este prompt se vuelve a pegar, sigue desde ahí.
+4. Mira las hojas que hay en docs/capturas/hojas. Ese es el nivel.
+
+CÓMO TRABAJAR CADA ENCARGO
+1. Arregla lo que haya en tools/encargo_cuentos/correcciones.txt.
+2. Lee tools/encargo_cuentos/dibujos/NN.md, los textos de sus cuentos y escribe el fichero de dibujos que pide.
+3. Guarda y sube a la rama con git push --no-verify. Frank lo autoriza para esta rama mientras queden defectos abiertos.
+4. Cuando acabe el flujo Cuentos en GitHub, trae la rama con git pull y mira una a una las hojas de ese encargo. Corrige lo torcido, tapado, flotando o que no se entienda y vuelve a subir. Dos vueltas por cuento como mínimo.
+5. Pasa al encargo siguiente. De uno en uno y en orden.
+
+FASES
+Fase 1. En Hoy, al tocar GL o ES dentro de una tarjeta, la tarjeta sigue en la lengua en que se abrió. Tiene que cambiar al momento. Mira _abrirTarxeta en lib/features/familias/views/hoxe_familias_screen.dart y abrirPantallaTarxeta en lib/core/widgets/mosaico_tarxetas.dart. Añade una prueba que abra una tarjeta, toque GL y compruebe que el título y el contenido cambian, y lo mismo con ES.
+Fase 2. Cuentos de 0 a 3 años: encargos 05 a 12, 294 dibujos.
+Fase 3. Cuentos de 4 a 5 años: encargos 13 a 20, 273 dibujos.
+Fase 4. Cuentos de 5 a 6 años: encargos 21 a 28, 312 dibujos.
+Fase 5. Los 43 cuentos sueltos: encargos 29 a 35, 225 dibujos.
+
+Cuando un grupo de cuentos tiene todos sus dibujos, GitHub lo pone en la app, hace las capturas en docs/capturas/cuentos y graba las voces. Tú no lanzas nada.
+
+CIERRE DE CADA FASE
+1. Mira en GitHub los flujos Cuentos, Generate Voice Assets y Gates de tu última subida. Si uno falla, lee el registro, arregla la causa y vuelve a subir. Si es el flujo Gates y dice que faltan voces que GitHub está grabando, espera a que acaben, trae la rama y sube otra vez. Si no lo puedes arreglar, dilo con el error copiado.
+2. Mira las capturas nuevas de docs/capturas/cuentos, en gallego y en castellano.
+3. Para ahí y no empieces la fase siguiente. Claude Code revisa la fase y Frank te dice cuándo seguir.
+
+INFORME DE CADA FASE
+Empieza por «De la orden falta:», con los números de docs/capturas/hojas/estado.txt. Después, qué flujos están en verde y cuáles no, y los tres dibujos más flojos con su motivo. Nada más.
 ```

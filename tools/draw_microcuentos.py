@@ -296,7 +296,13 @@ for _ruta in _DATOS + _EXTRA:
 
 
 def main() -> int:
+    # Las que se han vuelto a dibujar en tools/debuxos_micro_*.py mandan.
+    refeitas = set()
+    for f in Path(__file__).resolve().parent.glob("debuxos_micro_*.py"):
+        refeitas |= set(__import__(f.stem).ESCENAS)
     for clave, fabrica in sorted(ESCENAS.items()):
+        if clave in refeitas:
+            continue
         formas, nota = fabrica()
         doc = {
             "vb": ANCHO,

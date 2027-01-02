@@ -180,7 +180,8 @@ def persoa(x, chan_y, alto=52, tipo="crianza", pel="#f6c39a", pelo="curto", cor_
            man_e=None, man_d=None, pe_e=None, pe_d=None, cadeira=None, inclina=0.0, cabeza=(0, 0),
            mira=(0, 0), ollos="abertos", boca="sorriso", brazos="diante",
            peto=None, chaleco=None, barriga=0, sombreiro=None, zapatos_d="igual", curtas=False,
-           manga_curta=False, raias_calcetin=None, falda=None, braco=1.0, sola=None):
+           manga_curta=False, raias_calcetin=None, falda=None, braco=1.0, sola=None,
+           sin_pernas=False):
     """Una persona de pie en (x, chan_y), en coordenadas de la escena.
 
     man_e, man_d, pe_e, pe_d son puntos DE LA ESCENA (izquierda y derecha de
@@ -200,7 +201,7 @@ def persoa(x, chan_y, alto=52, tipo="crianza", pel="#f6c39a", pelo="curto", cor_
     g = 8 if tipo != "adulta" else 9.5
     f = []
     # Piernas
-    for l, p in ((-1, pe_e), (1, pe_d)):
+    for l, p in () if sin_pernas else ((-1, pe_e), (1, pe_d)):
         a = (hx + l * A * .24, hy - 2)
         b = loc(p) if p else (l * A * .27, -3)
         m, b = _dobrar(a, b, P + 3 if p or cadeira else 0.5 + math.dist(a, b), -l if cadeira else l)
@@ -936,3 +937,240 @@ def foto(x, y, w, h, caras):
     for dx, dy, r, quen in caras:
         f += carina(x + dx, y + dy, r, quen)
     return f
+
+
+# ------------------------------------------------------------------ o bebé (0 a 2 anos)
+# Cabeza grande, corpo curto e brazos e pernas gordechos. Posturas: "sentado",
+# "de_pe" (os primeiros pasos), "gatea" (cara á dereita) e "tumbado" (de
+# costas, coa cabeza á esquerda). En brazos: un sentado ou un tumbado e, por
+# riba, o brazo de quen o colle.
+
+def xiro_formas(formas, graos, cx, cy):
+    """Xira (no sentido do reloxo) calquera grupo arredor de (cx, cy)."""
+    c, s = math.cos(math.radians(graos)), math.sin(math.radians(graos))
+
+    def q(a, b):
+        return _n(cx + (a - cx) * c - (b - cy) * s), _n(cy + (a - cx) * s + (b - cy) * c)
+
+    fora = []
+    for g in poner(formas):
+        g = dict(g)
+        if g["t"] == "elipse":
+            x, y, rx, ry, k = g.pop("cx"), g.pop("cy"), g.pop("rx"), g.pop("ry"), .5523
+            g["t"] = "ruta"
+            g["d"] = (f"M {x-rx} {y} C {x-rx} {y-ry*k} {x-rx*k} {y-ry} {x} {y-ry} C {x+rx*k} {y-ry} {x+rx} {y-ry*k} {x+rx} {y} "
+                      f"C {x+rx} {y+ry*k} {x+rx*k} {y+ry} {x} {y+ry} C {x-rx*k} {y+ry} {x-rx} {y+ry*k} {x-rx} {y} Z")
+        if g["t"] == "rrect":
+            x, y, w, h = g.pop("x"), g.pop("y"), g.pop("w"), g.pop("h")
+            g.pop("r", None)
+            g["t"] = "poli"
+            g["p"] = [[x, y], [x + w, y], [x + w, y + h], [x, y + h]]
+        if g["t"] == "poli":
+            g["p"] = [list(q(*pt)) for pt in g["p"]]
+        elif g["t"] == "ruta":
+            pezas, par = [], []
+            for tok in g["d"].split():
+                if tok[0].isalpha():
+                    pezas.append(tok[0])
+                    tok = tok[1:]
+                    if not tok:
+                        continue
+                par.append(float(tok))
+                if len(par) == 2:
+                    pezas += [str(v) for v in q(*par)]
+                    par = []
+            g["d"] = " ".join(pezas)
+        else:
+            raise ValueError("xiro_formas: só elipses, rutas e polígonos")
+        fora.append(g)
+    return fora
+
+
+def cara_bebe(ollos="abertos", boca="sorriso", mira=(0, 0), R=21):
+    """Os trazos da cara dun bebé, cos ollos baixos e grandes e as meixelas cheas."""
+    mx, my = mira[0] * 4.4, mira[1] * 3
+    f = []
+    for l in (-1, 1):
+        ox, oy = l * 8.4 + mx, 3 + my
+        if ollos == "pechados":
+            f.append(ruta(f"M{_n(ox-3.6)} {_n(oy)} Q{_n(ox)} {_n(oy+3.6)} {_n(ox+3.6)} {_n(oy)}", s=NEGRO, sw=2))
+        elif ollos == "risa":
+            f.append(ruta(f"M{_n(ox-3.8)} {_n(oy+1.6)} Q{_n(ox)} {_n(oy-3.8)} {_n(ox+3.8)} {_n(oy+1.6)}", s=NEGRO, sw=2.1))
+        else:
+            g = 1.18 if ollos == "grandes" else 1
+            f += [elipse(_n(ox), _n(oy), _n(3.4 * g), _n(4.1 * g), f=NEGRO),
+                  elipse(_n(ox + 1 + mira[0] * .7), _n(oy - 1.5 + mira[1] * .6), 1.35, 1.45, f=BRANCO),
+                  elipse(_n(ox - 1.2), _n(oy + 1.7), .6, .6, f=BRANCO)]
+        cella = {"preocupado": (-2 * l, 2 * l), "sorpresa": (-2.2, -2.2)}.get(ollos)
+        if cella is not None:
+            if ollos == "sorpresa":
+                cella = (-2.4, -2.4)
+            f.append(ruta(f"M{_n(ox-3)} {_n(oy-7.4+cella[0])} L{_n(ox+3)} {_n(oy-7.4+cella[1])}", s=LIÑA, sw=1.4))
+        f.append(elipse(_n(l * 13.4 + mx * .7), _n(9.6 + my * .7), 4.2, 2.9, f=MEIXELA))
+    bx, by = mx * 1.1, 11.4 + my * .9
+    f.append(ruta(f"M{_n(bx-1.3)} {_n(by-3)} Q{_n(bx)} {_n(by-1.6)} {_n(bx+1.3)} {_n(by-3)}", s="#3b241466", sw=1.3))
+    if boca == "aberta":
+        f += [ruta(f"M{_n(bx-5.4)} {_n(by)} Q{_n(bx)} {_n(by+1.4)} {_n(bx+5.4)} {_n(by)} Q{_n(bx+3.4)} {_n(by+8.6)} {_n(bx)} {_n(by+8.6)} "
+                   f"Q{_n(bx-3.4)} {_n(by+8.6)} {_n(bx-5.4)} {_n(by)} Z", f="#8f1d2c", s=LIÑA, sw=1.4),
+              elipse(_n(bx), _n(by + 6), 2.8, 1.6, f="#f27c8d"), rrect(_n(bx - 2.2), _n(by + .9), 2, 1.8, .5, f=BRANCO),
+              rrect(_n(bx + .2), _n(by + .9), 2, 1.8, .5, f=BRANCO)]
+    elif boca == "o":
+        f.append(elipse(_n(bx), _n(by + 3), 2.6, 3, f="#8f1d2c", s=LIÑA, sw=1.3))
+    elif boca == "pucheiro":
+        f += [ruta(f"M{_n(bx-4.6)} {_n(by+5)} Q{_n(bx)} {_n(by-1.6)} {_n(bx+4.6)} {_n(by+5)} Q{_n(bx)} {_n(by+2.8)} {_n(bx-4.6)} {_n(by+5)} Z",
+                   f="#e98a93", s=LIÑA, sw=1.5)]
+    elif boca == "recta":
+        f.append(ruta(f"M{_n(bx-3)} {_n(by+2.4)} L{_n(bx+3)} {_n(by+2.4)}", s=LIÑA, sw=1.9))
+    elif boca == "bico":
+        f += [elipse(_n(bx), _n(by + 2.6), 4.2, 3.6, f="#e98a93", s=LIÑA, sw=1.4), elipse(_n(bx), _n(by + 2.6), 1.5, 1.7, f="#8f1d2c")]
+    elif boca == "lingua":
+        f += [ruta(f"M{_n(bx-5.4)} {_n(by)} Q{_n(bx)} {_n(by+2)} {_n(bx+5.4)} {_n(by)}", s=LIÑA, sw=1.8),
+              ruta(f"M{_n(bx-3.8)} {_n(by+1)} L{_n(bx+3.8)} {_n(by+1)} C{_n(bx+5.4)} {_n(by+11)} {_n(bx-5.4)} {_n(by+11)} {_n(bx-3.8)} {_n(by+1)} Z", f="#ef7f91", s=LIÑA, sw=1.3),
+              ruta(f"M{_n(bx)} {_n(by+2)} L{_n(bx)} {_n(by+6)}", s="#c94f6a", sw=1)]
+    elif boca == "media":
+        f.append(ruta(f"M{_n(bx-3.6)} {_n(by+2.4)} Q{_n(bx+1)} {_n(by+3.6)} {_n(bx+4.4)} {_n(by+.4)}", s=LIÑA, sw=1.8))
+    else:
+        f.append(ruta(f"M{_n(bx-4.8)} {_n(by+.6)} Q{_n(bx)} {_n(by+5.8)} {_n(bx+4.8)} {_n(by+.6)}", s=LIÑA, sw=1.9))
+    return f
+
+
+def cabeza_bebe(pel="#f6c39a", pelo="pelusa", cor_pelo="#5b3418", ollos="abertos", boca="sorriso",
+                mira=(0, 0), lazo=None, gorro=None):
+    """A cabeza enteira, centrada en (0, 0) e de raio 21."""
+    R = 21
+    tras, diante = [], []
+    if pelo == "pelusa":
+        diante = [ruta("M-2 -20 C-8 -26 -2 -31 4 -28 C0 -27 -1 -25 1 -22", s=cor_pelo, sw=2.6),
+                  ruta("M-12 -15 Q-8 -20 -3 -18 M4 -18.6 Q9 -19.6 13 -14.6", s=cor_pelo, sw=2.2)]
+    elif pelo == "cola":
+        tras = [ruta("M-3 -19 C-14 -34 6 -39 10 -30 C14 -38 24 -28 13 -24 C10 -22 6 -20 3 -19 Z", f=cor_pelo, s=LIÑA, sw=1.6)]
+        diante = [ruta("M-21.4 -1 C-23 -28 23 -28 21.4 -1 C17 -12 8 -15 -1 -11 C-8 -8 -16 -9 -21.4 -1 Z", f=cor_pelo, s=LIÑA, sw=1.6),
+                  elipse(3, -20.6, 4.4, 2.8, f=lazo or "#ffd23f", s=LIÑA, sw=1.3)]
+    else:
+        tras, diante = _pelo(pelo, R, cor_pelo, lazo or "#ffd23f")
+    f = [elipse(-R + .6, 4, 4, 4.6, f=pel, s=LIÑA, sw=1.7), elipse(R - .6, 4, 4, 4.6, f=pel, s=LIÑA, sw=1.7),
+         elipse(0, 0, R + .6, R * .96, f=pel, s=LIÑA, sw=2)]
+    f += cara_bebe(ollos, boca, mira) + diante
+    if lazo and pelo != "cola":
+        f += [ruta("M3 -21 C-9 -31 -10 -14 3 -20 C16 -14 16 -31 3 -21 Z", f=lazo, s=LIÑA, sw=1.5), elipse(3, -20.5, 2.6, 2.6, f=lazo, s=LIÑA, sw=1.3)]
+    if gorro:
+        f += [ruta("M-21.6 -6 C-22 -31 22 -31 21.6 -6 Z", f=gorro, s=LIÑA, sw=1.8), rrect(-22.6, -11, 45.2, 7, 3.5, f=gorro, s=LIÑA, sw=1.6),
+              elipse(0, -26.5, 4.2, 4.2, f=gorro, s=LIÑA, sw=1.6)]
+    return tras, f
+
+
+def bebe(x, chan_y, alto=42, pose="sentado", pel="#f6c39a", pelo="pelusa", cor_pelo="#5b3418",
+         roupa="#3c8dd9", perna=None, pe=None, peto=None, estrelas=None, raias=None, babeiro=None,
+         ollos="abertos", boca="sorriso", mira=(0, 0), lazo=None, gorro=None,
+         man_e=None, man_d=None, pe_e=None, pe_d=None, cab=(0, 0), braco=1.0,
+         barriga=0.0, xiro_cab=None, brazos="diante", sin_cabeza=False, sin_brazos=False, pernas_diante=False, sin_pernas=False):
+    """Un bebé apoiado en (x, chan_y). `alto` é o que mide sentado.
+
+    man_e/man_d e pe_e/pe_d son puntos DA ESCENA. perna: cor da perna (None: a
+    do peto ou da roupa; a propia pel se vai en body). pe: cor do patuco (None:
+    descalzo). barriga arquea a tripa do tumbado cara arriba.
+    """
+    e = alto / 66.0
+
+    def loc(p):
+        return ((p[0] - x) / e, (p[1] - chan_y) / e)
+
+    perna = perna or peto or roupa
+    peza = peto or roupa
+    if pose == "sentado":
+        omb, cadeiras, cabeza = ((-12, -27), (12, -27)), ((-9, -8), (9, -8)), (0, -49)
+        mans, pes = ((-21, -11), (21, -11)), ((-26, -5), (26, -5))
+    elif pose == "de_pe":
+        omb, cadeiras, cabeza = ((-12, -38), (12, -38)), ((-7, -20), (7, -20)), (0, -61)
+        mans, pes = ((-23, -24), (23, -24)), ((-10, -4), (10, -4))
+    elif pose == "gatea":
+        omb, cadeiras, cabeza = ((2, -25), (13, -25)), ((-19, -19), (-13, -19)), (20, -47)
+        mans, pes = ((1, -4), (20, -4)), ((-33, -5), (-27, -3))
+    else:  # tumbado
+        omb, cadeiras, cabeza = ((-4, -20), (4, -14)), ((24, -15), (27, -11)), (-23, -22)
+        mans, pes = ((3, -40), (17, -31)), ((40, -30), (47, -18))
+    mans = [loc(man_e) if man_e else mans[0], loc(man_d) if man_d else mans[1]]
+    pes = [loc(pe_e) if pe_e else pes[0], loc(pe_d) if pe_d else pes[1]]
+
+    def brazo_(i):
+        a, b = omb[i], mans[i]
+        lado = -1 if i == 0 else 1
+        if pose == "gatea":
+            lado = 1
+        m, b = _dobrar(a, b, 24 * braco, lado if b[1] > a[1] - 4 else -lado)
+        pun = (b[0] * .82 + m[0] * .18, b[1] * .82 + m[1] * .18)
+        return _tubo(a, m, pun, roupa, 9.4) + [elipse(_n(b[0]), _n(b[1]), 5.2, 5, f=pel, s=LIÑA, sw=1.6)]
+
+    def perna_(i):
+        a, b = cadeiras[i], pes[i]
+        if pose == "gatea":
+            m = (a[0] + 1, -4.5)
+        else:
+            d = math.dist(a, b)
+            lado = (-1 if i == 0 else 1) if pose != "tumbado" else -1
+            m, b = _dobrar(a, b, max(d + (7 if pose == "tumbado" else .5), 10), lado)
+        f = _tubo(a, m, b, perna, 11.6)
+        dx = 0 if pose == "tumbado" or pose == "gatea" else (-1 if i == 0 else 1)
+        if pose == "sentado":
+            f += [elipse(_n(b[0] + dx * 1.5), _n(b[1]), 6.6, 7, f=pe or pel, s=LIÑA, sw=1.7)]
+            if not pe:
+                f += [elipse(_n(b[0] + dx * 1.5), _n(b[1] + 1.6), 3.2, 3, f="#e9a178")]
+                f += [elipse(_n(b[0] + dx * 1.5 + k * 3), _n(b[1] - 3.8 + abs(k) * .8), 1.2, 1.2, f="#e9a178") for k in (-1, 0, 1)]
+        else:
+            f += [elipse(_n(b[0] + dx * 2), _n(b[1]), 7, 5.2, f=pe or pel, s=LIÑA, sw=1.7)]
+        return f
+
+    if pose in ("sentado", "de_pe"):
+        s, h = (omb[0][1] - 5), cadeiras[0][1] + 7
+        corpo = (f"M-11 {s+1} Q0 {s-3} 11 {s+1} C18 {s+7} 19 {h-9} 16 {h-3} Q11 {h+3} 0 {h+3} "
+                 f"Q-11 {h+3} -16 {h-3} C-19 {h-9} -18 {s+7} -11 {s+1} Z")
+        peito = (0, s + (h - s) * .52)
+    elif pose == "gatea":
+        corpo = "M12 -33 C2 -32 -8 -35 -18 -31 C-29 -27 -29 -11 -18 -10 C-8 -9 2 -14 12 -15 C20 -17 20 -32 12 -33 Z"
+        peito = (-8, -22)
+    else:
+        g = barriga
+        corpo = (f"M-8 -25 C2 {-25-g*.3} 8 {-26-g*1.4} 18 {-24-g} C30 {-22-g*.6} 34 -14 31 -8 C27 -1 16 -1 8 {-2-g*.5} "
+                 f"C0 {-3-g*.5} -8 -4 -10 -9 C-13 -15 -13 -23 -8 -25 Z")
+        peito = (10, -14 - g * .8)
+    tronco = [ruta(corpo, f=roupa, s=LIÑA, sw=2)]
+    if raias:
+        for k in (-7, 2, 11):
+            tronco.append(ruta(f"M{peito[0]-13} {peito[1]+k} Q{peito[0]} {peito[1]+k+3} {peito[0]+13} {peito[1]+k}", s=raias, sw=2.6))
+    if peto:
+        if pose in ("sentado", "de_pe"):
+            h = cadeiras[0][1] + 7
+            y0 = peito[1] - 3
+            tronco += [ruta(f"M-10 {y0} L10 {y0} L11 {y0+6} L16 {h-5} Q11 {h+3} 0 {h+3} Q-11 {h+3} -16 {h-5} L-11 {y0+6} Z", f=peto, s=LIÑA, sw=1.7),
+                       ruta(f"M-9 {y0} L-11 {omb[0][1]-4} M9 {y0} L11 {omb[0][1]-4}", s=peto, sw=4),
+                       elipse(-7, _n(y0 + 3), 2, 2, f="#ffd23f", s=LIÑA, sw=.8), elipse(7, _n(y0 + 3), 2, 2, f="#ffd23f", s=LIÑA, sw=.8),
+                       rrect(-5.5, _n(y0 + 7), 11, 6, 2, s="#ffffff88", sw=1.2)]
+        elif pose == "gatea":
+            tronco += [ruta("M-3 -33 C-10 -34 -14 -33 -18 -31 C-29 -27 -29 -11 -18 -10 C-12 -9.4 -8 -10 -3 -11 Z", f=peto, s=LIÑA, sw=1.7),
+                       ruta("M-3 -31 Q5 -33 9 -30", s=peto, sw=4), elipse(-4, -27, 2, 2, f="#ffd23f", s=LIÑA, sw=.8)]
+    if estrelas:
+        for dx, dy, r in ((-8, -5, 4), (7, 3, 4.4), (8, -9, 2.8), (-6, 8, 2.8)):
+            tronco += estrela(_n(peito[0] + dx), _n(peito[1] + dy), r, estrelas)
+    if babeiro:
+        tronco.append(ruta(f"M-10 {omb[0][1]-2} Q0 {omb[0][1]+1} 10 {omb[0][1]-2} C14 {omb[0][1]+14} -14 {omb[0][1]+14} -10 {omb[0][1]-2} Z", f=babeiro, s=LIÑA, sw=1.6))
+
+    cx, cy = cabeza[0] + cab[0] / e, cabeza[1] + cab[1] / e
+    tras, testa = cabeza_bebe(pel, pelo, cor_pelo, ollos, boca, mira, lazo, gorro)
+    tras, testa = poner(tras, dx=cx, dy=cy), poner(testa, dx=cx, dy=cy)
+    ang = xiro_cab if xiro_cab is not None else (-24 if pose == "tumbado" else 0)
+    if ang:
+        tras, testa = xiro_formas(tras, ang, cx, cy), xiro_formas(testa, ang, cx, cy)
+    if sin_cabeza:
+        tras, testa = [], []
+    b0, b1 = ([], []) if sin_brazos else (brazo_(0), brazo_(1))
+    pernas = [] if sin_pernas else perna_(0) + perna_(1)
+    if pose == "sentado":
+        orde = tras + tronco + pernas + ((testa + b0 + b1) if brazos == "arriba" else (b0 + b1 + testa))
+    elif pose == "de_pe":
+        orde = tras + pernas + tronco + ((testa + b0 + b1) if brazos == "arriba" else (b0 + b1 + testa))
+    elif pose == "gatea":
+        orde = tras + b0 + perna_(0) + tronco + perna_(1) + ((testa + b1) if brazos == "arriba" else (b1 + testa))
+    else:
+        orde = (b0 + tras + tronco + pernas) if pernas_diante else (perna_(0) + b0 + tras + tronco + perna_(1))
+        orde += testa + b1
+    return poner(orde, e=e, dx=x, dy=chan_y)
