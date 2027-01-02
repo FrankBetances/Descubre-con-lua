@@ -1196,6 +1196,18 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20270102-4 · Antigravity lo termina todo de una sola vez
+Estado: abierta
+> (02/01/2027) «Ya casi no quedan créditos, en la siguiente instrucción dice que haga todo el trabajo completo, que falta absolutamente todo, que lo haga todo de una sola vez, y si falta algo se arregla»
+
+Quita las paradas de O-20270102-2: Claude Code revisa al final y no fase a fase.
+Fuente: docs/PROMPTS_ANTIGRAVITY.md, P20, y docs/capturas/hojas/estado.txt (lo que falta).
+
+Dónde se ve: docs/capturas/hojas/estado.txt y, en la app, Inicio, En casa, Hoy, El cuento de la semana.
+- [x] Un solo prompt entero con todo lo que queda y sin paradas · evidencia: docs/PROMPTS_ANTIGRAVITY.md, P21
+- [ ] Cero dibujos pendientes y las cinco edades y los sueltos dentro de la app · evidencia:
+- [ ] Gates en verde con todo dentro y revisión de Claude Code · evidencia:
+
 ## O-20270102-3 · Quitar el vigilante que manda correos
 Estado: cumplida
 > (02/01/2027) «Elimina el vigilante que no lo quiera»

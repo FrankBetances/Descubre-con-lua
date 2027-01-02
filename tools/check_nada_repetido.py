@@ -26,7 +26,9 @@ INDICES = {"registro/frases.json", "significados/significados.json"}
 FUENTES = ("curriculo/", "registro/")
 # Campos que enlazan a propósito con lo ya visto o con lo siguiente: el repaso
 # espaciado (xaSabe, repasa, apoio). Son la repetición del método.
-ENLACES = {"xaSabe", "repasa", "apoio", "gramaticaAntes", "gramaticaDespois"}
+# El «dicionario» de un cuento es su índice: cita las palabras del programa de
+# su edad para darles voz y significado, no dice nada nuevo.
+ENLACES = {"xaSabe", "repasa", "apoio", "gramaticaAntes", "gramaticaDespois", "dicionario"}
 MESES = {"setembro": 9, "outubro": 10, "novembro": 11, "decembro": 12, "xaneiro": 1,
          "febreiro": 2, "marzo": 3, "abril": 4, "maio": 5, "xuno": 6, "xuño": 6}
 GRUPO = {"0_2_anos": "curso_0_2", "2_3_anos": "curso_2_3", "4_infantil": "curso_3_4",

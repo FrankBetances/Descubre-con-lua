@@ -93,7 +93,9 @@ def main() -> int:
     for g, fs in GRUPOS.items():
         for f in fs:
             lista += [(k, [f"{k}_{i}" for i in range(1, len(c["paginas"]) + 1)], g) for k, c in le(f).items()]
-    lista += [(k, [f"{k}_{i}" for i in range(1, len(c["paginas"]) + 1)], SOLTOS) for k, c in le("fbanco").items()]
+    # Algún id del banco acaba en guion bajo; la lámina lleva uno solo.
+    lista += [(k.rstrip("_"), [f"{k.rstrip('_')}_{i}" for i in range(1, len(c["paginas"]) + 1)], SOLTOS)
+              for k, c in le("fbanco").items()]
     micro = le("fmicro")
     lista += [("microcuento_" + k.replace(".", "_"), [la["lamina"] for la in c["laminas"]], SOLTOS)
               for k, c in micro.items() if not k.startswith("HIS-")]
@@ -123,10 +125,16 @@ def main() -> int:
         corre(sys.executable, "tools/poner_contos_banco.py", f"{AQUI}/textos/fbanco.json")
         corre(sys.executable, "tools/poner_microcontos.py", f"{AQUI}/textos/fmicro.json")
         copia_app("app_sueltos")
+        # El microcuento de la oveja cambia de historia: su frase propia también.
+        t = RAIZ / "tools/escenas/microcuentos_propios.py"
+        t.write_text(t.read_text(encoding="utf-8")
+                     .replace("Where is the lost sheep? Touch the little sheep!", "Where is the blue ribbon? Touch the little sheep!")
+                     .replace("Yes! The lost sheep! It has a blue ribbon!", "Yes! The little sheep! It has a blue ribbon!"), encoding="utf-8")
         entran.append(SOLTOS)
     if entran:
         for o in ("gen_leccions", "curriculo/sincronizar_importancia", "curriculo/niveles_por_importancia",
-                  "gen_leccions", "gen_escenas", "export_voice_corpus", "xera_ponte_ao_dia"):
+                  "gen_leccions", "gen_escenas", "export_voice_corpus", "fonetica/xera_fonetica",
+                  "xera_ponte_ao_dia"):
             corre(sys.executable, f"tools/{o}.py")
 
     total = sum(map(len, faltan.values()))
@@ -136,7 +144,9 @@ def main() -> int:
         encoding="utf-8")
     print((HOJAS / "estado.txt").read_text(encoding="utf-8"))
     if os.environ.get("GITHUB_OUTPUT"):
-        nums = ",".join(k[6:9] for g in entran if g in GRUPOS for f in GRUPOS[g] for k in le(f))
+        # Se capturan los que entran y los que ya estaban y cambian de dibujo.
+        nums = ",".join(sorted({k[6:9] for g in entran if g in GRUPOS for f in GRUPOS[g] for k in le(f)}
+                               | {n[6:9] for n, cl, g in lista if g in GRUPOS and not faltan[g] and cambiou & set(cl)}))
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as s:
             s.write(f"entran={'si' if entran else 'no'}\ncontos={nums}\n")
     return 0

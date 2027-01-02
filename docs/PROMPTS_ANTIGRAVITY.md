@@ -1852,7 +1852,7 @@ CIERRE
 - Informe final a Frank, que empieza así, con números: «De la orden falta: …» (por ejemplo: «simulador en verde sí/no, TestFlight en verde sí/no; de T3, T4, T5 y T7, hechas 3, en curso 1»). Después, una línea por tarea con su evidencia: el commit, el número de run y las capturas. Nada de «visto en iOS».
 ```
 
-## P20 · O-20270102-2 · Terminar los cuentos: los dibujos que faltan y el idioma de las tarjetas de Hoy (2/1/2027, vigente)
+## P20 · O-20270102-2 · Terminar los cuentos: los dibujos que faltan y el idioma de las tarjetas de Hoy (2/1/2027, sustituido por P21 el 2/1/2027)
 
 Se pega en Antigravity. Los dibujos, las hojas, las capturas y las voces los hace GitHub (.github/workflows/cuentos.yml); en el ordenador de Frank no se instala ni se corre nada. Para al final de cada fase, porque Claude Code la revisa. Si se agotan los tokens, se vuelve a pegar este mismo prompt y sigue desde docs/capturas/hojas/estado.txt.
 
@@ -1901,4 +1901,54 @@ CIERRE DE CADA FASE
 
 INFORME DE CADA FASE
 Empieza por «De la orden falta:», con los números de docs/capturas/hojas/estado.txt. Después, qué flujos están en verde y cuáles no, y los tres dibujos más flojos con su motivo. Nada más.
+```
+
+## P21 · O-20270102-4 · Terminar todos los cuentos de una sola vez (2/1/2027, vigente)
+
+Se pega en Antigravity. Sin paradas, por orden de Frank; Claude Code revisa al final. Si se agotan los tokens, se vuelve a pegar este mismo prompt y sigue desde docs/capturas/hojas/estado.txt.
+
+Mejoras aprobadas antes, ya cumplidas y en main con P11 (O-20261126-1 y -2), que este prompt no toca ni rehace: M1 · marcar en diez segundos, M2 · rutinas de casa, M3 · reto de hermanos, M4 · cuántas veces la ha oído, M5 · tarjeta para la escuela.
+
+```text
+PROMPT ÚNICO · P21 · O-20270102-4 · Terminar todos los cuentos de Descubre con Lúa, de una sola vez
+
+Trabajas en el repositorio FrankBetances/Descubre-con-lua, rama claude/sharp-goldberg-rqb2qb. Falta todo esto y lo haces entero, sin paradas: 10 dibujos por corregir y 1.044 dibujos nuevos, encargos 07 a 35. Si se te acaban los tokens, Frank vuelve a pegar este mismo prompt y sigues donde estabas.
+
+REGLAS
+1. En el ordenador de Frank no se instala, no se compila y no se pasan pruebas. Tú editas ficheros, usas git y miras imágenes. Lo demás lo hace GitHub solo con cada subida.
+2. Los textos de los cuentos están cerrados. No cambies ni una palabra. Si ves un error, apúntalo para el informe.
+3. Se dibuja con código, con las figuras de tools/contos_figuras.py y el nivel de las hojas de 0 a 2 años, ya aceptadas. Nada de imágenes generadas por inteligencia artificial ni traídas de fuera.
+4. Un dibujo propio por página, todos. No repitas un dibujo en dos páginas ni dejes ninguno simplificado para acabar antes.
+5. Ninguna de las 3569 palabras pierde su gesto, lámina, escena, pregunta, cuento ni lección.
+6. No borres contenido ni pantallas, no añadas nada que no esté en este encargo, y no toques main, las carpetas .claude y .agents, los frenos ni las pruebas que ya existen. No lances builds ni publiques en ninguna tienda.
+7. No digas que algo está bien sin haber abierto y mirado la imagen.
+
+PASO 0. PREPARAR
+1. Trae la rama: git fetch origin, git checkout claude/sharp-goldberg-rqb2qb, git pull.
+2. Lee CLAUDE.md, tools/encargo_cuentos/LEEME.txt, tools/encargo_cuentos/reglas_dibujos.md y tools/encargo_cuentos/correcciones.txt.
+3. Mira docs/capturas/hojas/estado.txt: dice cuántos dibujos faltan y cuál es el siguiente. Empieza por ahí.
+
+TRABAJO, EN ESTE ORDEN
+1. Los 10 dibujos pendientes del encargo 06 que están en correcciones.txt.
+2. Encargos 07 a 12, cuentos de 2 a 3 años: 234 dibujos.
+3. Encargos 13 a 20, cuentos de 4 a 5 años: 273 dibujos.
+4. Encargos 21 a 28, cuentos de 5 a 6 años: 312 dibujos.
+5. Encargos 29 a 35, cuentos sueltos: 225 dibujos.
+
+CÓMO HACER CADA ENCARGO
+1. Lee tools/encargo_cuentos/dibujos/NN.md, los textos de sus cuentos y sus personajes. Escribe el fichero que pide.
+2. Antes de subir, comprueba que cada función devuelve una lista plana de figuras, para no perder una vuelta en GitHub.
+3. Sube a la rama con git push --no-verify, que Frank autoriza para esta rama. Sube cada encargo al terminarlo, para no perder nada.
+4. No esperes parado a GitHub. Mientras pinta las hojas, escribe el encargo siguiente.
+5. Cuando estén las hojas, trae la rama y míralas una a una con las cinco preguntas del final de reglas_dibujos.md. Corrige lo que falle junto con la subida siguiente.
+
+Cuando un grupo de cuentos tiene todos sus dibujos, GitHub lo pone en la app, hace las capturas y graba las voces. Tú no lanzas nada.
+
+CIERRE, SOLO AL FINAL DE TODO
+1. docs/capturas/hojas/estado.txt tiene que decir que faltan 0 dibujos.
+2. Espera a los flujos Cuentos, Generate Voice Assets y Gates de la última subida. Gates tarda cerca de una hora: míralo cada diez minutos, no cada minuto. Si uno falla, lee el registro, arregla la causa y vuelve a subir. Si no puedes arreglarlo, copia el error en el informe.
+3. Mira las capturas de docs/capturas/cuentos de dos cuentos de cada edad, en gallego y en castellano.
+
+INFORME, UNO SOLO Y AL FINAL
+Empieza por «De la orden falta:», con los números de estado.txt. Después, el resultado de los tres flujos y los diez dibujos más flojos con su motivo. Nada más.
 ```
