@@ -454,6 +454,17 @@
         "es": "Frotar las manos y posarlas en la barriga"
       }
     },
+    "3_4.maio.s2.mirror": {
+      "curso": "curso_0_2",
+      "mes": 10,
+      "en": "Mirror",
+      "gl": "Espello",
+      "es": "Espejo",
+      "xesto": {
+        "gl": "Mirarse nun espello imaxinario e sorrir",
+        "es": "Mirarse en un espejo imaginario y sonreír"
+      }
+    },
     "3_4.outubro.s1.clap": {
       "curso": "curso_0_2",
       "mes": 10,
@@ -540,6 +551,17 @@
       "xesto": {
         "gl": "Facer unha castaña coas mans pechadas",
         "es": "Hacer una castaña con las manos cerradas"
+      }
+    },
+    "3_4.maio.s3.spoon": {
+      "curso": "curso_0_2",
+      "mes": 11,
+      "en": "Spoon",
+      "gl": "Culler",
+      "es": "Cuchara",
+      "xesto": {
+        "gl": "Suxeitar unha culler imaxinaria e amosala",
+        "es": "Sostener una cuchara imaginaria y enseñarla"
       }
     },
     "3_4.abril.s4.stone": {
@@ -828,6 +850,28 @@
         "es": "Hacer cuernos pequeños con los índices y caminar despacio"
       }
     },
+    "3_4.decembro.s3.dream": {
+      "curso": "curso_0_2",
+      "mes": 1,
+      "en": "Dream",
+      "gl": "Soño",
+      "es": "Sueño",
+      "xesto": {
+        "gl": "Pousar a cabeza nas mans e sorrir cos ollos pechados",
+        "es": "Apoyar la cabeza en las manos y sonreír con los ojos cerrados"
+      }
+    },
+    "3_4.febreiro.s2.pig": {
+      "curso": "curso_0_2",
+      "mes": 1,
+      "en": "Pig",
+      "gl": "Porco",
+      "es": "Cerdo",
+      "xesto": {
+        "gl": "Empurrar a punta do nariz cara arriba cun dedo",
+        "es": "Empujar la punta de la nariz hacia arriba con un dedo"
+      }
+    },
     "3_4.febreiro.s2.sheep": {
       "curso": "curso_0_2",
       "mes": 1,
@@ -859,6 +903,17 @@
       "xesto": {
         "gl": "Arrastrar o dedo amodo polo brazo",
         "es": "Arrastrar el dedo despacio por el brazo"
+      }
+    },
+    "3_4.setembro.s3.family": {
+      "curso": "curso_0_2",
+      "mes": 1,
+      "en": "Family",
+      "gl": "Familia",
+      "es": "Familia",
+      "xesto": {
+        "gl": "Abrir os brazos e pechalos nunha aperta grande",
+        "es": "Abrir los brazos y cerrarlos en un gran abrazo"
       }
     },
     "3_4.abril.s2.flower": {
@@ -982,6 +1037,17 @@
         "es": "Mover las manos muy despacio"
       }
     },
+    "3_4.febreiro.s3.swing": {
+      "curso": "curso_0_2",
+      "mes": 2,
+      "en": "Swing",
+      "gl": "Randearse",
+      "es": "Columpiarse",
+      "xesto": {
+        "gl": "Balancear os brazos coma colgados dunha póla",
+        "es": "Balancear los brazos como colgados de una rama"
+      }
+    },
     "3_4.maio.s3.bread": {
       "curso": "curso_0_2",
       "mes": 2,
@@ -1057,6 +1123,17 @@
       "xesto": {
         "gl": "Sinalar algo verde arredor",
         "es": "Señalar algo verde alrededor"
+      }
+    },
+    "3_4.febreiro.s1.purr": {
+      "curso": "curso_0_2",
+      "mes": 4,
+      "en": "Purr",
+      "gl": "Ronronar",
+      "es": "Ronronear",
+      "xesto": {
+        "gl": "Fregar a meixela na man coma un gato contento",
+        "es": "Frotar la mejilla en la mano como un gato contento"
       }
     },
     "0_2.abril.s1.reach-up": {
@@ -1642,6 +1719,17 @@
         "es": "Estirar el brazo hacia arriba"
       }
     },
+    "3_4.abril.s1.kite": {
+      "curso": "curso_2_3",
+      "mes": 11,
+      "en": "Kite",
+      "gl": "Papaventos",
+      "es": "Cometa",
+      "xesto": {
+        "gl": "Suxeitar un fío imaxinario e mirar arriba",
+        "es": "Sujetar un hilo imaginario y mirar arriba"
+      }
+    },
     "3_4.setembro.s4.pull": {
       "curso": "curso_2_3",
       "mes": 11,
@@ -1904,6 +1992,17 @@
       "xesto": {
         "gl": "Debuxar un cadrado no aire, lado a lado",
         "es": "Dibujar un cuadrado en el aire, lado a lado"
+      }
+    },
+    "3_4.marzo.s3.lemon": {
+      "curso": "curso_2_3",
+      "mes": 3,
+      "en": "Lemon",
+      "gl": "Limón",
+      "es": "Limón",
+      "xesto": {
+        "gl": "Facer rodar un limón imaxinario entre as palmas",
+        "es": "Hacer rodar un limón imaginario entre las palmas"
       }
     },
     "2_3.abril.s1.meadow": {
@@ -4060,6 +4159,12 @@
       "3_4.marzo.s4.shake",
       "3_4.setembro.s2.box"
     ],
+    "conto_081_s1": [
+      "3_4.setembro.s1.listen"
+    ],
+    "conto_083_s3": [
+      "3_4.setembro.s3.family"
+    ],
     "conto_043_o_neno_que_sab_a_cam": [
       "2_3.febreiro.s1.prowl"
     ],
@@ -4067,6 +4172,15 @@
       "0_2.novembro.s3.sway",
       "3_4.outubro.s3.arms",
       "3_4.novembro.s1.tree"
+    ],
+    "conto_085_s1": [
+      "3_4.outubro.s1.stop"
+    ],
+    "conto_086_s2": [
+      "3_4.outubro.s2.smell"
+    ],
+    "conto_087_s3": [
+      "3_4.outubro.s3.arms"
     ],
     "conto_045_o_eiruga_que_quer_a_": [
       "3_4.setembro.s3.soft",
@@ -4078,6 +4192,15 @@
       "2_3.decembro.s4.stay",
       "3_4.decembro.s1.warm",
       "2_3.setembro.s4.together"
+    ],
+    "conto_093_s1": [
+      "3_4.decembro.s1.cold"
+    ],
+    "conto_095_s3": [
+      "3_4.decembro.s3.dream"
+    ],
+    "conto_096_s4": [
+      "3_4.decembro.s4.pop"
     ],
     "conto_049_o_lobo_que_aprendeu_": [
       "3_4.setembro.s3.gentle",
@@ -4101,6 +4224,15 @@
       "3_4.setembro.s4.funny",
       "3_4.outubro.s4.face"
     ],
+    "conto_101_s1": [
+      "3_4.febreiro.s1.purr"
+    ],
+    "conto_102_s2": [
+      "3_4.febreiro.s2.pig"
+    ],
+    "conto_103_s3": [
+      "3_4.febreiro.s3.swing"
+    ],
     "conto_053_a_horta_que_medraba_": [
       "3_4.maio.s1.water",
       "2_3.decembro.s3.on",
@@ -4113,10 +4245,22 @@
       "3_4.marzo.s3.sweet",
       "3_4.abril.s2.flower"
     ],
+    "conto_105_s1": [
+      "3_4.marzo.s1.red"
+    ],
+    "conto_106_s2": [
+      "3_4.marzo.s2.circle"
+    ],
+    "conto_107_s3": [
+      "3_4.marzo.s3.lemon"
+    ],
     "conto_056_a_gran_charca_do_par": [
       "3_4.maio.s2.float",
       "3_4.setembro.s2.little",
       "3_4.xuno.s1.boat"
+    ],
+    "conto_109_s1": [
+      "3_4.abril.s1.kite"
     ],
     "conto_057_as_burbullas_que_que": [
       "3_4.decembro.s4.pop",
@@ -4127,6 +4271,15 @@
       "3_4.outubro.s4.dance",
       "3_4.abril.s1.rain",
       "3_4.outubro.s1.feet"
+    ],
+    "conto_113_s1": [
+      "3_4.maio.s1.rub"
+    ],
+    "conto_114_s2": [
+      "3_4.maio.s2.mirror"
+    ],
+    "conto_115_s3": [
+      "3_4.maio.s3.spoon"
     ],
     "conto_059_o_vello_faro_que_alu": [
       "3_4.xaneiro.s4.turn-on",
@@ -4484,7 +4637,9 @@
         "3_4.setembro.s1.friend",
         "0_2.xaneiro.s4.listen-close",
         "3_4.marzo.s4.shake",
-        "3_4.setembro.s2.box"
+        "3_4.setembro.s2.box",
+        "3_4.setembro.s1.listen",
+        "3_4.setembro.s3.family"
       ],
       "10": [
         "3_4.novembro.s1.blow",
@@ -4495,7 +4650,9 @@
         "2_3.febreiro.s1.prowl",
         "0_2.novembro.s3.sway",
         "3_4.outubro.s3.arms",
-        "3_4.novembro.s1.tree"
+        "3_4.novembro.s1.tree",
+        "3_4.outubro.s1.stop",
+        "3_4.outubro.s2.smell"
       ],
       "11": [
         "3_4.novembro.s2.chestnut",
@@ -4523,7 +4680,10 @@
         "3_4.xaneiro.s1.scarf",
         "2_3.decembro.s4.stay",
         "3_4.decembro.s1.warm",
-        "2_3.setembro.s4.together"
+        "2_3.setembro.s4.together",
+        "3_4.decembro.s1.cold",
+        "3_4.decembro.s3.dream",
+        "3_4.decembro.s4.pop"
       ],
       "1": [
         "3_4.maio.s1.tap",
@@ -4557,7 +4717,10 @@
         "0_2.xuno.s1.tide",
         "3_4.setembro.s1.make",
         "3_4.setembro.s4.funny",
-        "3_4.outubro.s4.face"
+        "3_4.outubro.s4.face",
+        "3_4.febreiro.s1.purr",
+        "3_4.febreiro.s2.pig",
+        "3_4.febreiro.s3.swing"
       ],
       "3": [
         "0_2.xaneiro.s1.curl-up",
@@ -4575,7 +4738,10 @@
         "2_3.outubro.s2.around",
         "3_4.novembro.s2.find",
         "3_4.marzo.s3.sweet",
-        "3_4.abril.s2.flower"
+        "3_4.abril.s2.flower",
+        "3_4.marzo.s1.red",
+        "3_4.marzo.s2.circle",
+        "3_4.marzo.s3.lemon"
       ],
       "4": [
         "3_4.febreiro.s2.gallop",
@@ -4587,7 +4753,8 @@
         "3_4.febreiro.s2.sheep",
         "3_4.maio.s2.float",
         "3_4.setembro.s2.little",
-        "3_4.xuno.s1.boat"
+        "3_4.xuno.s1.boat",
+        "3_4.abril.s1.kite"
       ],
       "5": [
         "3_4.outubro.s1.clap",
@@ -4599,7 +4766,10 @@
         "2_3.maio.s1.soap-pump",
         "3_4.outubro.s4.dance",
         "3_4.abril.s1.rain",
-        "3_4.outubro.s1.feet"
+        "3_4.outubro.s1.feet",
+        "3_4.maio.s1.rub",
+        "3_4.maio.s2.mirror",
+        "3_4.maio.s3.spoon"
       ],
       "6": [
         "3_4.xuno.s1.boat",
