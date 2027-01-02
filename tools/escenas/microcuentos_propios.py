@@ -16,8 +16,8 @@ TABLA = """
 curso_3_4|01|0|triada/imitar|Can you wave hello to the duck? Hello, duck!
 curso_3_4|02|1|triada/achegar|Can you run after the red leaf? Whoosh!
 curso_4_5|02|3|recast/silencio|Look, Lúa gives the squirrel a chestnut. Thank you!
-curso_4_5|08|0|triada/sinalar|Where is the lost sheep? Touch the little sheep!
-curso_4_5|08|0|recast/sinala|Yes! The lost sheep! It has a blue ribbon!
+curso_4_5|08|0|triada/sinalar|Where is the blue ribbon? Touch the little sheep!
+curso_4_5|08|0|recast/sinala|Yes! The little sheep! It has a blue ribbon!
 curso_4_5|10|1|triada/sinalar|Where are the waves coming? Touch the fast waves!
 curso_5_6|03|2|triada/sinalar|Where is the chestnut inside the spiky shell? Touch it!
 curso_5_6|04|2|recast/linguaCasa|The bridge! They cross the little wooden bridge!

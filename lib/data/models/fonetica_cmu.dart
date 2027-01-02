@@ -2661,6 +2661,7 @@ const foneticaCmu = <String, String>{
   'firefighter': 'fáirfaiter',
   'firefighters': 'fáierfaiters',
   'fireflies': 'fáierflais',
+  'firefly': 'fáierflai',
   'fireplace': 'fáierpleis',
   'fireworks': 'fáiruerks',
   'firm': 'ferm',

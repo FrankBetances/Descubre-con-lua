@@ -320,10 +320,10 @@
     "laminas": [
       {
         "lamina": "microcuento_5_6_04_1",
-        "encargo": "Noche de invierno en azul oscuro, en planos limpios. Lúa sujeta un farol con una vela ENCENDIDA dentro, que da una luz amarilla. A su lado, un ratón GRIS con gorro AZUL mira la luz con la boca abierta. En el suelo, una cuerda ROJA que se aleja por el camino.",
+        "encargo": "Noche de invierno en azul oscuro, en planos limpios. Lúa sujeta un farol de cristal sin fuego, con una luciérnaga sonriente dentro que da una luz amarilla. A su lado, un ratón GRIS con gorro AZUL la mira con la boca abierta. En el suelo, una cuerda ROJA que se aleja por el camino.",
         "trama": {
-          "gl": "É a noite máis longa do inverno e escurece moi cedo. Lúa e o rato queren levarlle luz á avoa curuxa, que vive ao final do camiño. A vela xa está acesa dentro do farol: que luz tan bonita! Unha corda vermella no chan marca o camiño.",
-          "es": "Es la noche más larga del invierno y oscurece muy pronto. Lúa y el ratón quieren llevarle luz a la abuela lechuza, que vive al final del camino. La vela ya está encendida dentro del farol: ¡qué luz tan bonita! Una cuerda roja en el suelo marca el camino."
+          "gl": "É a noite máis longa do inverno e escurece moi cedo. Lúa e o rato queren levarlle luz á avoa curuxa. No farol vai o seu amigo, o vagalume: que ben brilla! Unha corda vermella marca o camiño.",
+          "es": "Es la noche más larga del invierno y oscurece muy pronto. Lúa y el ratón quieren llevarle luz a la abuela lechuza. En el farol va su amiga, la luciérnaga: ¡qué bien brilla! Una cuerda roja marca el camino."
         },
         "lua": {
           "onomatopeia": "Flicker, flicker!",
@@ -331,14 +331,14 @@
         },
         "triada": {
           "sinalar": {
-            "en": "Where is the candle? Touch the light!",
+            "en": "Where is the firefly? Touch the light!",
             "axuda": {
-              "gl": "Sinala a vela do farol e agarda.",
-              "es": "Señala la vela del farol y espera."
+              "gl": "Sinala o vagalume do farol e agarda.",
+              "es": "Señala la luciérnaga del farol y espera."
             }
           },
           "imitar": {
-            "en": "Can you be a candle light? Close your hands… and open! Light!",
+            "en": "Can you be a firefly light? Close your hands… and open! Light!",
             "axuda": {
               "gl": "Pecha as mans e ábreas de golpe, coma unha luz que se acende.",
               "es": "Cierra las manos y ábrelas de golpe, como una luz que se enciende."
@@ -354,14 +354,14 @@
         },
         "recast": {
           "silencio": {
-            "en": "Look, Lúa has a candle. A candle light!",
+            "en": "Look, Lúa has a firefly. A little light!",
             "axuda": {
-              "gl": "Abre ti as mans de golpe e sinala a vela.",
-              "es": "Abre tú las manos de golpe y señala la vela."
+              "gl": "Abre ti as mans de golpe e sinala o farol.",
+              "es": "Abre tú las manos de golpe y señala el farol."
             }
           },
           "sinala": {
-            "en": "Yes! The candle! A yellow candle light!",
+            "en": "Yes! The firefly! A little yellow light!",
             "axuda": {
               "gl": "Asente e pon o teu dedo ao lado do seu.",
               "es": "Asiente y pon tu dedo al lado del suyo."
@@ -369,39 +369,39 @@
           },
           "linguaCasa": {
             "di": {
-              "gl": "Unha vela!",
-              "es": "¡Una vela!"
+              "gl": "Un vagalume!",
+              "es": "¡Una luciérnaga!"
             },
             "acolle": {
-              "gl": "Si, unha vela acesa!",
-              "es": "¡Sí, una vela encendida!"
+              "gl": "Si, un vagalume que brilla!",
+              "es": "¡Sí, una luciérnaga que brilla!"
             },
-            "en": "A candle! A candle in the lantern!"
+            "en": "A firefly! A firefly in the lantern!"
           },
           "unhaPalabra": {
             "di": "Light!",
-            "en": "Yes, a candle light!"
+            "en": "Yes, a firefly light!"
           },
           "formaTorcida": {
-            "di": "Candel!",
-            "en": "Yes, a candle! A candle light!"
+            "di": "Fire fy!",
+            "en": "Yes, a firefly! A firefly light!"
           }
         },
         "casa": {
           "tipo": "queOnde",
           "en": "What is in the lantern?",
           "axuda": {
-            "gl": "Pregunta e agarda. Se o di na súa lingua, devólvello nunha frase: «A candle! A candle light!».",
-            "es": "Pregunta y espera. Si lo dice en su lengua, devuélveselo en una frase: «A candle! A candle light!»."
+            "gl": "Pregunta e agarda. Se o di na súa lingua, devólvello nunha frase: «A firefly! A little light!».",
+            "es": "Pregunta y espera. Si lo dice en su lengua, devuélveselo en una frase: «A firefly! A little light!»."
           }
         }
       },
       {
         "lamina": "microcuento_5_6_04_2",
-        "encargo": "Camino nocturno en azul oscuro. Lúa y el ratón GRIS con gorro AZUL caminan de la mano junto a la cuerda ROJA del suelo; Lúa lleva el farol con la vela ENCENDIDA en la otra mano. La llama se inclina un poco. Detrás de ellos, huellas pequeñas y muy juntas.",
+        "encargo": "Camino nocturno en azul oscuro, con la cuerda ROJA. El ratón GRIS con gorro AZUL, frenando en seco, sostiene el farol; dentro, la luciérnaga con los ojos en espiral, mareada, con la luz a rayas (parpadeo). Lúa, a su lado, le hace con la pata el gesto de ir despacio.",
         "trama": {
-          "gl": "O rato corre e a chama da vela treme: fsss, case se apaga! Lúa para. Mellor amodo. Danse a man e camiñan devagar, paso a paso, xunto á corda vermella. Agora a luz vai tranquila.",
-          "es": "El ratón corre y la llama de la vela tiembla: ¡fsss, casi se apaga! Lúa se para. Mejor despacio. Se dan la mano y caminan despacito, paso a paso, junto a la cuerda roja. Ahora la luz va tranquila."
+          "gl": "O rato corre co farol e a luz pestanexa. «Apágase! Está canso», di. Paran e brilla. Proban outra vez: correndo, pestanexa; amodo e da man, brilla. Non era sono, é que se mareaba!",
+          "es": "El ratón corre con el farol y la luz parpadea. «¡Se apaga! Está cansada», dice. Paran y brilla. Prueban otra vez: corriendo, parpadea; despacio y de la mano, brilla. No era sueño, ¡es que se mareaba!"
         },
         "lua": {
           "onomatopeia": "Tip… tap… tip… tap…",
@@ -476,10 +476,10 @@
       },
       {
         "lamina": "microcuento_5_6_04_3",
-        "encargo": "Un puente pequeño de madera sobre un arroyo, en el centro. Lúa y el ratón GRIS con gorro AZUL, de la mano, están en mitad del puente; Lúa sostiene el farol con la vela ENCENDIDA. Al otro lado, la cuerda ROJA gira hacia la izquierda y señala una casita lejana con una ventana.",
+        "encargo": "Un puente pequeño y bajo de madera, con barandilla a los dos lados, sobre un arroyo poco hondo. Lúa y el ratón GRIS con gorro AZUL, de la mano, cruzan despacio; Lúa sostiene el farol con la luciérnaga, que brilla tranquila. Al otro lado, la cuerda ROJA gira a la izquierda hacia una casita lejana con una ventana.",
         "trama": {
-          "gl": "De súpeto, o camiño chega a un regato. Hai unha ponte pequena de madeira! Crúzana amodiño, dun lado ao outro. Ao final, a corda xira cara á esquerda… e alá lonxe vese unha xanela.",
-          "es": "De repente, el camino llega a un arroyo. ¡Hay un puente pequeño de madera! Lo cruzan despacito, de un lado al otro. Al final, la cuerda gira hacia la izquierda… y allá a lo lejos se ve una ventana."
+          "gl": "Chegan a un regato cunha ponte baixiña e con varanda. Crúzana amodo, amodo, e a luz non pestanexa nada. Ao final, a corda xira cara á esquerda… e alá lonxe vese unha fiestra.",
+          "es": "Llegan a un arroyo con un puente bajito y con barandilla. Lo cruzan despacio, despacio, y la luz no parpadea nada. Al final, la cuerda gira hacia la izquierda… y allá lejos se ve una ventana."
         },
         "lua": {
           "onomatopeia": "Creak, creak!",
@@ -554,10 +554,10 @@
       },
       {
         "lamina": "microcuento_5_6_04_4",
-        "encargo": "Interior cálido de una casita: la abuela lechuza MARRÓN CLARO con gafas redondas abraza a la vez a Lúa y al ratón GRIS con gorro AZUL. En la ventana, el farol con la vela ENCENDIDA brilla más que las estrellas pequeñas del cielo de fuera.",
+        "encargo": "Interior cálido de una casita: la abuela lechuza MARRÓN CLARO con gafas redondas abraza a Lúa. El ratón GRIS con gorro AZUL, quieto sobre un pie como a punto de echar a correr, con la pata cerca del farol. Dentro del farol, en la ventana, la luciérnaga con los brazos cruzados lo mira muy seria y brilla más que las estrellas.",
         "trama": {
-          "gl": "A avoa curuxa abre a porta e dálles unha aperta moi grande. Poñen o farol na xanela e a vela brilla tanto que se ve desde todo o bosque. É a luz máis brillante da noite!",
-          "es": "La abuela lechuza abre la puerta y les da un abrazo muy grande. Ponen el farol en la ventana y la vela brilla tanto que se ve desde todo el bosque. ¡Es la luz más brillante de la noche!"
+          "gl": "A avoa curuxa dálles unha aperta. Poñen o farol na fiestra: é a luz máis brillante da noite. O rato, de alegría, quere correr co farol… pero o vagalume mírao moi serio. E o rato queda quieto nun pé!",
+          "es": "La abuela lechuza les da un abrazo. Ponen el farol en la ventana: es la luz más brillante de la noche. El ratón, de alegría, quiere correr con el farol… y la luciérnaga lo mira muy seria. ¡Se queda quieto sobre un pie!"
         },
         "lua": {
           "onomatopeia": "Aww… hug!",
@@ -567,7 +567,7 @@
           "sinalar": {
             "en": "Where is the brightest light? Touch it!",
             "axuda": {
-              "gl": "Sinala o farol da xanela e agarda.",
+              "gl": "Sinala o farol da fiestra e agarda.",
               "es": "Señala el farol de la ventana y espera."
             }
           },
@@ -588,9 +588,9 @@
         },
         "recast": {
           "silencio": {
-            "en": "Look, the candle in the window. The brightest light!",
+            "en": "Look, the firefly in the window. The brightest light!",
             "axuda": {
-              "gl": "Sinala a xanela e abre ti as mans de golpe.",
+              "gl": "Sinala a fiestra e abre ti as mans de golpe.",
               "es": "Señala la ventana y abre tú las manos de golpe."
             }
           },
@@ -630,7 +630,11 @@
           }
         }
       }
-    ]
+    ],
+    "ensina": {
+      "gl": "Se corro, a luz pestanexa; se vou amodo, acouga.",
+      "es": "Si corro, la luz parpadea; si voy despacio, se calma."
+    }
   },
   "criterio": "normativa.curso_5_6"
 }

@@ -291,17 +291,17 @@
   "microcuento": {
     "id": "microcuento.curso_3_4.10",
     "titulo": {
-      "gl": "Lúa e a cuncha branca",
-      "es": "Lúa y la concha blanca"
+      "gl": "Lúa e a cuncha que non flota",
+      "es": "Lúa y la concha que no flota"
     },
     "esperaSegundos": 5,
     "laminas": [
       {
         "lamina": "microcuento_3_4_10_1",
-        "encargo": "Mar tranquilo de un solo azul y una isla pequeña con arena al fondo. Una barca ROJA con Lúa (camiseta de rayas AZULES y BLANCAS) y una nutria MARRÓN de pecho CLARO, sentadas frente a frente con las plantas de los pies juntas, remando a la vez. En el regazo de Lúa, una concha BLANCA.",
+        "encargo": "Mar tranquilo de un solo azul y una isla pequeña al fondo. Una barca ROJA con Lúa (camiseta de rayas AZULES y BLANCAS) y una nutria MARRÓN de pecho CLARO, las dos con chaleco salvavidas NARANJA, remando sentadas frente a frente. En el regazo de Lúa, una concha BLANCA. Bajo el agua, un pez AMARILLO con rayas NARANJAS.",
         "trama": {
-          "gl": "Lúa e a súa amiga, a lontra, reman xuntas nunha barca vermella. Sentan cara a cara, planta con planta, e reman ao mesmo tempo: adiante e atrás. Lúa leva no colo o seu tesouro: unha cuncha branca que soa coma o mar.",
-          "es": "Lúa y su amiga, la nutria, reman juntas en una barca roja. Se sientan cara a cara, planta con planta, y reman a la vez: adelante y atrás. Lúa lleva en el regazo su tesoro: una concha blanca que suena como el mar."
+          "gl": "Lúa e a lontra reman nunha barca vermella, as dúas co chaleco. Debaixo nada o seu veciño, o peixe amarelo. Lúa leva no colo unha cuncha branca que soa coma o mar, e pensa: «Se a barca flota, ela tamén».",
+          "es": "Lúa y la nutria reman en una barca roja, las dos con chaleco. Debajo nada su vecino, el pez amarillo. Lúa lleva en el regazo una concha blanca que suena como el mar, y piensa: «Si la barca flota, ella también»."
         },
         "lua": {
           "onomatopeia": "Chof, chof!",
@@ -376,10 +376,10 @@
       },
       {
         "lamina": "microcuento_3_4_10_2",
-        "encargo": "La barca ROJA sube sobre unas olas grandes de azul más oscuro. La concha BLANCA salta por el aire fuera de la barca. Lúa, con camiseta de rayas AZULES y BLANCAS, estira los brazos hacia ella; la nutria MARRÓN de pecho CLARO se agarra al borde.",
+        "encargo": "La barca ROJA entre olas suaves de azul más oscuro. La concha BLANCA se hunde bajo el agua (línea de burbujas). Lúa, con chaleco NARANJA, sentada dentro de la barca, mira con cara de sorpresa; la nutria MARRÓN de pecho CLARO, con chaleco, también mira.",
         "trama": {
-          "gl": "De súpeto chegan unhas ondas grandes: a barca sobe… e baixa! Sobe… e baixa! Co balanceo, a cuncha branca salta do colo de Lúa e cae na auga: plof! Lúa mira o fondo. Onde estará agora?",
-          "es": "De repente llegan unas olas grandes: la barca sube… ¡y baja! Sube… ¡y baja! Con el vaivén, la concha blanca salta del regazo de Lúa y cae al agua: ¡plof! Lúa mira al fondo. ¿Dónde estará ahora?"
+          "gl": "Entre as ondas, que soben e baixan, Lúa pousa a cuncha para que navegue. Plof! Baixa, baixa, baixa… entre burbulliñas. Non flota! Lúa estira o brazo, pero non chega.",
+          "es": "Entre las olas, que suben y bajan, Lúa posa la concha para que navegue. ¡Plof! Baja, baja, baja… entre burbujitas. ¡No flota! Lúa estira el brazo, pero no llega."
         },
         "lua": {
           "onomatopeia": "Plof!",
@@ -454,10 +454,10 @@
       },
       {
         "lamina": "microcuento_3_4_10_3",
-        "encargo": "Mar en calma. Un pez AMARILLO con rayas NARANJAS asoma junto a la barca ROJA con la concha BLANCA en la boca. Lúa, con camiseta de rayas AZULES y BLANCAS, la recoge con las dos manos; la nutria MARRÓN de pecho CLARO, recostada, sonríe con los ojos medio cerrados.",
+        "encargo": "Mar en calma. El pez AMARILLO con rayas NARANJAS asoma junto a la barca ROJA. Lúa tiene la concha BLANCA abrochada dentro de su chaleco NARANJA, asomando por arriba como otra pasajera. La nutria MARRÓN de pecho CLARO, con chaleco, se ríe.",
         "trama": {
-          "gl": "Do fondo sobe un peixe amarelo… coa cuncha branca na boca! Lúa recóllea e dálle as grazas. O mar xa está en calma. Lúa pon a cuncha na orella e escoita: shhh, shhh… A lontra bocexa e as dúas descansan na barca, abaneándose amodo.",
-          "es": "Del fondo sube un pez amarillo… ¡con la concha blanca en la boca! Lúa la recoge y le da las gracias. El mar ya está en calma. Lúa se pone la concha en la oreja y escucha: shhh, shhh… La nutria bosteza y las dos descansan en la barca, meciéndose despacio."
+          "gl": "Pero Lúa sabe quen vive alí abaixo. «Peixe amarelo!». E o peixe sobe coa cuncha na boca. Lúa dálle as grazas e abróchaa dentro do chaleco. Agora a cuncha tamén leva salvavidas!",
+          "es": "Pero Lúa sabe quién vive allí abajo. «¡Pez amarillo!». Y el pez sube con la concha en la boca. Lúa le da las gracias y se la abrocha dentro del chaleco. ¡Ahora la concha también lleva salvavidas!"
         },
         "lua": {
           "onomatopeia": "Glu, glu!",
@@ -530,7 +530,11 @@
           }
         }
       }
-    ]
+    ],
+    "ensina": {
+      "gl": "A barca flota e a cuncha vaise ao fondo.",
+      "es": "La barca flota y la concha se va al fondo."
+    }
   },
   "criterio": "normativa.curso_3_4"
 }

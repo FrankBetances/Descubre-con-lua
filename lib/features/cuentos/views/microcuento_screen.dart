@@ -12,6 +12,7 @@ import '../../../core/widgets/cabecera.dart';
 import '../../../core/widgets/espera_visible.dart';
 import '../../../data/models/microcuento_model.dart';
 import '../../../data/models/rexistro_frases_model.dart';
+import '../widgets/que_ensina.dart';
 
 /// Quién lo lee: la docente con el grupo o la familia con su criatura.
 enum ModoMicrocuento { aula, casa }
@@ -165,6 +166,13 @@ class _MicrocuentoScreenState extends State<MicrocuentoScreen> {
                             ),
                           ),
                           const SizedBox(height: 8),
+                          if (_indice == 0)
+                            if (mc.ensina case final que?)
+                              QueEnsina(
+                                key: const ValueKey('microcuento_que_ensina'),
+                                texto: que.resolve(lang),
+                                galego: lang == AppLanguage.gl,
+                              ),
                           _Lamina(
                             key: ValueKey('lamina_${_indice + 1}'),
                             clave: lamina.lamina,

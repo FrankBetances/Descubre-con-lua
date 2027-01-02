@@ -312,8 +312,8 @@
         "lamina": "microcuento_3_4_02_1",
         "encargo": "Parque en otoño con planos limpios: un roble a la izquierda que suelta hojas. Lúa con una gasa de seda NARANJA en la mano, mirando hacia arriba. En el suelo, a la derecha, un caracol pequeño de concha VERDE, encogido. En el centro cae una hoja ROJA, muy grande.",
         "trama": {
-          "gl": "Chega o outono ao parque. Lúa baila coa súa gasa laranxa e as follas caen, amodo, da árbore. No chan hai un caracol pequeniño que treme de frío: precisa un tellado para durmir! E mira: unha folla vermella, enorme, baixa xusto cara a el.",
-          "es": "Llega el otoño al parque. Lúa baila con su gasa naranja y las hojas caen, despacio, del árbol. En el suelo hay un caracol pequeñito que tiembla de frío: ¡necesita un tejado para dormir! Y mira: una hoja roja, enorme, baja justo hacia él."
+          "gl": "É outono no parque. Lúa baila coa súa gasa laranxa e as follas caen da árbore. No chan, un caracol pequeniño treme de frío. Lúa quere facerlle un tellado, e mira: unha folla vermella, enorme, está a baixar!",
+          "es": "Es otoño en el parque. Lúa baila con su gasa naranja y las hojas caen del árbol. En el suelo, un caracol pequeñito tiembla de frío. Lúa quiere hacerle un tejado, y mira: ¡una hoja roja, enorme, está bajando!"
         },
         "lua": {
           "onomatopeia": "Swish, swish…",
@@ -388,10 +388,10 @@
       },
       {
         "lamina": "microcuento_3_4_02_2",
-        "encargo": "Líneas blancas de viento cruzan de izquierda a derecha. La hoja ROJA vuela por el aire dando vueltas (flecha en espiral). Lúa, con su gasa NARANJA, corre detrás con los brazos estirados. El caracol de concha VERDE mira desde el suelo con los cuernos muy estirados.",
+        "encargo": "Líneas blancas de viento de izquierda a derecha. Lúa, con su gasa NARANJA, sopla con los carrillos hinchados hacia la hoja ROJA, que se aleja dando vueltas (flecha en espiral) en sentido contrario a ella. El caracol de concha VERDE mira desde el suelo con los cuernos muy estirados.",
         "trama": {
-          "gl": "De súpeto sopra o vento: fiuuu! A folla vermella voa e dá voltas e máis voltas no aire. O caracol mírao todo cos corniños moi estirados. Lúa corre detrás da folla… e sopra ela tamén, para traela de volta.",
-          "es": "De repente sopla el viento: ¡fiuuu! La hoja roja vuela y da vueltas y más vueltas en el aire. El caracol lo mira todo con los cuernos muy estirados. Lúa corre detrás de la hoja… y sopla ella también, para traerla de vuelta."
+          "gl": "Fiuuu! O vento leva a folla. Lúa corre detrás e sopra, para traela. Pero a folla vaise máis lonxe! Sopra máis forte… e aínda máis lonxe vai. O caracol mira cos corniños moi estirados.",
+          "es": "¡Fiuuu! El viento se lleva la hoja. Lúa corre detrás y sopla, para traerla. ¡Pero la hoja se va más lejos! Sopla más fuerte… y todavía más lejos va. El caracol mira con los cuernos muy estirados."
         },
         "lua": {
           "onomatopeia": "Fiuuu, fiuuu!",
@@ -466,10 +466,10 @@
       },
       {
         "lamina": "microcuento_3_4_02_3",
-        "encargo": "Lúa, con su gasa NARANJA alrededor del cuello, agachada, coloca la hoja ROJA como un tejado sobre el caracol de concha VERDE, que duerme debajo con los ojos cerrados. Al lado, un cesto de mimbre con bellotas. Fondo liso, sin viento.",
+        "encargo": "Lúa, con su gasa NARANJA alrededor del cuello, agachada, se tapa la boca con las dos patas y los carrillos llenos de aire. La hoja ROJA hace de tejado sobre el caracol de concha VERDE, que duerme debajo; encima de la hoja, una bellota. Fondo liso, sin viento.",
         "trama": {
-          "gl": "A folla cae por fin ao pé dunha landra. Lúa agáchase, recóllea con coidado e pona enriba do caracol, coma un tellado vermello. Que quentiño se está agora! O caracol pecha os ollos e durme, tranquilo.",
-          "es": "La hoja cae por fin junto a una bellota. Lúa se agacha, la recoge con cuidado y la pone encima del caracol, como un tejado rojo. ¡Qué calentito se está ahora! El caracol cierra los ojos y duerme, tranquilo."
+          "gl": "Lúa deixa de soprar e queda quieta. A folla baixa, amodo. Ponlla ao caracol de tellado, cunha landra enriba para que non voe. O caracol, quentiño, dorme. Lúa vai suspirar… e tapa a boca a tempo!",
+          "es": "Lúa deja de soplar y se queda quieta. La hoja baja, despacio. Se la pone al caracol de tejado, con una bellota encima para que no vuele. El caracol, calentito, se duerme. Lúa va a suspirar… ¡y se tapa la boca a tiempo!"
         },
         "lua": {
           "onomatopeia": "Mmm… shhh.",
@@ -542,7 +542,11 @@
           }
         }
       }
-    ]
+    ],
+    "ensina": {
+      "gl": "Se sopro, a folla vaise máis lonxe; para collela hai que deixar de soprar.",
+      "es": "Si soplo, la hoja se va más lejos; para cogerla hay que dejar de soplar."
+    }
   },
   "criterio": "normativa.curso_3_4"
 }

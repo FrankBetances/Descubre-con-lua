@@ -338001,6 +338001,21 @@
          "lamina": "pal_cur_meeting"
         },
         {
+         "tipo": "noun",
+         "en": "Idea",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Idea",
+         "es": "Idea",
+         "xesto": {
+          "gl": "Tocar a cabeza e abrir a man",
+          "es": "Tocar la cabeza y abrir la mano"
+         },
+         "lamina": "pal_idea"
+        },
+        {
          "tipo": "verb",
          "en": "Choose together",
          "que": {
@@ -338269,21 +338284,6 @@
           "es": "Contar manos y señalar"
          },
          "lamina": "pal_xesto_most_of_us_chose_the_park"
-        },
-        {
-         "tipo": "noun",
-         "en": "Idea",
-         "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
-         },
-         "gl": "Idea",
-         "es": "Idea",
-         "xesto": {
-          "gl": "Tocar a cabeza e abrir a man",
-          "es": "Tocar la cabeza y abrir la mano"
-         },
-         "lamina": "pal_idea"
         }
        ],
        "repasa": [],
@@ -338361,8 +338361,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras novas, «Meeting», «Choose together», «Plan», «Ballot box», «Majority», «Agree», «Count votes», «Shake on it», «Listen with a hand to the ear», «Suggest», «Thoughtful idea», «Democratic», «Fairest», «Unanimous», «Who agrees?», «Let's vote!», «Friends in a circle», «I think so because», «Most of us chose the park», «Idea», e dias co seu xesto.",
-          "es": "Escucha tú las palabras nuevas, «Meeting», «Choose together», «Plan», «Ballot box», «Majority», «Agree», «Count votes», «Shake on it», «Listen with a hand to the ear», «Suggest», «Thoughtful idea», «Democratic», «Fairest», «Unanimous», «Who agrees?», «Let's vote!», «Friends in a circle», «I think so because», «Most of us chose the park», «Idea», y dilas con su gesto."
+          "gl": "Escoita ti as palabras novas, «Meeting», «Idea», «Choose together», «Plan», «Ballot box», «Majority», «Agree», «Count votes», «Shake on it», «Listen with a hand to the ear», «Suggest», «Thoughtful idea», «Democratic», «Fairest», «Unanimous», «Who agrees?», «Let's vote!», «Friends in a circle», «I think so because», «Most of us chose the park», e dias co seu xesto.",
+          "es": "Escucha tú las palabras nuevas, «Meeting», «Idea», «Choose together», «Plan», «Ballot box», «Majority», «Agree», «Count votes», «Shake on it», «Listen with a hand to the ear», «Suggest», «Thoughtful idea», «Democratic», «Fairest», «Unanimous», «Who agrees?», «Let's vote!», «Friends in a circle», «I think so because», «Most of us chose the park», y dilas con su gesto."
          }
         },
         {
@@ -338410,15 +338410,15 @@
           "es": "Viernes"
          },
          "texto": {
-          "gl": "Lede o conto da semana, «Sabela e a gran votación»: nel saen «Meeting», «Choose together», «Plan».",
-          "es": "Leed el cuento de la semana, «Sabela y la gran votación»: en él salen «Meeting», «Choose together», «Plan»."
+          "gl": "Lede o conto da semana, «Sabela e a gran votación»: nel saen «Meeting», «Idea», «Choose together».",
+          "es": "Leed el cuento de la semana, «Sabela y la gran votación»: en él salen «Meeting», «Idea», «Choose together»."
          }
         }
        ],
        "capas": {
         "nucleo": {
-         "gl": "Semana 1 · «Cores que nacen»: practica o núcleo (Meeting, Choose together, Plan) coa frase «In autumn we mix warm colours.».",
-         "es": "Semana 1 · «Colores que nacen»: practica el núcleo (Meeting, Choose together, Plan) con la frase «In autumn we mix warm colours.».",
+         "gl": "Semana 1 · «Cores que nacen»: practica o núcleo (Meeting, Idea, Choose together) coa frase «In autumn we mix warm colours.».",
+         "es": "Semana 1 · «Colores que nacen»: practica el núcleo (Meeting, Idea, Choose together) con la frase «In autumn we mix warm colours.».",
          "en": "In autumn we mix warm colours.",
          "pezas": [
           {
@@ -338430,6 +338430,16 @@
             "es": "Sentarse en círculo"
            },
            "lamina": "pal_cur_meeting"
+          },
+          {
+           "en": "Idea",
+           "gl": "Idea",
+           "es": "Idea",
+           "xesto": {
+            "gl": "Tocar a cabeza e abrir a man",
+            "es": "Tocar la cabeza y abrir la mano"
+           },
+           "lamina": "pal_idea"
           },
           {
            "en": "Choose together",
@@ -338610,16 +338620,6 @@
             "es": "Contar manos y señalar"
            },
            "lamina": "pal_xesto_most_of_us_chose_the_park"
-          },
-          {
-           "en": "Idea",
-           "gl": "Idea",
-           "es": "Idea",
-           "xesto": {
-            "gl": "Tocar a cabeza e abrir a man",
-            "es": "Tocar la cabeza y abrir la mano"
-           },
-           "lamina": "pal_idea"
           }
          ],
          "rutinas": {
@@ -338906,6 +338906,21 @@
          "lamina": "pal_cur_meeting"
         },
         {
+         "tipo": "noun",
+         "en": "Idea",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Idea",
+         "es": "Idea",
+         "xesto": {
+          "gl": "Tocar a cabeza e abrir a man",
+          "es": "Tocar la cabeza y abrir la mano"
+         },
+         "lamina": "pal_idea"
+        },
+        {
          "tipo": "verb",
          "en": "Choose together",
          "que": {
@@ -339174,21 +339189,6 @@
           "es": "Contar manos y señalar"
          },
          "lamina": "pal_xesto_most_of_us_chose_the_park"
-        },
-        {
-         "tipo": "noun",
-         "en": "Idea",
-         "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
-         },
-         "gl": "Idea",
-         "es": "Idea",
-         "xesto": {
-          "gl": "Tocar a cabeza e abrir a man",
-          "es": "Tocar la cabeza y abrir la mano"
-         },
-         "lamina": "pal_idea"
         }
        ],
        "novas": [
@@ -339987,8 +339987,8 @@
          }
         },
         "mais": {
-         "gl": "«Cores que nacen», semana 2, para quen xa as di: engade «We solved it together!», «Problem» e «Decide», deste mes, e proba a frase do paso seguinte, «Look at orange and green paint.».",
-         "es": "«Colores que nacen», semana 2, para quien ya las dice: añade «We solved it together!», «Problem» y «Decide», de este mes, y prueba la frase del paso siguiente, «Look at orange and green paint.».",
+         "gl": "«Cores que nacen», semana 2, para quen xa as di: engade «We solved it together!», «Decide» e «Solve», deste mes, e proba a frase do paso seguinte, «Look at orange and green paint.».",
+         "es": "«Colores que nacen», semana 2, para quien ya las dice: añade «We solved it together!», «Decide» y «Solve», de este mes, y prueba la frase del paso siguiente, «Look at orange and green paint.».",
          "en": "Look at orange and green paint.",
          "pezas": [
           {
@@ -340002,16 +340002,6 @@
            "lamina": "pal_xesto_we_solved_it_together"
           },
           {
-           "en": "Problem",
-           "gl": "Problema",
-           "es": "Problema",
-           "xesto": {
-            "gl": "Rascar a cabeza pensando",
-            "es": "Rascarse la cabeza pensando"
-           },
-           "lamina": "pal_problem"
-          },
-          {
            "en": "Decide",
            "gl": "Decidir",
            "es": "Decidir",
@@ -340020,6 +340010,16 @@
             "es": "Pensar y asentir"
            },
            "lamina": "pal_cur_decide"
+          },
+          {
+           "en": "Solve",
+           "gl": "Resolver",
+           "es": "Resolver",
+           "xesto": {
+            "gl": "Xuntar dúas pezas",
+            "es": "Juntar dos piezas"
+           },
+           "lamina": "pal_solve"
           }
          ],
          "rutinas": {
@@ -340211,6 +340211,21 @@
           "es": "Sentarse en círculo"
          },
          "lamina": "pal_cur_meeting"
+        },
+        {
+         "tipo": "noun",
+         "en": "Idea",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Idea",
+         "es": "Idea",
+         "xesto": {
+          "gl": "Tocar a cabeza e abrir a man",
+          "es": "Tocar la cabeza y abrir la mano"
+         },
+         "lamina": "pal_idea"
         },
         {
          "tipo": "verb",
@@ -340481,21 +340496,6 @@
           "es": "Contar manos y señalar"
          },
          "lamina": "pal_xesto_most_of_us_chose_the_park"
-        },
-        {
-         "tipo": "noun",
-         "en": "Idea",
-         "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
-         },
-         "gl": "Idea",
-         "es": "Idea",
-         "xesto": {
-          "gl": "Tocar a cabeza e abrir a man",
-          "es": "Tocar la cabeza y abrir la mano"
-         },
-         "lamina": "pal_idea"
         },
         {
          "tipo": "noun",
@@ -341855,6 +341855,21 @@
          "lamina": "pal_cur_meeting"
         },
         {
+         "tipo": "noun",
+         "en": "Idea",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Idea",
+         "es": "Idea",
+         "xesto": {
+          "gl": "Tocar a cabeza e abrir a man",
+          "es": "Tocar la cabeza y abrir la mano"
+         },
+         "lamina": "pal_idea"
+        },
+        {
          "tipo": "verb",
          "en": "Choose together",
          "que": {
@@ -341883,21 +341898,6 @@
           "es": "Contar con los dedos los pasos del plan"
          },
          "lamina": "pal_cur_plan"
-        },
-        {
-         "tipo": "noun",
-         "en": "Ballot box",
-         "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
-         },
-         "gl": "Urna",
-         "es": "Urna",
-         "xesto": {
-          "gl": "Meter un papel na urna",
-          "es": "Meter un papel en la urna"
-         },
-         "lamina": "pal_ballot_box"
         }
        ],
        "novas": [
@@ -343402,8 +343402,8 @@
          }
         },
         "mais": {
-         "gl": "«Cores que nacen», semana 4, para quen xa as di: engade «Agree», «Idea» e «Majority», deste mes, e proba a frase do mes enteira, sen axuda, «Today we paint a rainbow together.».",
-         "es": "«Colores que nacen», semana 4, para quien ya las dice: añade «Agree», «Idea» y «Majority», de este mes, y prueba la frase del mes entera, sin ayuda, «Today we paint a rainbow together.».",
+         "gl": "«Cores que nacen», semana 4, para quen xa as di: engade «Agree», «Ballot box» e «Majority», deste mes, e proba a frase do mes enteira, sen axuda, «Today we paint a rainbow together.».",
+         "es": "«Colores que nacen», semana 4, para quien ya las dice: añade «Agree», «Ballot box» y «Majority», de este mes, y prueba la frase del mes entera, sin ayuda, «Today we paint a rainbow together.».",
          "en": "Today we paint a rainbow together.",
          "pezas": [
           {
@@ -343417,14 +343417,14 @@
            "lamina": "pal_agree"
           },
           {
-           "en": "Idea",
-           "gl": "Idea",
-           "es": "Idea",
+           "en": "Ballot box",
+           "gl": "Urna",
+           "es": "Urna",
            "xesto": {
-            "gl": "Tocar a cabeza e abrir a man",
-            "es": "Tocar la cabeza y abrir la mano"
+            "gl": "Meter un papel na urna",
+            "es": "Meter un papel en la urna"
            },
-           "lamina": "pal_idea"
+           "lamina": "pal_ballot_box"
           },
           {
            "en": "Majority",
@@ -343701,6 +343701,21 @@
          "lamina": "pal_cur_meeting"
         },
         {
+         "tipo": "noun",
+         "en": "Idea",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Idea",
+         "es": "Idea",
+         "xesto": {
+          "gl": "Tocar a cabeza e abrir a man",
+          "es": "Tocar la cabeza y abrir la mano"
+         },
+         "lamina": "pal_idea"
+        },
+        {
          "tipo": "verb",
          "en": "Choose together",
          "que": {
@@ -343969,21 +343984,6 @@
           "es": "Contar manos y señalar"
          },
          "lamina": "pal_xesto_most_of_us_chose_the_park"
-        },
-        {
-         "tipo": "noun",
-         "en": "Idea",
-         "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
-         },
-         "gl": "Idea",
-         "es": "Idea",
-         "xesto": {
-          "gl": "Tocar a cabeza e abrir a man",
-          "es": "Tocar la cabeza y abrir la mano"
-         },
-         "lamina": "pal_idea"
         },
         {
          "tipo": "formula",
@@ -352143,6 +352143,21 @@
          "lamina": "pal_cur_meeting"
         },
         {
+         "tipo": "noun",
+         "en": "Idea",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Idea",
+         "es": "Idea",
+         "xesto": {
+          "gl": "Tocar a cabeza e abrir a man",
+          "es": "Tocar la cabeza y abrir la mano"
+         },
+         "lamina": "pal_idea"
+        },
+        {
          "tipo": "verb",
          "en": "Choose together",
          "que": {
@@ -352411,21 +352426,6 @@
           "es": "Contar manos y señalar"
          },
          "lamina": "pal_xesto_most_of_us_chose_the_park"
-        },
-        {
-         "tipo": "noun",
-         "en": "Idea",
-         "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
-         },
-         "gl": "Idea",
-         "es": "Idea",
-         "xesto": {
-          "gl": "Tocar a cabeza e abrir a man",
-          "es": "Tocar la cabeza y abrir la mano"
-         },
-         "lamina": "pal_idea"
         },
         {
          "tipo": "verb",
@@ -356841,8 +356841,8 @@
          }
         },
         "mais": {
-         "gl": "«A bolboreta igual», semana 10, para quen xa as di: engade «Split open», «Nut» e «Cut», deste mes, e proba a frase do paso seguinte, «We are opening the folded paper.».",
-         "es": "«La mariposa igual», semana 10, para quien ya las dice: añade «Split open», «Nut» y «Cut», de este mes, y prueba la frase del paso siguiente, «We are opening the folded paper.».",
+         "gl": "«A bolboreta igual», semana 10, para quen xa as di: engade «Split open», «Nut» e «Quince», deste mes, e proba a frase do paso seguinte, «We are opening the folded paper.».",
+         "es": "«La mariposa igual», semana 10, para quien ya las dice: añade «Split open», «Nut» y «Quince», de este mes, y prueba la frase del paso siguiente, «We are opening the folded paper.».",
          "en": "We are opening the folded paper.",
          "pezas": [
           {
@@ -356866,14 +356866,14 @@
            "lamina": "pal_cur_nut"
           },
           {
-           "en": "Cut",
-           "gl": "Cortar",
-           "es": "Cortar",
+           "en": "Quince",
+           "gl": "Marmelo",
+           "es": "Membrillo",
            "xesto": {
-            "gl": "Cortar unha liña no aire cos dedos en tesoira",
-            "es": "Cortar una línea en el aire con los dedos en tijera"
+            "gl": "Coller un marmelo",
+            "es": "Coger un membrillo"
            },
-           "lamina": "pal_cut"
+           "lamina": "pal_quince"
           }
          ],
          "rutinas": {
@@ -366628,8 +366628,8 @@
          }
         },
         "mais": {
-         "gl": "«O círculo que xira», semana 14, para quen xa as di: engade «Yesterday», «Yesterday was Monday, today is Tuesday» e «Yellow and blue make green!», deste mes, e proba a frase do paso seguinte, «We spun the circle very fast!».",
-         "es": "«El círculo que gira», semana 14, para quien ya las dice: añade «Yesterday», «Yesterday was Monday, today is Tuesday» y «Yellow and blue make green!», de este mes, y prueba la frase del paso siguiente, «We spun the circle very fast!».",
+         "gl": "«O círculo que xira», semana 14, para quen xa as di: engade «Yesterday», «Yesterday was Monday, today is Tuesday» e «Lantern», deste mes, e proba a frase do paso seguinte, «We spun the circle very fast!».",
+         "es": "«El círculo que gira», semana 14, para quien ya las dice: añade «Yesterday», «Yesterday was Monday, today is Tuesday» y «Lantern», de este mes, y prueba la frase del paso siguiente, «We spun the circle very fast!».",
          "en": "We spun the circle very fast!",
          "pezas": [
           {
@@ -366653,14 +366653,14 @@
            "lamina": "pal_xesto_yesterday_was_monday_today_is_tuesday"
           },
           {
-           "en": "Yellow and blue make green!",
-           "gl": "Amarelo e azul fan verde!",
-           "es": "¡Amarillo y azul hacen verde!",
+           "en": "Lantern",
+           "gl": "Farol",
+           "es": "Farol",
            "xesto": {
-            "gl": "Xuntar as dúas mans e abrilas con sorpresa",
-            "es": "Juntar las dos manos y abrirlas con sorpresa"
+            "gl": "Levar un farol de papel",
+            "es": "Llevar un farol de papel"
            },
-           "lamina": "pal_blending_yellow_blue_green"
+           "lamina": "pal_lantern"
           }
          ],
          "rutinas": {
@@ -369020,20 +369020,10 @@
          }
         },
         "mais": {
-         "gl": "«O círculo que xira», semana 15, para quen xa as di: engade «Lantern», «Celebrate» e «Exchange gifts», deste mes, e proba a frase do paso seguinte, «All the colours mixed into white!».",
-         "es": "«El círculo que gira», semana 15, para quien ya las dice: añade «Lantern», «Celebrate» y «Exchange gifts», de este mes, y prueba la frase del paso siguiente, «All the colours mixed into white!».",
+         "gl": "«O círculo que xira», semana 15, para quen xa as di: engade «Celebrate», «Exchange gifts» e «Countdown to midnight», deste mes, e proba a frase do paso seguinte, «All the colours mixed into white!».",
+         "es": "«El círculo que gira», semana 15, para quien ya las dice: añade «Celebrate», «Exchange gifts» y «Countdown to midnight», de este mes, y prueba la frase del paso siguiente, «All the colours mixed into white!».",
          "en": "All the colours mixed into white!",
          "pezas": [
-          {
-           "en": "Lantern",
-           "gl": "Farol",
-           "es": "Farol",
-           "xesto": {
-            "gl": "Levar un farol de papel",
-            "es": "Llevar un farol de papel"
-           },
-           "lamina": "pal_lantern"
-          },
           {
            "en": "Celebrate",
            "gl": "Celebrar",
@@ -369053,61 +369043,71 @@
             "es": "Dar y recibir un paquete"
            },
            "lamina": "pal_exchange_gifts"
+          },
+          {
+           "en": "Countdown to midnight",
+           "gl": "Contar ata a medianoite",
+           "es": "Contar hasta la medianoche",
+           "xesto": {
+            "gl": "Baixar os dedos",
+            "es": "Bajar los dedos"
+           },
+           "lamina": "pal_countdown_to_midnight"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 15 · «O círculo que xira» · máis): \"Lantern\", mentres botas a auga.",
-           "es": "En el baño (sem. 15 · «El círculo que gira» · más): \"Lantern\", mientras echas el agua.",
-           "en": "Lantern",
+           "gl": "No baño (sem. 15 · «O círculo que xira» · máis): \"Celebrate\", mentres botas a auga.",
+           "es": "En el baño (sem. 15 · «El círculo que gira» · más): \"Celebrate\", mientras echas el agua.",
+           "en": "Celebrate",
            "xesto": {
-            "gl": "Levar un farol de papel",
-            "es": "Llevar un farol de papel"
+            "gl": "Bater palmas e bailar xuntos",
+            "es": "Dar palmas y bailar juntos"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 15 · «O círculo que xira» · máis): \"Lantern\", ao sentar á mesa.",
-           "es": "En la comida (sem. 15 · «El círculo que gira» · más): \"Lantern\", al sentar a la mesa.",
-           "en": "Lantern",
+           "gl": "Na comida (sem. 15 · «O círculo que xira» · máis): \"Celebrate\", ao sentar á mesa.",
+           "es": "En la comida (sem. 15 · «El círculo que gira» · más): \"Celebrate\", al sentar a la mesa.",
+           "en": "Celebrate",
            "xesto": {
-            "gl": "Levar un farol de papel",
-            "es": "Llevar un farol de papel"
+            "gl": "Bater palmas e bailar xuntos",
+            "es": "Dar palmas y bailar juntos"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 15 · «O círculo que xira» · máis): \"Lantern\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 15 · «El círculo que gira» · más): \"Lantern\", mirando por la ventana en la silla.",
-           "en": "Lantern",
+           "gl": "No coche (sem. 15 · «O círculo que xira» · máis): \"Celebrate\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 15 · «El círculo que gira» · más): \"Celebrate\", mirando por la ventana en la silla.",
+           "en": "Celebrate",
            "xesto": {
-            "gl": "Levar un farol de papel",
-            "es": "Llevar un farol de papel"
+            "gl": "Bater palmas e bailar xuntos",
+            "es": "Dar palmas y bailar juntos"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 15 · «O círculo que xira» · máis): \"Lantern\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 15 · «El círculo que gira» · más): \"Lantern\", mientras ponemos la ropa.",
-           "en": "Lantern",
+           "gl": "Ao vestirse (sem. 15 · «O círculo que xira» · máis): \"Celebrate\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 15 · «El círculo que gira» · más): \"Celebrate\", mientras ponemos la ropa.",
+           "en": "Celebrate",
            "xesto": {
-            "gl": "Levar un farol de papel",
-            "es": "Llevar un farol de papel"
+            "gl": "Bater palmas e bailar xuntos",
+            "es": "Dar palmas y bailar juntos"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 15 · «O círculo que xira» · máis): \"Lantern\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 15 · «El círculo que gira» · más): \"Lantern\", con voz suave antes del cuento.",
-           "en": "Lantern",
+           "gl": "Antes de durmir (sem. 15 · «O círculo que xira» · máis): \"Celebrate\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 15 · «El círculo que gira» · más): \"Celebrate\", con voz suave antes del cuento.",
+           "en": "Celebrate",
            "xesto": {
-            "gl": "Levar un farol de papel",
-            "es": "Llevar un farol de papel"
+            "gl": "Bater palmas e bailar xuntos",
+            "es": "Dar palmas y bailar juntos"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 15 · «O círculo que xira» · máis): \"Lantern\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 15 · «El círculo que gira» · más): \"Lantern\", al aire libre con su gesto.",
-           "en": "Lantern",
+           "gl": "No parque (sem. 15 · «O círculo que xira» · máis): \"Celebrate\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 15 · «El círculo que gira» · más): \"Celebrate\", al aire libre con su gesto.",
+           "en": "Celebrate",
            "xesto": {
-            "gl": "Levar un farol de papel",
-            "es": "Llevar un farol de papel"
+            "gl": "Bater palmas e bailar xuntos",
+            "es": "Dar palmas y bailar juntos"
            }
           }
          }
@@ -371757,6 +371757,21 @@
          "lamina": "pal_cur_meeting"
         },
         {
+         "tipo": "noun",
+         "en": "Idea",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Idea",
+         "es": "Idea",
+         "xesto": {
+          "gl": "Tocar a cabeza e abrir a man",
+          "es": "Tocar la cabeza y abrir la mano"
+         },
+         "lamina": "pal_idea"
+        },
+        {
          "tipo": "verb",
          "en": "Choose together",
          "que": {
@@ -372025,21 +372040,6 @@
           "es": "Contar manos y señalar"
          },
          "lamina": "pal_xesto_most_of_us_chose_the_park"
-        },
-        {
-         "tipo": "noun",
-         "en": "Idea",
-         "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
-         },
-         "gl": "Idea",
-         "es": "Idea",
-         "xesto": {
-          "gl": "Tocar a cabeza e abrir a man",
-          "es": "Tocar la cabeza y abrir la mano"
-         },
-         "lamina": "pal_idea"
         },
         {
          "tipo": "noun",
@@ -388492,8 +388492,8 @@
          }
         },
         "mais": {
-         "gl": "«Avións de papel», semana 22, para quen xa as di: engade «Hum along», «Conduct» e «Bubbles», deste mes, e proba a frase do paso seguinte, «Walk along and count your steps!».",
-         "es": "«Aviones de papel», semana 22, para quien ya las dice: añade «Hum along», «Conduct» y «Bubbles», de este mes, y prueba la frase del paso siguiente, «Walk along and count your steps!».",
+         "gl": "«Avións de papel», semana 22, para quen xa as di: engade «Hum along», «Solo» e «Conduct», deste mes, e proba a frase do paso seguinte, «Walk along and count your steps!».",
+         "es": "«Aviones de papel», semana 22, para quien ya las dice: añade «Hum along», «Solo» y «Conduct», de este mes, y prueba la frase del paso siguiente, «Walk along and count your steps!».",
          "en": "Walk along and count your steps!",
          "pezas": [
           {
@@ -388507,6 +388507,16 @@
            "lamina": "pal_hum_along"
           },
           {
+           "en": "Solo",
+           "gl": "Solo",
+           "es": "Solo",
+           "xesto": {
+            "gl": "Dar un paso adiante e cantar",
+            "es": "Dar un paso adelante y cantar"
+           },
+           "lamina": "pal_solo"
+          },
+          {
            "en": "Conduct",
            "gl": "Dirixir a música",
            "es": "Dirigir la música",
@@ -388515,16 +388525,6 @@
             "es": "Mover la batuta al ritmo"
            },
            "lamina": "pal_conduct"
-          },
-          {
-           "en": "Bubbles",
-           "gl": "Burbullas",
-           "es": "Burbujas",
-           "xesto": {
-            "gl": "Soprar burbullas imaxinarias e tocalas cun dedo",
-            "es": "Soplar burbujas imaginarias y tocarlas con un dedo"
-           },
-           "lamina": "pal_bubbles"
           }
          ],
          "rutinas": {
@@ -414368,8 +414368,8 @@
          }
         },
         "mais": {
-         "gl": "«A maleta que pesa», semana 31, para quen xa as di: engade «Jump out», «Leap out of the water» e «Fin», deste mes, e proba a frase do paso seguinte, «Move the lighter suitcase across floor!».",
-         "es": "«La maleta que pesa», semana 31, para quien ya las dice: añade «Jump out», «Leap out of the water» y «Fin», de este mes, y prueba la frase del paso siguiente, «Move the lighter suitcase across floor!».",
+         "gl": "«A maleta que pesa», semana 31, para quen xa as di: engade «Jump out», «Leap out of the water» e «Dolphin», deste mes, e proba a frase do paso seguinte, «Move the lighter suitcase across floor!».",
+         "es": "«La maleta que pesa», semana 31, para quien ya las dice: añade «Jump out», «Leap out of the water» y «Dolphin», de este mes, y prueba la frase del paso siguiente, «Move the lighter suitcase across floor!».",
          "en": "Move the lighter suitcase across floor!",
          "pezas": [
           {
@@ -414393,14 +414393,14 @@
            "lamina": "pal_leap_out_of_the_water"
           },
           {
-           "en": "Fin",
-           "gl": "Aleta",
-           "es": "Aleta",
+           "en": "Dolphin",
+           "gl": "Golfiño",
+           "es": "Delfín",
            "xesto": {
-            "gl": "Poñer a man no lombo coma aleta",
-            "es": "Poner la mano en la espalda como aleta"
+            "gl": "Saltar en arco coas mans xuntas por diante",
+            "es": "Saltar en arco con las manos juntas por delante"
            },
-           "lamina": "pal_fin"
+           "lamina": "pal_dolphin"
           }
          ],
          "rutinas": {

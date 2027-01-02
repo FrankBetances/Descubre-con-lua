@@ -300,8 +300,8 @@
         "lamina": "microcuento_2_3_10_1",
         "encargo": "Fondo de mar azul liso, sin adornos. Lúa con gafas de buceo flota tranquila en el centro. Abajo a la derecha, entre dos piedras grises, asoma la cola de un pez AZUL CLARO con contorno oscuro (el mismo pez de las láminas 2 y 3). Nada más en la escena.",
         "trama": {
-          "gl": "Lúa pon as gafas de mergullo e baixa ao fondo do mar. A auga está fresquiña e todo arredor é azul. O mar está tranquilo, moi tranquilo. De súpeto, entre dúas pedras, algo se move…",
-          "es": "Lúa se pone las gafas de buceo y baja al fondo del mar. El agua está fresquita y todo alrededor es azul. El mar está tranquilo, muy tranquilo. De repente, entre dos piedras, algo se mueve…"
+          "gl": "Lúa pon as gafas de mergullo e baixa ao fondo do mar. A auga está tranquila, moi tranquila. De súpeto, entre dúas pedras, asoma unha cola azul. Lúa queda moi quieta para ver quen é.",
+          "es": "Lúa se pone las gafas de buceo y baja al fondo del mar. El agua está tranquila, muy tranquila. De repente, entre dos piedras, asoma una cola azul. Lúa se queda muy quieta para ver quién es."
         },
         "lua": {
           "onomatopeia": "Shhh, shhh…",
@@ -376,10 +376,10 @@
       },
       {
         "lamina": "microcuento_2_3_10_2",
-        "encargo": "Primer plano del mismo pez AZUL CLARO, grande, en el centro, nadando en zigzag (línea de movimiento detrás de la cola). De la boca suben tres burbujas redondas. Lúa a la izquierda, más pequeña, acercándose con los brazos abiertos. Fondo azul liso con dos algas verdes.",
+        "encargo": "Primer plano del mismo pez AZUL CLARO, grande, que roza con el morro los dedos de Lúa. Lúa, con gafas de buceo, está completamente quieta, con las manos abiertas y cara de aguantar la risa. De la boca del pez suben tres burbujas redondas. Fondo azul liso con dos algas verdes.",
         "trama": {
-          "gl": "Mirade quen sae de entre as algas! É un peixiño azul que move a cola dun lado a outro. Glu, glu, glu! Lúa achégase amodo, amodo, para non asustalo.",
-          "es": "¡Mirad quién sale de entre las algas! Es un pececito azul que mueve la cola de un lado a otro. ¡Glu, glu, glu! Lúa se acerca despacio, despacio, para no asustarlo."
+          "gl": "Coas mans quietas, Lúa agarda. E sae un peixiño azul! Glu, glu, glu! Nada amodo, achégase e faille cóxegas nos dedos. Lúa ponse tan contenta que quere bater os brazos.",
+          "es": "Con las manos quietas, Lúa espera. ¡Y sale un pececito azul! ¡Glu, glu, glu! Nada despacio, se acerca y le hace cosquillas en los dedos. Lúa se pone tan contenta que quiere batir los brazos."
         },
         "lua": {
           "onomatopeia": "Glu, glu, glu!",
@@ -454,10 +454,10 @@
       },
       {
         "lamina": "microcuento_2_3_10_3",
-        "encargo": "Lúa y el mismo pez AZUL CLARO frente a frente en el centro; alrededor, olas grandes en azul más oscuro con espuma blanca. Lúa levanta una mano para decir adiós y el pez mueve la cola. Sin más personajes ni objetos.",
+        "encargo": "Arriba quedan olas grandes de azul más oscuro con espuma blanca; abajo el agua ya está en calma. El mismo pez AZUL CLARO asoma detrás de un alga verde con un mechón de alga en la cabeza como una peluca, y saluda con la cola. Lúa, con gafas de buceo, sonríe con una mano quieta y abierta en señal de adiós.",
         "trama": {
-          "gl": "O peixiño perde o medo e nada arredor das mans de Lúa. Fan ondas pequenas… e despois ondas xigantes! Chega a hora de marchar: Lúa dille adeus coa man e o peixiño, coa cola.",
-          "es": "El pececito pierde el miedo y nada alrededor de las manos de Lúa. Hacen olas pequeñas… ¡y luego olas gigantes! Llega la hora de irse: Lúa le dice adiós con la mano y el pececito, con la cola."
+          "gl": "Lúa bate os brazos: ondas xigantes! O peixiño foxe detrás dunha alga. Lúa para as mans e a auga acouga. El volve asomar, cunha alga na cabeza coma unha perruca! Adeus coa man, adeus coa cola.",
+          "es": "Lúa bate los brazos: ¡olas gigantes! El pececito huye detrás de un alga. Lúa para las manos y el agua se calma. Él vuelve a asomar, ¡con un alga en la cabeza como una peluca! Adiós con la mano, adiós con la cola."
         },
         "lua": {
           "onomatopeia": "Splash, splash!",
@@ -530,7 +530,11 @@
           }
         }
       }
-    ]
+    ],
+    "ensina": {
+      "gl": "Se me movo amodo, o peixe achégase; se fago ondas, escóndese.",
+      "es": "Si me muevo despacio, el pez se acerca; si hago olas, se esconde."
+    }
   },
   "criterio": "normativa.curso_2_3"
 }

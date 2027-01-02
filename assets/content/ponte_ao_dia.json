@@ -1906,6 +1906,17 @@
         "es": "Hacer brrrum"
       }
     },
+    "2_3.xaneiro.s4.harbour": {
+      "curso": "curso_2_3",
+      "mes": 1,
+      "en": "Harbour",
+      "gl": "Porto",
+      "es": "Puerto",
+      "xesto": {
+        "gl": "Sinalar os barcos do porto",
+        "es": "Señalar los barcos del puerto"
+      }
+    },
     "2_3.febreiro.s1.animal": {
       "curso": "curso_2_3",
       "mes": 2,
@@ -4473,6 +4484,9 @@
       "3_4.outubro.s4.heart",
       "4_5.setembro.s4.kind-words"
     ],
+    "conto_178_s2": [
+      "2_3.xaneiro.s4.harbour"
+    ],
     "conto_091_os_m_zcaras_e_os_pel": [
       "3_4.decembro.s2.ring",
       "3_4.febreiro.s4.leap",
@@ -5081,7 +5095,8 @@
         "3_4.setembro.s1.listen",
         "3_4.abril.s1.open",
         "3_4.outubro.s4.heart",
-        "4_5.setembro.s4.kind-words"
+        "4_5.setembro.s4.kind-words",
+        "2_3.xaneiro.s4.harbour"
       ],
       "2": [
         "2_3.setembro.s3.put",

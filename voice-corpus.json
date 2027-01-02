@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T19:58:50Z",
+ "generatedAt": "2027-01-02T20:24:38Z",
  "entries": 95353,
  "byStyle": {
   "child": 12315,
@@ -67464,7 +67464,7 @@
    "style": "child",
    "text": "Yellow and blue make green!",
    "speech": "Yellow and blue make green!",
-   "source": "leccions/curso_5_6/curso_5_6.04.2/capa/mais/peza",
+   "source": "leccions/curso_5_6/curso_5_6.04.3/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -90324,7 +90324,7 @@
    "style": "child",
    "text": "Countdown to midnight",
    "speech": "Countdown to midnight",
-   "source": "leccions/curso_5_6/curso_5_6.04.4/capa/nucleo/peza",
+   "source": "leccions/curso_5_6/curso_5_6.04.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -198342,7 +198342,7 @@
    "style": "slow",
    "text": "Yellow and blue make green!",
    "speech": "Yellow and blue make green!",
-   "source": "leccions/curso_5_6/curso_5_6.04.2/capa/mais/peza/slow",
+   "source": "leccions/curso_5_6/curso_5_6.04.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -229536,7 +229536,7 @@
    "style": "slow",
    "text": "Countdown to midnight",
    "speech": "Countdown to midnight",
-   "source": "leccions/curso_5_6/curso_5_6.04.4/capa/nucleo/peza/slow",
+   "source": "leccions/curso_5_6/curso_5_6.04.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -257755,15 +257755,6 @@
    "pack": false
   },
   {
-   "id": "en_tutor_0381dafd_42",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Yes! The lost sheep! It has a blue ribbon!",
-   "speech": "Yes! The lost sheep! It has a blue ribbon!",
-   "source": "microcuento.curso_4_5.08/1/recast.sinala",
-   "pack": false
-  },
-  {
    "id": "en_tutor_0384e422_15",
    "lang": "en",
    "style": "tutor",
@@ -257815,15 +257806,6 @@
    "text": "The friendly puppy wags its tail!",
    "speech": "The friendly puppy wags its tail!",
    "source": "conto/conto_030_o_can_dinamita_e_os_/tpr",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_0397294a_52",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Look, the candle in the window. The brightest light!",
-   "speech": "Look, the candle in the window. The brightest light!",
-   "source": "microcuento.curso_5_6.04/4/recast.silencio",
    "pack": false
   },
   {
@@ -266233,15 +266215,6 @@
    "pack": false
   },
   {
-   "id": "en_tutor_17183208_61",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Can you be a candle light? Close your hands… and open! Light!",
-   "speech": "Can you be a candle light? Close your hands… and open! Light!",
-   "source": "microcuento.curso_5_6.04/1/triada.imitar",
-   "pack": false
-  },
-  {
    "id": "en_tutor_17225fb5_36",
    "lang": "en",
    "style": "tutor",
@@ -268021,6 +267994,15 @@
    "text": "Seashell secret",
    "speech": "Seashell secret",
    "source": "lamina/cuento_ilus_174/en",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_1b8cd3de_49",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the blue ribbon? Touch the little sheep!",
+   "speech": "Where is the blue ribbon? Touch the little sheep!",
+   "source": "microcuento.curso_4_5.08/1/triada.sinalar",
    "pack": false
   },
   {
@@ -270454,6 +270436,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_228e5a27_54",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes, the seaweed! The seahorse held on to the seaweed.",
+   "speech": "Yes, the seaweed! The seahorse held on to the seaweed.",
+   "source": "biblioteca/HIS-083",
+   "pack": false
+  },
+  {
    "id": "en_tutor_229a9fc8_65",
    "lang": "en",
    "style": "tutor",
@@ -270802,6 +270793,15 @@
    "text": "Take a rough leaf and put it in the brown ring",
    "speech": "Take a rough leaf and put it in the brown ring",
    "source": "asamblea.segundo_ciclo.outubro.6_infantil/fase/3/cmd/cmd.outubro.6i.01/ingles",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_2382e9c9_36",
+   "lang": "en",
+   "style": "tutor",
+   "text": "A firefly! A firefly in the lantern!",
+   "speech": "A firefly! A firefly in the lantern!",
+   "source": "microcuento.curso_5_6.04/1/recast.linguaCasa",
    "pack": false
   },
   {
@@ -272278,6 +272278,15 @@
    "text": "Look: a cup of sand. Plop! A tower.",
    "speech": "Look: a cup of sand. Plop! A tower.",
    "source": "biblioteca/HIS-058",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_27060a58_62",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you be a firefly light? Close your hands… and open! Light!",
+   "speech": "Can you be a firefly light? Close your hands… and open! Light!",
+   "source": "microcuento.curso_5_6.04/1/triada.imitar",
    "pack": false
   },
   {
@@ -280624,6 +280633,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_3bbd7456_52",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you hold on tight like the seahorse? Hold, hold!",
+   "speech": "Can you hold on tight like the seahorse? Hold, hold!",
+   "source": "biblioteca/HIS-083",
+   "pack": false
+  },
+  {
    "id": "en_tutor_3bbdb7d4_32",
    "lang": "en",
    "style": "tutor",
@@ -281107,15 +281125,6 @@
    "text": "The sea… and a fish!",
    "speech": "The sea… and a fish!",
    "source": "registro/frase.lua.4_5.10.1",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_3d0200a0_30",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Yes, a candle! A candle light!",
-   "speech": "Yes, a candle! A candle light!",
-   "source": "microcuento.curso_5_6.04/1/recast.formaTorcida",
    "pack": false
   },
   {
@@ -281614,15 +281623,6 @@
    "pack": false
   },
   {
-   "id": "en_tutor_3e3602b7_40",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Yes! The sheep and her mummy! A big hug!",
-   "speech": "Yes! The sheep and her mummy! A big hug!",
-   "source": "microcuento.curso_4_5.08/4/recast.sinala",
-   "pack": false
-  },
-  {
    "id": "en_tutor_3e36fb55_62",
    "lang": "en",
    "style": "tutor",
@@ -281719,6 +281719,15 @@
    "text": "Dig tunnels",
    "speech": "Dig tunnels",
    "source": "tpr.4_5.novembro/s3/4_5.novembro.s3.dig-tunnels",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_3e745415_37",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes! The line! Lúa walks on the line!",
+   "speech": "Yes! The line! Lúa walks on the line!",
+   "source": "microcuento.curso_5_6.05/3/recast.sinala",
    "pack": false
   },
   {
@@ -282478,15 +282487,6 @@
    "pack": false
   },
   {
-   "id": "en_tutor_402ec4ab_34",
-   "lang": "en",
-   "style": "tutor",
-   "text": "A candle! A candle in the lantern!",
-   "speech": "A candle! A candle in the lantern!",
-   "source": "microcuento.curso_5_6.04/1/recast.linguaCasa",
-   "pack": false
-  },
-  {
    "id": "en_tutor_4035d45b_16",
    "lang": "en",
    "style": "tutor",
@@ -282520,6 +282520,15 @@
    "text": "We walk on the path so the plants can grow",
    "speech": "We walk on the path so the plants can grow",
    "source": "tpr.4_5.abril/s1/4_5.abril.s1.we-walk-on-the-path-so-the-plants-can-grow",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_40515175_34",
+   "lang": "en",
+   "style": "tutor",
+   "text": "What did Lúa carry along the line?",
+   "speech": "What did Lúa carry along the line?",
+   "source": "microcuento.curso_5_6.05/3/casa",
    "pack": false
   },
   {
@@ -285814,6 +285823,15 @@
    "text": "Grandma keeps her jewellery in a little box.",
    "speech": "Grandma keeps her jewellery in a little box.",
    "source": "corpus/3536/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_4856d020_42",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the line? Touch Lúa's white line!",
+   "speech": "Where is the line? Touch Lúa's white line!",
+   "source": "microcuento.curso_5_6.05/3/triada.sinalar",
    "pack": false
   },
   {
@@ -290785,15 +290803,6 @@
    "pack": false
   },
   {
-   "id": "en_tutor_5505b763_48",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Where is the lost sheep? Touch the little sheep!",
-   "speech": "Where is the lost sheep? Touch the little sheep!",
-   "source": "microcuento.curso_4_5.08/1/triada.sinalar",
-   "pack": false
-  },
-  {
    "id": "en_tutor_550c0af1_19",
    "lang": "en",
    "style": "tutor",
@@ -290872,15 +290881,6 @@
    "text": "Can you press a leaf on the paper? Press... press... sticky!",
    "speech": "Can you press a leaf on the paper? Press... press... sticky!",
    "source": "biblioteca/HIS-091",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_55358ece_38",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Yes! The log! Lúa balances on the log!",
-   "speech": "Yes! The log! Lúa balances on the log!",
-   "source": "microcuento.curso_5_6.05/3/recast.sinala",
    "pack": false
   },
   {
@@ -293233,15 +293233,6 @@
    "pack": false
   },
   {
-   "id": "en_tutor_5b21f1e8_37",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Where is the candle? Touch the light!",
-   "speech": "Where is the candle? Touch the light!",
-   "source": "microcuento.curso_5_6.04/1/triada.sinalar",
-   "pack": false
-  },
-  {
    "id": "en_tutor_5b2eb599_130",
    "lang": "en",
    "style": "tutor",
@@ -293266,15 +293257,6 @@
    "text": "Look, Lúa jumps into the hoop. Hop!",
    "speech": "Look, Lúa jumps into the hoop. Hop!",
    "source": "microcuento.curso_5_6.02/4/recast.silencio",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_5b3a6a38_43",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Balance! Lúa balances the plate on the log!",
-   "speech": "Balance! Lúa balances the plate on the log!",
-   "source": "microcuento.curso_5_6.05/3/recast.linguaCasa",
    "pack": false
   },
   {
@@ -293401,6 +293383,15 @@
    "text": "The sun comes up!",
    "speech": "The sun comes up!",
    "source": "asamblea.primeiro_ciclo.abril.0_2_anos/fase/3/cmd/cmd.abril.0_2.02/ingles",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_5b74c806_32",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes, a firefly! A firefly light!",
+   "speech": "Yes, a firefly! A firefly light!",
+   "source": "microcuento.curso_5_6.04/1/recast.formaTorcida",
    "pack": false
   },
   {
@@ -293842,15 +293833,6 @@
    "text": "Hide the treasure under a chair!",
    "speech": "Hide the treasure under a chair!",
    "source": "gramatica/curso_5_6/3",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_5ca7068c_51",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Yes, the shell! The seahorse was in the pink shell.",
-   "speech": "Yes, the shell! The seahorse was in the pink shell.",
-   "source": "biblioteca/HIS-083",
    "pack": false
   },
   {
@@ -296677,15 +296659,6 @@
    "text": "Blow out anger like blowing out a candle",
    "speech": "Blow out anger like blowing out a candle",
    "source": "lamina/emocions_corp_155/tpr",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_63475019_25",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Yes, a little lost sheep!",
-   "speech": "Yes, a little lost sheep!",
-   "source": "microcuento.curso_4_5.08/1/recast.unhaPalabra",
    "pack": false
   },
   {
@@ -303979,15 +303952,6 @@
    "pack": false
   },
   {
-   "id": "en_tutor_73e62007_20",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Yes, a candle light!",
-   "speech": "Yes, a candle light!",
-   "source": "microcuento.curso_5_6.04/1/recast.unhaPalabra",
-   "pack": false
-  },
-  {
    "id": "en_tutor_73e81752_41",
    "lang": "en",
    "style": "tutor",
@@ -311098,6 +311062,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_8443465a_53",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Look closely! What is the seahorse holding? Touch it!",
+   "speech": "Look closely! What is the seahorse holding? Touch it!",
+   "source": "biblioteca/HIS-083",
+   "pack": false
+  },
+  {
    "id": "en_tutor_844ca534_12",
    "lang": "en",
    "style": "tutor",
@@ -311638,6 +311611,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_85648602_55",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes, the seaweed! The seahorse holds on to the seaweed.",
+   "speech": "Yes, the seaweed! The seahorse holds on to the seaweed.",
+   "source": "biblioteca/HIS-083",
+   "pack": false
+  },
+  {
    "id": "en_tutor_856750a6_46",
    "lang": "en",
    "style": "tutor",
@@ -311914,15 +311896,6 @@
    "text": "Where is the white shell? Touch the shell!",
    "speech": "Where is the white shell? Touch the shell!",
    "source": "microcuento.curso_5_6.10/2/triada.sinalar",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_8614c5cb_65",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Look closely! Where is the seahorse hiding? Touch the pink shell!",
-   "speech": "Look closely! Where is the seahorse hiding? Touch the pink shell!",
-   "source": "biblioteca/HIS-083",
    "pack": false
   },
   {
@@ -314383,6 +314356,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_8c059152_35",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Oh! Lúa's tummy! Lúa is hungry too!",
+   "speech": "Oh! Lúa's tummy! Lúa is hungry too!",
+   "source": "microcuento.curso_4_5.08/4/recast.linguaCasa",
+   "pack": false
+  },
+  {
    "id": "en_tutor_8c08aeb6_28",
    "lang": "en",
    "style": "tutor",
@@ -314767,15 +314749,6 @@
    "text": "Seat belt on!",
    "speech": "Seat belt on!",
    "source": "tpr.4_5.xaneiro/s3/3_4.xaneiro.s3.seat-belt-on",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_8d036a58_43",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Where is the log? Touch Lúa's balance beam!",
-   "speech": "Where is the log? Touch Lúa's balance beam!",
-   "source": "microcuento.curso_5_6.05/3/triada.sinalar",
    "pack": false
   },
   {
@@ -316711,15 +316684,6 @@
    "text": "Wobbly tooth",
    "speech": "Wobbly tooth",
    "source": "tpr.2_3.maio/s2/2_3.maio.s2.wobbly-tooth",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_916deaae_39",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Look, Lúa has a candle. A candle light!",
-   "speech": "Look, Lúa has a candle. A candle light!",
-   "source": "microcuento.curso_5_6.04/1/recast.silencio",
    "pack": false
   },
   {
@@ -318691,6 +318655,15 @@
    "text": "Leave only footprints",
    "speech": "Leave only footprints",
    "source": "tpr.4_5.abril/s4/4_5.abril.s4.leave-only-footprints",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_9653e8b8_42",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Look, the seahorse holds on with its tail.",
+   "speech": "Look, the seahorse holds on with its tail.",
+   "source": "biblioteca/HIS-083",
    "pack": false
   },
   {
@@ -321691,15 +321664,6 @@
    "pack": false
   },
   {
-   "id": "en_tutor_9d5492b3_60",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Yes, in the shell! The seahorse is hiding in the pink shell.",
-   "speech": "Yes, in the shell! The seahorse is hiding in the pink shell.",
-   "source": "biblioteca/HIS-083",
-   "pack": false
-  },
-  {
    "id": "en_tutor_9d5c333d_26",
    "lang": "en",
    "style": "tutor",
@@ -322327,15 +322291,6 @@
    "text": "Look, Lúa marches. Stomp, stomp! Your feet go stomp.",
    "speech": "Look, Lúa marches. Stomp, stomp! Your feet go stomp.",
    "source": "biblioteca/HIS-079",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_9ed3ee17_68",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Look, the seahorse is small in the shell. The shell will protect it.",
-   "speech": "Look, the seahorse is small in the shell. The shell will protect it.",
-   "source": "biblioteca/HIS-083",
    "pack": false
   },
   {
@@ -324154,6 +324109,15 @@
    "text": "Shine like the Sun",
    "speech": "Shine like the Sun",
    "source": "tpr.5_6.decembro/s1/5_6.decembro.s1.shine-like-the-sun",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_a356a228_28",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes, the sheep has a ribbon!",
+   "speech": "Yes, the sheep has a ribbon!",
+   "source": "microcuento.curso_4_5.08/1/recast.formaTorcida",
    "pack": false
   },
   {
@@ -331582,15 +331546,6 @@
    "pack": false
   },
   {
-   "id": "en_tutor_b6254e44_45",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Her mummy! The sheep and her mummy, together!",
-   "speech": "Her mummy! The sheep and her mummy, together!",
-   "source": "microcuento.curso_4_5.08/4/recast.linguaCasa",
-   "pack": false
-  },
-  {
    "id": "en_tutor_b632cf5b_39",
    "lang": "en",
    "style": "tutor",
@@ -331876,6 +331831,15 @@
    "text": "Carry it gently!",
    "speech": "Carry it gently!",
    "source": "registro/frase.steam_mes.STEAM-4_5-01.01",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_b6d0c729_40",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Look, Lúa has a firefly. A little light!",
+   "speech": "Look, Lúa has a firefly. A little light!",
+   "source": "microcuento.curso_5_6.04/1/recast.silencio",
    "pack": false
   },
   {
@@ -332500,6 +332464,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_b8c943d8_29",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes! Grrr! Lúa is hungry too!",
+   "speech": "Yes! Grrr! Lúa is hungry too!",
+   "source": "microcuento.curso_4_5.08/4/recast.sinala",
+   "pack": false
+  },
+  {
    "id": "en_tutor_b8d369ce_11",
    "lang": "en",
    "style": "tutor",
@@ -332965,6 +332938,15 @@
    "text": "Row of dolls",
    "speech": "Row of dolls",
    "source": "tpr.4_5.marzo/s2/4_5.marzo.s2.row-of-dolls",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_ba11a97a_40",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes! The firefly! A little yellow light!",
+   "speech": "Yes! The firefly! A little yellow light!",
+   "source": "microcuento.curso_5_6.04/1/recast.sinala",
    "pack": false
   },
   {
@@ -339385,6 +339367,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_c8a0674e_26",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes, a little white sheep!",
+   "speech": "Yes, a little white sheep!",
+   "source": "microcuento.curso_4_5.08/1/recast.unhaPalabra",
+   "pack": false
+  },
+  {
    "id": "en_tutor_c8a28a08_58",
    "lang": "en",
    "style": "tutor",
@@ -342625,6 +342616,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_d062dcc4_53",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Look, the firefly in the window. The brightest light!",
+   "speech": "Look, the firefly in the window. The brightest light!",
+   "source": "microcuento.curso_5_6.04/4/recast.silencio",
+   "pack": false
+  },
+  {
    "id": "en_tutor_d062f7e2_34",
    "lang": "en",
    "style": "tutor",
@@ -343036,15 +343036,6 @@
    "text": "Look! The leaf! Knock, knock! The big leaf!",
    "speech": "Look! The leaf! Knock, knock! The big leaf!",
    "source": "biblioteca/HIS-024",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_d165b02f_46",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Do you remember where the seahorse was hiding?",
-   "speech": "Do you remember where the seahorse was hiding?",
-   "source": "biblioteca/HIS-083",
    "pack": false
   },
   {
@@ -345388,15 +345379,6 @@
    "pack": false
   },
   {
-   "id": "en_tutor_d6c25433_71",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Can you curl up small like the seahorse in the shell? Small... smaller!",
-   "speech": "Can you curl up small like the seahorse in the shell? Small... smaller!",
-   "source": "biblioteca/HIS-083",
-   "pack": false
-  },
-  {
    "id": "en_tutor_d6cf024a_9",
    "lang": "en",
    "style": "tutor",
@@ -346387,15 +346369,6 @@
    "pack": false
   },
   {
-   "id": "en_tutor_d95ba2a9_34",
-   "lang": "en",
-   "style": "tutor",
-   "text": "What did Lúa carry across the log?",
-   "speech": "What did Lúa carry across the log?",
-   "source": "microcuento.curso_5_6.05/3/casa",
-   "pack": false
-  },
-  {
    "id": "en_tutor_d967e42b_40",
    "lang": "en",
    "style": "tutor",
@@ -346654,6 +346627,15 @@
    "text": "Care for the sea",
    "speech": "Care for the sea",
    "source": "tpr.5_6.abril/s1/5_6.abril.s1.care-for-the-sea",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_da3371a7_44",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes! The little sheep! It has a blue ribbon!",
+   "speech": "Yes! The little sheep! It has a blue ribbon!",
+   "source": "microcuento.curso_4_5.08/1/recast.sinala",
    "pack": false
   },
   {
@@ -350194,6 +350176,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_e3198646_38",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the firefly? Touch the light!",
+   "speech": "Where is the firefly? Touch the light!",
+   "source": "microcuento.curso_5_6.04/1/triada.sinalar",
+   "pack": false
+  },
+  {
    "id": "en_tutor_e324c477_29",
    "lang": "en",
    "style": "tutor",
@@ -353047,6 +353038,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_ea2a6438_46",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Do you remember what the seahorse was holding?",
+   "speech": "Do you remember what the seahorse was holding?",
+   "source": "biblioteca/HIS-083",
+   "pack": false
+  },
+  {
    "id": "en_tutor_ea2fdeeb_64",
    "lang": "en",
    "style": "tutor",
@@ -353380,15 +353380,6 @@
    "pack": false
   },
   {
-   "id": "en_tutor_eb22b149_23",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Yes, the sheep is lost!",
-   "speech": "Yes, the sheep is lost!",
-   "source": "microcuento.curso_4_5.08/1/recast.formaTorcida",
-   "pack": false
-  },
-  {
    "id": "en_tutor_eb265aac_36",
    "lang": "en",
    "style": "tutor",
@@ -353440,15 +353431,6 @@
    "text": "When the bell rings, we line up",
    "speech": "When the bell rings, we line up",
    "source": "tpr.5_6.xuno/s2/5_6.xuno.s2.when-the-bell-rings-we-line-up",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_eb4c896d_39",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Yes! The candle! A yellow candle light!",
-   "speech": "Yes! The candle! A yellow candle light!",
-   "source": "microcuento.curso_5_6.04/1/recast.sinala",
    "pack": false
   },
   {
@@ -361237,6 +361219,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_ff02803a_44",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Balance! Lúa balances the plate on the line!",
+   "speech": "Balance! Lúa balances the plate on the line!",
+   "source": "microcuento.curso_5_6.05/3/recast.linguaCasa",
+   "pack": false
+  },
+  {
    "id": "en_tutor_ff02edd2_32",
    "lang": "en",
    "style": "tutor",
@@ -361279,6 +361270,15 @@
    "text": "Our plans depend on the weather.",
    "speech": "Our plans depend on the weather.",
    "source": "corpus/219/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_ff1c8cad_21",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes, a firefly light!",
+   "speech": "Yes, a firefly light!",
+   "source": "microcuento.curso_5_6.04/1/recast.unhaPalabra",
    "pack": false
   },
   {
@@ -376554,15 +376554,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_0eb1ee8f_54",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¡Sí, la concha! El caballito estaba en la concha rosa.",
-   "speech": "¡Sí, la concha! El caballito estaba en la concha rosa.",
-   "source": "biblioteca/HIS-083/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_0eb323bc_35",
    "lang": "es",
    "style": "tutor",
@@ -377001,15 +376992,6 @@
    "text": "¡Fuuu! ¿Qué empuja las nubes?",
    "speech": "¡Fuuu! ¿Qué empuja las nubes?",
    "source": "actividades/astronomia.2.11.2.as_nubes_van_de_paseo/xogo/2/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_0f2b095b_61",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¡Sí, en la concha! El caballito se esconde en la concha rosa.",
-   "speech": "¡Sí, en la concha! El caballito se esconde en la concha rosa.",
-   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {
@@ -404263,15 +404245,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_2b1c14bf_47",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¿Te acuerdas de dónde se escondía el caballito?",
-   "speech": "¿Te acuerdas de dónde se escondía el caballito?",
-   "source": "biblioteca/HIS-083/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_2b1c4e48_29",
    "lang": "es",
    "style": "tutor",
@@ -410650,6 +410623,15 @@
    "text": "¿Cuál es la Luna llena?",
    "speech": "¿Cuál es la Luna llena?",
    "source": "actividades/astronomia.5.11.4.a_lua_calendario/xogo/2/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_321ce083_60",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Puedes agarrarte fuerte como el caballito? ¡Fuerte, fuerte!",
+   "speech": "¿Puedes agarrarte fuerte como el caballito? ¡Fuerte, fuerte!",
+   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {
@@ -442459,15 +442441,6 @@
    "text": "¿Por qué los animales del mar viven en el mar?",
    "speech": "¿Por qué los animales del mar viven en el mar?",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_52403136_75",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Mira, el caballito está pequeñito en la concha. La concha lo va a proteger.",
-   "speech": "Mira, el caballito está pequeñito en la concha. La concha lo va a proteger.",
-   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {
@@ -488951,15 +488924,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_81caa38c_65",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¡Mira bien! ¿Dónde se esconde el caballito? ¡Toca la concha rosa!",
-   "speech": "¡Mira bien! ¿Dónde se esconde el caballito? ¡Toca la concha rosa!",
-   "source": "biblioteca/HIS-083/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_81cb37d5_6",
    "lang": "es",
    "style": "tutor",
@@ -499687,6 +499651,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_8cfdc73c_47",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Sí, el alga! El caballito se agarraba al alga.",
+   "speech": "¡Sí, el alga! El caballito se agarraba al alga.",
+   "source": "biblioteca/HIS-083/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_8cfde062_24",
    "lang": "es",
    "style": "tutor",
@@ -508451,6 +508424,15 @@
    "text": "¡Cucú! ¿Quién está escondido?",
    "speech": "¡Cucú! ¿Quién está escondido?",
    "source": "actividades/astronomia.2.12.2.o_sol_xoga_ao_agocho/xogo/1/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_95c87efa_47",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Te acuerdas de a qué se agarraba el caballito?",
+   "speech": "¿Te acuerdas de a qué se agarraba el caballito?",
+   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {
@@ -557768,15 +557750,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_c96fde23_82",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¿Puedes hacerte pequeñito como el caballito en la concha? Pequeño... ¡más pequeño!",
-   "speech": "¿Puedes hacerte pequeñito como el caballito en la concha? Pequeño... ¡más pequeño!",
-   "source": "biblioteca/HIS-083/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_c970f4c7_68",
    "lang": "es",
    "style": "tutor",
@@ -562499,6 +562472,15 @@
    "text": "Quien va en 2-3 años («Primero mojo, después jabón») dice «Circle» y «Mama» a quien va en 0-2 años («Burbujas que vuelan»), haciendo el gesto juntos. La persona adulta marca a los dos.",
    "speech": "Quien va en 2-3 años («Primero mojo, después jabón») dice «Circle» y «Mama» a quien va en 0-2 años («Burbujas que vuelan»), haciendo el gesto juntos. La persona adulta marca a los dos.",
    "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s25/instrucion",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_ce0ce4f6_51",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Mira bien! ¿A qué se agarra el caballito? ¡Tócalo!",
+   "speech": "¡Mira bien! ¿A qué se agarra el caballito? ¡Tócalo!",
+   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {
@@ -580503,6 +580485,15 @@
    "text": "Lo que de verdad necesito es una taza de té.",
    "speech": "Lo que de verdad necesito es una taza de té.",
    "source": "gramatica/punto/46/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_e13dd937_45",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Sí, el alga! El caballito se agarra al alga.",
+   "speech": "¡Sí, el alga! El caballito se agarra al alga.",
+   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {
@@ -610293,6 +610284,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_ffef5a5e_41",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira, el caballito se agarra con la cola.",
+   "speech": "Mira, el caballito se agarra con la cola.",
+   "source": "biblioteca/HIS-083/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_fff070d3_21",
    "lang": "es",
    "style": "tutor",
@@ -622205,15 +622205,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_0c3e6047_67",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Mira, o cabaliño está pequeniño na cuncha. A cuncha vaino protexer.",
-   "speech": "Mira, o cabaliño está pequeniño na cuncha. A cuncha vaino protexer.",
-   "source": "biblioteca/HIS-083/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_0c412f29_24",
    "lang": "gl",
    "style": "tutor",
@@ -628844,6 +628835,15 @@
    "text": "Estírate alto coma unha xirafa canda a árbore. Arriba!",
    "speech": "Estírate alto coma unha xirafa canda a árbore. Arriba!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_12b3644d_44",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira ben! A que se agarra o cabaliño? Tócao!",
+   "speech": "Mira ben! A que se agarra o cabaliño? Tócao!",
+   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {
@@ -636869,6 +636869,15 @@
    "text": "Lista da compra",
    "speech": "Lista da compra",
    "source": "tpr.4_5.marzo/s4/4_5.marzo.s4.shopping-list/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_1af5cc58_52",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Podes agarrarte forte coma o cabaliño? Forte, forte!",
+   "speech": "Podes agarrarte forte coma o cabaliño? Forte, forte!",
+   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {
@@ -656152,15 +656161,6 @@
    "text": "Imos petar coma a chuvia! Toc, toc! Tap!",
    "speech": "Imos petar coma a chuvia! Toc, toc! Tap!",
    "source": "biblioteca/HIS-012/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_2e607587_36",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Lembras onde se agochaba o cabaliño?",
-   "speech": "Lembras onde se agochaba o cabaliño?",
-   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {
@@ -682226,6 +682226,15 @@
    "text": "Navegar!",
    "speech": "Navegar!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_49522b1a_41",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Si, a alga! O cabaliño agarrábase á alga.",
+   "speech": "Si, a alga! O cabaliño agarrábase á alga.",
+   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {
@@ -720883,6 +720892,15 @@
    "text": "Mira! Toca: cebola.",
    "speech": "Mira! Toca: cebola.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_7091867a_37",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Lembras a que se agarraba o cabaliño?",
+   "speech": "Lembras a que se agarraba o cabaliño?",
+   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {
@@ -803068,15 +803086,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_c5dfdc16_47",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Si, a cuncha! O cabaliño estaba na cuncha rosa.",
-   "speech": "Si, a cuncha! O cabaliño estaba na cuncha rosa.",
-   "source": "biblioteca/HIS-083/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_c5e01ad6_28",
    "lang": "gl",
    "style": "tutor",
@@ -817752,6 +817761,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_d5555713_39",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Si, a alga! O cabaliño agárrase á alga.",
+   "speech": "Si, a alga! O cabaliño agárrase á alga.",
+   "source": "biblioteca/HIS-083/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_d55860cb_24",
    "lang": "gl",
    "style": "tutor",
@@ -825087,15 +825105,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_dcf87973_56",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Mira ben! Onde se agocha o cabaliño? Toca a cuncha rosa!",
-   "speech": "Mira ben! Onde se agocha o cabaliño? Toca a cuncha rosa!",
-   "source": "biblioteca/HIS-083/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_dcfc36d9_23",
    "lang": "gl",
    "style": "tutor",
@@ -830718,15 +830727,6 @@
    "text": "Soñei cun gato grande na miña cama!",
    "speech": "Soñei cun gato grande na miña cama!",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_e2a1586d_75",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Podes facerte pequeniño coma o cabaliño na cuncha? Pequeno... máis pequeno!",
-   "speech": "Podes facerte pequeniño coma o cabaliño na cuncha? Pequeno... máis pequeno!",
-   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {
@@ -851789,15 +851789,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_f828ad35_50",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Si, na cuncha! O cabaliño agóchase na cuncha rosa.",
-   "speech": "Si, na cuncha! O cabaliño agóchase na cuncha rosa.",
-   "source": "biblioteca/HIS-083/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_f829be5e_16",
    "lang": "gl",
    "style": "tutor",
@@ -855008,6 +854999,15 @@
    "text": "Mira, Lúa dá a cuncha. Aquí tes!",
    "speech": "Mira, Lúa dá a cuncha. Aquí tes!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_fb73739f_34",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira, o cabaliño agárrase co rabo.",
+   "speech": "Mira, o cabaliño agárrase co rabo.",
+   "source": "biblioteca/HIS-083/significado",
    "pack": true
   },
   {

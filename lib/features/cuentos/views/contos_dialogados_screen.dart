@@ -9,6 +9,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/cabecera.dart';
 import '../../../data/models/conto_dialogado_model.dart';
 import '../../../data/models/tpr_curriculum_scheduler.dart';
+import '../widgets/que_ensina.dart';
 
 /// Los cuentos dialogados de una unidad del plan curricular (F12).
 class ContosDialogadosScreen extends StatefulWidget {
@@ -227,6 +228,13 @@ class _ContoDialogadoScreenState extends State<ContoDialogadoScreen> {
                       ),
                     ),
                   const SizedBox(height: 12),
+                  if (_i == 0)
+                    if (c.ensina case final que?)
+                      QueEnsina(
+                        key: const ValueKey('conto_dialogado_que_ensina'),
+                        texto: que.resolve(lang),
+                        galego: isGl,
+                      ),
                   Text(
                     l.narracion.resolve(lang),
                     style: const TextStyle(

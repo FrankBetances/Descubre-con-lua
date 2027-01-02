@@ -308,17 +308,17 @@
   "microcuento": {
     "id": "microcuento.curso_5_6.08",
     "titulo": {
-      "gl": "Lúa, o raposo e a serpe",
-      "es": "Lúa, el zorro y la serpiente"
+      "gl": "Onde está a serpe?",
+      "es": "¿Dónde está la serpiente?"
     },
     "esperaSegundos": 5,
     "laminas": [
       {
         "lamina": "microcuento_5_6_08_1",
-        "encargo": "Prado de primavera con hierba VERDE y un arbusto redondo a la derecha. Un zorro NARANJA de orejas puntiagudas cuenta con las patas tapándose los ojos, apoyado en un árbol. Lúa, de puntillas y con un dedo en los labios, corre a esconderse detrás del arbusto.",
+        "encargo": "Prado de primavera con hierba VERDE y un arbusto redondo a la derecha. Un zorro NARANJA de orejas puntiagudas cuenta tapándose los ojos, apoyado en un árbol. Lúa tiene la cabeza metida dentro del arbusto y el cuerpo y el rabo enteros fuera.",
         "trama": {
-          "gl": "Unha tarde de abril, Lúa e o raposo xogan ás agachadas no prado. O raposo tapa os ollos e conta: un, dous, tres… Lúa corre de puntas a esconderse detrás dun arbusto. Shhh!",
-          "es": "Una tarde de abril, Lúa y el zorro juegan al escondite en el prado. El zorro se tapa los ojos y cuenta: uno, dos, tres… Lúa corre de puntillas a esconderse detrás de un arbusto. ¡Shhh!"
+          "gl": "Lúa e o raposo xogan ás agachadas. El conta: un, dous, tres… Ela mete a cabeza nun arbusto e xa non ve nada. «Ninguén me ve!», pensa. E o rabo, que?",
+          "es": "Lúa y el zorro juegan al escondite. Él cuenta: uno, dos, tres… Ella mete la cabeza en un arbusto y ya no ve nada. «¡Nadie me ve!», piensa. ¿Y el rabo?"
         },
         "lua": {
           "onomatopeia": "Shhh…",
@@ -393,10 +393,10 @@
       },
       {
         "lamina": "microcuento_5_6_08_2",
-        "encargo": "Detrás del arbusto, Lúa agachada mira con los ojos muy abiertos hacia la hierba. Entre la hierba VERDE asoma una serpiente VERDE CLARO con lunares AMARILLOS, sonriente, que avanza haciendo eses. Al fondo, el zorro NARANJA sigue contando.",
+        "encargo": "Lúa sale del arbusto riéndose. En la hierba VERDE alta, casi del mismo color, una serpiente VERDE con lunares AMARILLOS muy pequeños, sonriente y quieta. El zorro NARANJA, con la pata sobre los ojos como visera, mira hacia otro lado.",
         "trama": {
-          "gl": "Detrás do arbusto, a herba móvese soa… Que misterio! Sss, sss… É unha serpe verde con pintas amarelas, que se achega reptando e sorrí. «Podo xogar eu tamén?»",
-          "es": "Detrás del arbusto, la hierba se mueve sola… ¡Qué misterio! Sss, sss… Es una serpiente verde con lunares amarillos, que se acerca reptando y sonríe. «¿Puedo jugar yo también?»"
+          "gl": "«Vexo un rabo!», di o raposo. Chega unha serpe verde que quere xogar. Quédase na herba verde, sen moverse… O raposo mira e mira, e non a ve. E ti?",
+          "es": "«¡Veo un rabo!», dice el zorro. Llega una serpiente verde que quiere jugar. Se queda en la hierba verde, sin moverse… El zorro mira y mira, y no la ve. ¿Y tú?"
         },
         "lua": {
           "onomatopeia": "Sss, sss, sss!",
@@ -471,10 +471,10 @@
       },
       {
         "lamina": "microcuento_5_6_08_3",
-        "encargo": "Cielo GRIS con gotas grandes de lluvia. Una roca grande con un hueco bajo, como una cueva pequeña. El zorro NARANJA y Lúa entran a gatas en el hueco; la serpiente VERDE CLARO con lunares AMARILLOS ya se desliza dentro. La hierba VERDE brilla mojada.",
+        "encargo": "Cielo GRIS con gotas grandes de lluvia. Una roca grande con un hueco bajo, como una cueva pequeña. El zorro NARANJA y Lúa entran a gatas; la serpiente VERDE CLARO con lunares AMARILLOS se desliza por el lomo del zorro sin que él se dé cuenta. La hierba VERDE brilla mojada.",
         "trama": {
-          "gl": "De súpeto, plof, plof! Comeza a chover forte. Hai que buscar un refuxio! Xunto a unha rocha hai un oco baixiño. A serpe entra reptando, sss; Lúa e o raposo, a gatas. Xusto a tempo!",
-          "es": "De repente, ¡plof, plof! Empieza a llover fuerte. ¡Hay que buscar un refugio! Junto a una roca hay un hueco bajito. La serpiente entra reptando, sss; Lúa y el zorro, a gatas. ¡Justo a tiempo!"
+          "gl": "Plof, plof! Comeza a chover e corren a un oco da rocha. Lúa e o raposo entran a gatas. E a serpe? O raposo non a ve por ningures, pero ela vai con eles, moi calada.",
+          "es": "¡Plof, plof! Empieza a llover y corren a un hueco de la roca. Lúa y el zorro entran a gatas. ¿Y la serpiente? El zorro no la ve por ningún sitio, pero ella va con ellos, muy callada."
         },
         "lua": {
           "onomatopeia": "Plop, plop, plop!",
@@ -549,10 +549,10 @@
       },
       {
         "lamina": "microcuento_5_6_08_4",
-        "encargo": "Dentro del hueco de la roca, en penumbra cálida. El zorro NARANJA tumbado con los ojos cerrados; sobre su lomo, la serpiente VERDE CLARO con lunares AMARILLOS enroscada; Lúa apoyada en su cola, sonriendo. Fuera, una cortina de lluvia.",
+        "encargo": "Dentro del hueco de la roca, en penumbra cálida. El zorro NARANJA levanta una piedra pequeña buscando; lleva enroscada al cuello, como una bufanda, a la serpiente VERDE CLARO con lunares AMARILLOS, que le saca la lengua junto a la oreja. Lúa se tapa la boca de risa. Fuera, lluvia.",
         "trama": {
-          "gl": "Dentro do refuxio está seco e quentiño. A serpe enrólase enriba do raposo, coma unha bufanda verde. Lúa apóiase na súa cola tan suave. E alí, xuntos, escoitan a chuvia, plin, plin, ata que se lles pechan os ollos.",
-          "es": "Dentro del refugio está seco y calentito. La serpiente se enrosca encima del zorro, como una bufanda verde. Lúa se apoya en su cola tan suave. Y allí, juntos, escuchan la lluvia, plin, plin, hasta que se les cierran los ojos."
+          "gl": "Xa secos, o raposo busca a serpe debaixo das pedras, detrás de Lúa… «Onde estará? Menos mal que teño esta bufanda tan quentiña». E a bufanda contesta: sss! Está viva!",
+          "es": "Ya secos, el zorro busca a la serpiente debajo de las piedras, detrás de Lúa… «¿Dónde estará? Menos mal que tengo esta bufanda tan calentita». Y la bufanda contesta: ¡sss! ¡Está viva!"
         },
         "lua": {
           "onomatopeia": "Zzz… plink, plink.",
@@ -625,7 +625,11 @@
           }
         }
       }
-    ]
+    ],
+    "ensina": {
+      "gl": "Cando me agocho, quen me busca non ve o mesmo ca min.",
+      "es": "Cuando me escondo, quien me busca no ve lo mismo que yo."
+    }
   },
   "criterio": "normativa.curso_5_6"
 }

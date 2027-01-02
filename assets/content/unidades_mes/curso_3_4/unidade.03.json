@@ -309,8 +309,8 @@
         "lamina": "microcuento_3_4_03_1",
         "encargo": "Ladera suave de un castañar, en planos limpios. Lúa con bufanda AZUL y un topo pequeño NEGRO con gafas redondas miran un erizo de castaña VERDE abierto en el suelo. Del erizo sale saltando una castaña MARRÓN brillante (líneas de movimiento hacia arriba).",
         "trama": {
-          "gl": "É tempo de magosto no souto. Lúa e a súa amiga, a toupa, atopan un ourizo aberto no chan. De súpeto, de dentro sae dun salto unha castaña brillante: boing! E vaise dando brincos ladeira abaixo.",
-          "es": "Es tiempo de magosto en el castañar. Lúa y su amigo, el topo, encuentran un erizo abierto en el suelo. De repente, de dentro sale de un salto una castaña brillante: ¡boing! Y se va dando brincos cuesta abajo."
+          "gl": "É tempo de magosto no souto. Lúa e a súa amiga, a toupa, atopan un ourizo aberto. Boing! Sae dun salto unha castaña brillante e vaise ladeira abaixo. Hai que collela!",
+          "es": "Es tiempo de magosto en el castañar. Lúa y su amigo, el topo, encuentran un erizo abierto. ¡Boing! Sale de un salto una castaña brillante y se va cuesta abajo. ¡Hay que cogerla!"
         },
         "lua": {
           "onomatopeia": "Boing, boing!",
@@ -387,8 +387,8 @@
         "lamina": "microcuento_3_4_03_2",
         "encargo": "La castaña MARRÓN rueda cuesta abajo (líneas curvas detrás) y se para contra una calabaza NARANJA grande y redonda. Lúa, con su bufanda AZUL, rueda por la hierba riéndose; el topo NEGRO con gafas baja corriendo detrás. Fondo liso.",
         "trama": {
-          "gl": "A castaña rola, rola, rola… e para, poc!, contra unha cabaza laranxa enorme. A toupa baixa correndo e Lúa rola tamén pola herba para chegar antes, entre risas. Onde está a castaña? Ao pé da cabaza!",
-          "es": "La castaña rueda, rueda, rueda… y se para, ¡poc!, contra una calabaza naranja enorme. El topo baja corriendo y Lúa también rueda por la hierba para llegar antes, entre risas. ¿Dónde está la castaña? ¡Al pie de la calabaza!"
+          "gl": "A castaña rola soa, rola, rola… Lúa e a toupa baixan rolando detrás, pero non a alcanzan. Ata que, poc!, bate contra unha cabaza laranxa enorme e queda parada. Boa freada!",
+          "es": "La castaña rueda sola, rueda, rueda… Lúa y el topo bajan rodando detrás, pero no la alcanzan. Hasta que ¡poc!, choca contra una calabaza naranja enorme y se queda quieta. ¡Buen frenazo!"
         },
         "lua": {
           "onomatopeia": "Poc!",
@@ -463,10 +463,10 @@
       },
       {
         "lamina": "microcuento_3_4_03_3",
-        "encargo": "Junto a la calabaza NARANJA, Lúa con su bufanda AZUL y el topo NEGRO con gafas, sentados sobre una manta de cuadros. Lúa ofrece al topo, con la mano abierta, una castaña MARRÓN asada de la que sale un hilo de vapor. Entre los dos, un cucurucho de papel con más castañas.",
+        "encargo": "La misma ladera. Una abuela topo NEGRA con pañuelo. Un cucurucho de papel volcado y las castañas MARRONES paradas en fila contra la calabaza NARANJA. El topo NEGRO con gafas, patas arriba, también frenado contra la calabaza. Lúa, con bufanda AZUL, ríe. Sin fuego en la escena.",
         "trama": {
-          "gl": "Detrás da cabaza agarda unha sorpresa: o magosto! Un cucurucho cheo de castañas asadas. Lúa sopra unha, fu, fu, e dálla á toupa. Están quentiñas e saben de marabilla. Ñam, ñam!",
-          "es": "Detrás de la calabaza espera una sorpresa: ¡el magosto! Un cucurucho lleno de castañas asadas. Lúa sopla una, fu, fu, y se la da al topo. Están calentitas y saben de maravilla. ¡Ñam, ñam!"
+          "gl": "No magosto, a avoa toupa reparte castañas xa temperadas. Antes, Lúa pon a cabaza máis abaixo, por se acaso. O cucurucho envorca: poc, poc, poc! Non se escapa ningunha. E a toupa, que rola detrás, tampouco: poc!",
+          "es": "En el magosto, la abuela topo reparte castañas ya templadas. Antes, Lúa pone la calabaza más abajo, por si acaso. El cucurucho se vuelca: ¡poc, poc, poc! No se escapa ninguna. Y el topo, que rueda detrás, tampoco: ¡poc!"
         },
         "lua": {
           "onomatopeia": "Ñam, ñam!",
@@ -539,7 +539,11 @@
           }
         }
       }
-    ]
+    ],
+    "ensina": {
+      "gl": "Costa abaixo a castaña rola soa, e para se algo a frea.",
+      "es": "Cuesta abajo la castaña rueda sola, y se para si algo la frena."
+    }
   },
   "criterio": "normativa.curso_3_4"
 }

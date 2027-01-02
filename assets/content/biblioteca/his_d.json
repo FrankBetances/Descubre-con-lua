@@ -2155,20 +2155,20 @@
     "cohorte": "4_6",
     "unidade": "T3.U4.2",
     "titulo": {
-      "gl": "O cabaliño de mar e a treboada",
-      "es": "El caballito de mar y la tormenta",
-      "en": "The Seahorse and the Storm"
+      "gl": "O cabaliño que non se deixa levar",
+      "es": "El caballito que no se deja llevar",
+      "en": "The Seahorse That Holds On"
     },
     "parametros": {
       "escenario": "ESC-06",
       "desafio": {
-        "gl": "Ocultamento dun obxecto: cando chega a treboada, o cabaliño de mar agóchase nunha cuncha e Lúa non o atopa.",
-        "es": "Ocultamiento de un objeto: cuando llega la tormenta, el caballito de mar se esconde en una concha y Lúa no lo encuentra."
+        "gl": "Descubrimento: cando o mar se revolve, a corrente leva a Lúa, e o cabaliño queda no seu sitio.",
+        "es": "Descubrimiento: cuando el mar se revuelve, la corriente se lleva a Lúa, y el caballito se queda en su sitio."
       },
       "accion": "ACT-06",
       "resolucion": {
-        "gl": "Abrazo e contacto de apego: acabada a treboada, o cabaliño sae e enrosca o rabo no dedo de Lúa nunha aperta.",
-        "es": "Abrazo y contacto de apego: acabada la tormenta, el caballito sale y enrosca la cola en el dedo de Lúa en un abrazo."
+        "gl": "Abrazo e contacto de apego: Lúa agárrase á mesma alga ca el e, coa calma, o cabaliño enrosca o rabo no seu dedo.",
+        "es": "Abrazo y contacto de apego: Lúa se agarra a la misma alga que él y, con la calma, el caballito enrosca la cola en su dedo."
       }
     },
     "palabrasDiana": [
@@ -2185,12 +2185,12 @@
       {
         "papel": "motivacion",
         "dibujo": {
-          "gl": "Fondo do mar azul claro e area lisa. Lúa coas gafas de mergullo e un cabaliño de mar laranxa de rabo enroscado, cara a cara. Na parte alta, a superficie da auga con ondas escuras.",
-          "es": "Fondo del mar azul claro y arena lisa. Lúa con las gafas de buceo y un caballito de mar naranja de cola enroscada, cara a cara. En la parte alta, la superficie del agua con olas oscuras."
+          "gl": "Fondo do mar azul claro e area lisa, cunha cuncha rosa grande e algas verdes. Lúa coas gafas de mergullo e un cabaliño de mar laranxa de rabo enroscado, cara a cara. Na parte alta, a superficie con ondas escuras.",
+          "es": "Fondo del mar azul claro y arena lisa, con una concha rosa grande y algas verdes. Lúa con las gafas de buceo y un caballito de mar naranja de cola enroscada, cara a cara. En la parte alta, la superficie con olas oscuras."
         },
         "narracion": {
-          "gl": "Lúa mergúllase no mar e atopa o seu amigo, un cabaliño de mar laranxa co rabo enroscado. Xogan a dar voltas entre a area e as algas. Pero Lúa mira para arriba: na superficie da auga as ondas móvense moito, porque fóra sopra un vento forte. Lúa di:",
-          "es": "Lúa se sumerge en el mar y encuentra a su amigo, un caballito de mar naranja con la cola enroscada. Juegan a dar vueltas entre la arena y las algas. Pero Lúa mira hacia arriba: en la superficie del agua las olas se mueven mucho, porque fuera sopla un viento fuerte. Lúa dice:"
+          "gl": "Lúa mergúllase no mar e atopa o seu amigo, un cabaliño de mar laranxa co rabo enroscado. Xogan a dar voltas entre as algas e unha cuncha rosa. Pero arriba as ondas móvense moito. Lúa di:",
+          "es": "Lúa se sumerge en el mar y encuentra a su amigo, un caballito de mar naranja con la cola enroscada. Juegan a dar vueltas entre las algas y una concha rosa. Pero arriba las olas se mueven mucho. Lúa dice:"
         },
         "lua": {
           "en": "Hello, little seahorse! Look up! It is windy up there!",
@@ -2253,12 +2253,12 @@
       {
         "papel": "peripecia",
         "dibujo": {
-          "gl": "As algas verdes inclinadas todas cara a un lado, empurradas pola corrente. Lúa no medio, cos brazos abertos, buscando. O cabaliño xa non aparece en ningún sitio.",
-          "es": "Las algas verdes inclinadas todas hacia un lado, empujadas por la corriente. Lúa en el medio, con los brazos abiertos, buscando. El caballito ya no aparece en ningún sitio."
+          "gl": "As algas verdes inclinadas todas cara a un lado pola corrente. Lúa patas arriba, dando voltas, coas gafas torcidas. O cabaliño non se ve.",
+          "es": "Las algas verdes inclinadas todas hacia un lado por la corriente. Lúa patas arriba, dando vueltas, con las gafas torcidas. El caballito no se ve."
         },
         "narracion": {
-          "gl": "De súpeto chega a treboada. A auga empeza a moverse moito, as algas dobran dun lado ao outro e a area levántase en remuíños. Lúa pecha os ollos un momento e, cando os abre, o cabaliño de mar xa non está! Lúa busca por todas partes e chama:",
-          "es": "De repente llega la tormenta. El agua empieza a moverse mucho, las algas se doblan de un lado a otro y la arena se levanta en remolinos. Lúa cierra los ojos un momento y, cuando los abre, ¡el caballito de mar ya no está! Lúa busca por todas partes y llama:"
+          "gl": "Agora a auga revólvese tamén abaixo. Fuuu! As algas dobran, a area levántase en remuíños e a corrente leva a Lúa coma unha pelota. Ela dá voltas e voltas, e xa non ve o seu amigo. Onde estará? Lúa chama:",
+          "es": "Ahora el agua se revuelve también abajo. ¡Fuuu! Las algas se doblan, la arena se levanta en remolinos y la corriente se lleva a Lúa como una pelota. Ella da vueltas y vueltas, y ya no ve a su amigo. ¿Dónde estará? Lúa llama:"
         },
         "lua": {
           "en": "Whoosh! A stormy sea! Seahorse? Where are you?",
@@ -2321,12 +2321,12 @@
       {
         "papel": "climax",
         "dibujo": {
-          "gl": "Primeiro plano dunha cuncha grande rosa, aberta un pouquiño. Pola fenda asoman dous ollos e o fociño do cabaliño. Lúa achégase cunha man aberta.",
-          "es": "Primer plano de una concha grande rosa, abierta un poquito. Por la rendija asoman dos ojos y el hocico del caballito. Lúa se acerca con una mano abierta."
+          "gl": "Detrás dunha cuncha rosa grande, o cabaliño laranxa co rabo enroscado nunha alga verde, dereito e tranquilo. Lúa, ao lado, agarrada á mesma alga coas dúas mans, cos pés flotando.",
+          "es": "Detrás de una concha rosa grande, el caballito naranja con la cola enroscada en un alga verde, derecho y tranquilo. Lúa, al lado, agarrada a la misma alga con las dos manos, con los pies flotando."
         },
         "narracion": {
-          "gl": "Lúa busca entre as algas, detrás das pedras e debaixo da area. Nada. Ata que ve unha cuncha rosa enorme que se move un pouquiño. Achégase amodo e mira pola fenda: alí está o cabaliño, encollido e asustado! Lúa sorrí e dille con voz doce:",
-          "es": "Lúa busca entre las algas, detrás de las piedras y debajo de la arena. Nada. Hasta que ve una concha rosa enorme que se mueve un poquito. Se acerca despacio y mira por la rendija: ¡allí está el caballito, encogido y asustado! Lúa sonríe y le dice con voz dulce:"
+          "es": "¡Allí está, tan tranquilo, detrás de la concha, que frena el agua! Además tiene la cola enroscada en un alga, como quien se sujeta a un pasamanos. Lúa se pone a su lado y se agarra a la misma alga con las dos manos. ¡Ya no da vueltas! Y dice:",
+          "gl": "Alí está, tan tranquilo, detrás da cuncha, que frea a auga! Ademais ten o rabo enroscado nunha alga, coma quen se suxeita a un pasamáns. Lúa ponse ao seu lado e agárrase á mesma alga coas dúas mans. Xa non dá voltas! E di:"
         },
         "lua": {
           "en": "There you are! It is stormy up there! The shell will protect you!",
@@ -2336,21 +2336,21 @@
         "onomatopeia": "Whoosh, whoosh!",
         "crowd": {
           "nivel1": {
-            "en": "Look closely! Where is the seahorse hiding? Touch the pink shell!",
-            "gl": "Mira ben! Onde se agocha o cabaliño? Toca a cuncha rosa!",
-            "es": "¡Mira bien! ¿Dónde se esconde el caballito? ¡Toca la concha rosa!",
+            "en": "Look closely! What is the seahorse holding? Touch it!",
+            "gl": "Mira ben! A que se agarra o cabaliño? Tócao!",
+            "es": "¡Mira bien! ¿A qué se agarra el caballito? ¡Tócalo!",
             "axuda": {
-              "gl": "Sinala os ollos que asoman e agarda.",
-              "es": "Señala los ojos que asoman y espera."
+              "gl": "Sinala o rabo do cabaliño e agarda.",
+              "es": "Señala la cola del caballito y espera."
             }
           },
           "nivel2": {
-            "en": "Can you curl up small like the seahorse in the shell? Small... smaller!",
-            "gl": "Podes facerte pequeniño coma o cabaliño na cuncha? Pequeno... máis pequeno!",
-            "es": "¿Puedes hacerte pequeñito como el caballito en la concha? Pequeño... ¡más pequeño!",
+            "en": "Can you hold on tight like the seahorse? Hold, hold!",
+            "gl": "Podes agarrarte forte coma o cabaliño? Forte, forte!",
+            "es": "¿Puedes agarrarte fuerte como el caballito? ¡Fuerte, fuerte!",
             "axuda": {
-              "gl": "Encóllete ti na cadeira, cos brazos arredor dos xeonllos.",
-              "es": "Encógete tú en la silla, con los brazos alrededor de las rodillas."
+              "gl": "Agarra ti a beira da cadeira coas dúas mans e abanea o corpo.",
+              "es": "Agarra tú el borde de la silla con las dos manos y balancea el cuerpo."
             }
           },
           "nivel3": {
@@ -2364,19 +2364,19 @@
           }
         },
         "espera": {
-          "gl": "Tres tempos. (1) Fai a pregunta e cala de 3 a 5 segundos, encollida e quieta, coma na cuncha. (2) Se chega resposta —un xesto, un son ou unha palabra—, devólvea ben dita no turno seguinte. (3) Agarda uns 3 segundos máis antes de celebrar ou de pasar á pregunta seguinte.",
-          "es": "Tres tiempos. (1) Haz la pregunta y calla de 3 a 5 segundos, encogida y quieta, como en la concha. (2) Si llega respuesta —un gesto, un sonido o una palabra—, devuélvela bien dicha en el turno siguiente. (3) Espera unos 3 segundos más antes de celebrar o de pasar a la pregunta siguiente."
+          "gl": "Tres tempos. (1) Fai a pregunta e cala de 3 a 5 segundos, coas mans agarradas forte e quietas. (2) Se chega resposta —un xesto, un son ou unha palabra—, devólvea ben dita no turno seguinte. (3) Agarda uns 3 segundos máis antes de celebrar ou de pasar á pregunta seguinte.",
+          "es": "Tres tiempos. (1) Haz la pregunta y calla de 3 a 5 segundos, con las manos agarradas fuerte y quietas. (2) Si llega respuesta —un gesto, un sonido o una palabra—, devuélvela bien dicha en el turno siguiente. (3) Espera unos 3 segundos más antes de celebrar o de pasar a la pregunta siguiente."
         },
         "recast": {
           "silencio": {
-            "en": "Look, the seahorse is small in the shell. The shell will protect it.",
-            "gl": "Mira, o cabaliño está pequeniño na cuncha. A cuncha vaino protexer.",
-            "es": "Mira, el caballito está pequeñito en la concha. La concha lo va a proteger."
+            "en": "Look, the seahorse holds on with its tail.",
+            "gl": "Mira, o cabaliño agárrase co rabo.",
+            "es": "Mira, el caballito se agarra con la cola."
           },
           "linguaCasa": {
-            "en": "Yes, in the shell! The seahorse is hiding in the pink shell.",
-            "gl": "Si, na cuncha! O cabaliño agóchase na cuncha rosa.",
-            "es": "¡Sí, en la concha! El caballito se esconde en la concha rosa."
+            "en": "Yes, the seaweed! The seahorse holds on to the seaweed.",
+            "gl": "Si, a alga! O cabaliño agárrase á alga.",
+            "es": "¡Sí, el alga! El caballito se agarra al alga."
           },
           "aproximacion": {
             "en": "Yes, shell! A big pink shell.",
@@ -2389,12 +2389,12 @@
       {
         "papel": "desenlace",
         "dibujo": {
-          "gl": "Auga tranquila e luminosa; as algas, dereitas. O cabaliño de mar fóra da cuncha enrosca o rabo arredor dun dedo de Lúa. Os dous sorrín.",
-          "es": "Agua tranquila y luminosa; las algas, derechas. El caballito de mar fuera de la concha enrosca la cola alrededor de un dedo de Lúa. Los dos sonríen."
+          "gl": "Auga tranquila e luminosa; as algas, dereitas. Lúa aínda agarrada a unha alga cunha man, cun só dedo da outra estirado; o cabaliño enrosca o rabo nel. Os dous sorrín.",
+          "es": "Agua tranquila y luminosa; las algas, derechas. Lúa todavía agarrada a un alga con una mano, con un solo dedo de la otra estirado; el caballito enrosca la cola en él. Los dos sonríen."
         },
         "narracion": {
-          "gl": "Pouco a pouco, a auga acouga. As algas quedan dereitas e a area volve ao fondo. A treboada pasou! Lúa achega a man á cuncha e espera. O cabaliño asoma, sae nadando e enrosca o seu rabo no dedo de Lúa, coma unha aperta pequeniña. Lúa ri e di:",
-          "es": "Poco a poco, el agua se calma. Las algas se quedan derechas y la arena vuelve al fondo. ¡La tormenta ha pasado! Lúa acerca la mano a la concha y espera. El caballito asoma, sale nadando y enrosca su cola en el dedo de Lúa, como un abrazo pequeñito. Lúa se ríe y dice:"
+          "gl": "Pouco a pouco a auga acouga, as algas quedan dereitas e o cabaliño solta a súa. Lúa aínda está agarrada, ben forte, por se acaso! El ri e ofrécelle o rabo. Ela solta un dedo, só un, e el enróscase nel. Lúa di:",
+          "es": "Poco a poco el agua se calma, las algas se ponen derechas y el caballito suelta la suya. ¡Lúa todavía está agarrada, bien fuerte, por si acaso! Él se ríe y le ofrece la cola. Ella suelta un dedo, solo uno, y él se enrosca en él. Lúa dice:"
         },
         "lua": {
           "en": "Are you ready? The storm is over! A tail hug!",
@@ -2422,12 +2422,12 @@
             }
           },
           "nivel3": {
-            "en": "Do you remember where the seahorse was hiding?",
-            "gl": "Lembras onde se agochaba o cabaliño?",
-            "es": "¿Te acuerdas de dónde se escondía el caballito?",
+            "en": "Do you remember what the seahorse was holding?",
+            "gl": "Lembras a que se agarraba o cabaliño?",
+            "es": "¿Te acuerdas de a qué se agarraba el caballito?",
             "axuda": {
-              "gl": "Sinala a cuncha rosa e agarda, sen nomeala.",
-              "es": "Señala la concha rosa y espera, sin nombrarla."
+              "gl": "Sinala a alga e agarda, sen nomeala.",
+              "es": "Señala el alga y espera, sin nombrarla."
             }
           }
         },
@@ -2447,15 +2447,19 @@
             "es": "¡Sí, un abrazo! El caballito abraza a Lúa con la cola."
           },
           "aproximacion": {
-            "en": "Yes, the shell! The seahorse was in the pink shell.",
-            "gl": "Si, a cuncha! O cabaliño estaba na cuncha rosa.",
-            "es": "¡Sí, la concha! El caballito estaba en la concha rosa."
+            "en": "Yes, the seaweed! The seahorse held on to the seaweed.",
+            "gl": "Si, a alga! O cabaliño agarrábase á alga.",
+            "es": "¡Sí, el alga! El caballito se agarraba al alga."
           }
         },
         "imaxe": "assets/brand/contos/his083_4.png"
       }
     ],
-    "fonte": "biblioteca-cuentos-dialogicos-bilingues.txt:43-47,137-141,160-162,174-185,339-351,390-435"
+    "fonte": "biblioteca-cuentos-dialogicos-bilingues.txt:43-47,137-141,160-162,174-185,339-351,390-435",
+    "ensina": {
+      "gl": "Cando a auga se revolve, o cabaliño de mar agárrase co rabo para que non o leve.",
+      "es": "Cuando el agua se revuelve, el caballito de mar se agarra con la cola para que no lo lleve."
+    }
   },
   {
     "id": "HIS-084",

@@ -315,8 +315,8 @@
   "microcuento": {
     "id": "microcuento.curso_5_6.07",
     "titulo": {
-      "gl": "Lúa e a miñoca xardineira",
-      "es": "Lúa y la lombriz jardinera"
+      "gl": "O gromo da cabeza caída",
+      "es": "El brote de la cabeza caída"
     },
     "esperaSegundos": 5,
     "laminas": [
@@ -324,8 +324,8 @@
         "lamina": "microcuento_5_6_07_1",
         "encargo": "Mesa de jardín al aire libre, fondo liso con un sol pequeño. Lúa con delantal AMARILLO sostiene una maceta MARRÓN de cartón vacía y, en la otra mano, una semilla pequeña. Del saco de tierra asoma una lombriz ROSA con gafas redondas.",
         "trama": {
-          "gl": "Chegou a primavera e Lúa quere sementar. Ten un testo marrón de cartón, deses que despois se plantan enteiros, e unha semente pequeniña. Do saco da terra sae unha miñoca rosa: «Podo axudar?»",
-          "es": "Ha llegado la primavera y Lúa quiere sembrar. Tiene una maceta marrón de cartón, de esas que luego se plantan enteras, y una semilla pequeñita. Del saco de tierra sale una lombriz rosa: «¿Puedo ayudar?»"
+          "gl": "Chegou a primavera e Lúa quere sementar. Ten un testo de cartón e unha semente pequeniña, pero falta a terra. Do saco sae unha miñoca rosa: «Podo axudar?»",
+          "es": "Ha llegado la primavera y Lúa quiere sembrar. Tiene una maceta de cartón y una semilla pequeñita, pero falta la tierra. Del saco sale una lombriz rosa: «¿Puedo ayudar?»"
         },
         "lua": {
           "onomatopeia": "Pop!",
@@ -402,8 +402,8 @@
         "lamina": "microcuento_5_6_07_2",
         "encargo": "Primer plano de la maceta MARRÓN llena de tierra hasta arriba. Lúa con delantal AMARILLO echa el último puñado de tierra. La lombriz ROSA con gafas redondas asoma la cabeza por el centro de la tierra, haciendo un agujerito. Migas de tierra en la mesa.",
         "trama": {
-          "gl": "Lúa enche o testo de terra, puñado a puñado, ata arriba. E agora, onde vai a semente? A miñoca métese na terra, fura que fura… e sae deixando un buraquiño perfecto no medio.",
-          "es": "Lúa llena la maceta de tierra, puñado a puñado, hasta arriba. Y ahora, ¿dónde va la semilla? La lombriz se mete en la tierra, excava que te excava… y sale dejando un agujerito perfecto en el medio."
+          "gl": "Lúa enche o testo de terra, puñado a puñado. A miñoca fura que fura e deixa un buraquiño no medio. Alí cae a semente, e agora toca agardar na fiestra.",
+          "es": "Lúa llena la maceta de tierra, puñado a puñado. La lombriz excava que te excava y deja un agujerito en el medio. Allí cae la semilla, y ahora toca esperar en la ventana."
         },
         "lua": {
           "onomatopeia": "Scoop, scoop!",
@@ -478,10 +478,10 @@
       },
       {
         "lamina": "microcuento_5_6_07_3",
-        "encargo": "La maceta MARRÓN en la ventana, con un brote VERDE pequeño y caído hacia un lado. Arriba brilla un sol grande y AMARILLO. Lúa con delantal AMARILLO inclina una regadera AZUL de la que caen gotas; la lombriz ROSA con gafas redondas asoma del borde de la maceta y abre la boca para beber una gota.",
+        "encargo": "La maceta MARRÓN en la ventana, con un brote VERDE pequeño que se va levantando (dibujado en dos posiciones, caído y derecho). Arriba, un sol grande y AMARILLO. A un lado, una hoja de papel grande que se usó para darle sombra. Lúa con delantal AMARILLO inclina una regadera AZUL; la lombriz ROSA con gafas redondas mira desde el borde.",
         "trama": {
-          "gl": "Pasan uns días e sae un gromo verde! Pero hoxe o sol aperta moito e o gromo está murcho, coa cabeciña caída. Lúa colle a regadeira: chis, chis, chis. Amodo, o gromo vólvese poñer dereito.",
-          "es": "Pasan unos días y ¡sale un brote verde! Pero hoy el sol aprieta mucho y el brote está mustio, con la cabecita caída. Lúa coge la regadera: chis, chis, chis. Poco a poco, el brote se vuelve a poner derecho."
+          "gl": "Sae un gromo verde! Pero un día de calor ten a cabeza caída. Terá sono? Fanlle sombra: segue caído. Entón Lúa colle a regadeira e fai de choiva: chis, chis. O gromo érguese. Tiña sede!",
+          "es": "¡Sale un brote verde! Pero un día de calor tiene la cabeza caída. ¿Tendrá sueño? Le tapan el sol: sigue caído. Entonces Lúa coge la regadera y hace de lluvia: chis, chis. El brote se levanta. ¡Tenía sed!"
         },
         "lua": {
           "onomatopeia": "Sprinkle, sprinkle!",
@@ -556,10 +556,10 @@
       },
       {
         "lamina": "microcuento_5_6_07_4",
-        "encargo": "Jardín con la planta ya crecida en la tierra: hojas VERDES anchas, más alta que Lúa, y una flor ROJA arriba. Lúa con delantal AMARILLO está tumbada a su sombra, con los ojos cerrados; la lombriz ROSA con gafas redondas duerme enroscada a su lado. Luz suave de tarde.",
+        "encargo": "Jardín con la planta ya crecida en la tierra: hojas VERDES anchas, más alta que Lúa, y una flor ROJA arriba. Al lado, una ventana con una maceta y una flor AMARILLA que se endereza. Lúa con delantal AMARILLO riega; la lombriz ROSA con gafas redondas deja caer la cabeza debajo del chorro, con un ojo abierto y cara de pilla.",
         "trama": {
-          "gl": "Lúa e a miñoca plantan o testo enteiro no xardín, porque o cartón tamén se desfai na terra. Semana a semana, a planta medra e medra… ata ser máis alta ca Lúa! Agora, á súa sombra, as dúas descansan tranquilas.",
-          "es": "Lúa y la lombriz plantan la maceta entera en el jardín, porque el cartón también se deshace en la tierra. Semana a semana, la planta crece y crece… ¡hasta ser más alta que Lúa! Ahora, a su sombra, las dos descansan tranquilas."
+          "gl": "No xardín, a planta medra ata ser máis alta ca Lúa, cunha flor vermella. Un día, a flor da fiestra ten a cabeza caída. Xa saben! Auga. E a miñoca deixa caer a súa, para que a reguen tamén!",
+          "es": "En el jardín, la planta crece hasta ser más alta que Lúa, con una flor roja. Un día, la flor de la ventana tiene la cabeza caída. ¡Ya saben! Agua. Y la lombriz deja caer la suya, ¡para que la rieguen también!"
         },
         "lua": {
           "onomatopeia": "Aaah… zzz.",
@@ -632,7 +632,11 @@
           }
         }
       }
-    ]
+    ],
+    "ensina": {
+      "gl": "A planta coa cabeza caída érguese cando lle dan auga.",
+      "es": "La planta con la cabeza caída se levanta cuando le dan agua."
+    }
   },
   "criterio": "normativa.curso_5_6"
 }

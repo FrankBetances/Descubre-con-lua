@@ -322,10 +322,10 @@
     "laminas": [
       {
         "lamina": "microcuento_5_6_05_1",
-        "encargo": "Jardín de invierno con escarcha BLANCA. Una fuente pequeña de piedra con el agua congelada (hielo AZUL CLARO). En el borde, tres gorriones MARRONES con bufandas AMARILLAS tiritan. Lúa, a la izquierda, con un plato AZUL en las manos.",
+        "encargo": "Patio en invierno, con el suelo seco y sin hielo. Una fuente pequeña de piedra con el agua congelada (hielo AZUL CLARO). En el borde, tres gorriones MARRONES con bufandas AMARILLAS tiritan. Lúa, al otro extremo de una raya de tiza BLANCA, con un plato AZUL vacío y una jarra de agua al lado.",
         "trama": {
-          "gl": "Que mañá tan fría de xaneiro! No xardín, a fonte dos paxariños está xeada e eles non poden beber. Lúa ten unha idea: encher un prato azul con auga e levarllo.",
-          "es": "¡Qué mañana tan fría de enero! En el jardín, la fuente de los pajaritos está helada y no pueden beber. Lúa tiene una idea: llenar un plato azul de agua y llevárselo."
+          "gl": "Que mañá tan fría de xaneiro! A fonte dos paxariños está xeada e non poden beber. Lúa quere levarlles auga nun prato azul, seguindo a raia de tiza do patio.",
+          "es": "¡Qué mañana tan fría de enero! La fuente de los pajaritos está helada y no pueden beber. Lúa quiere llevarles agua en un plato azul, siguiendo la raya de tiza del patio."
         },
         "lua": {
           "onomatopeia": "Brrr, brrr!",
@@ -400,10 +400,10 @@
       },
       {
         "lamina": "microcuento_5_6_05_2",
-        "encargo": "Lúa con el plato AZUL lleno de agua en las dos manos, mirando el suelo con atención. El camino del jardín brilla de escarcha BLANCA. Delante, un tronco bajo atravesado. Al fondo, los tres gorriones MARRONES con bufandas AMARILLAS esperan sobre la fuente helada.",
+        "encargo": "Lúa corre por la raya de tiza BLANCA con el plato AZUL; el agua salta por los lados y deja charquitos detrás. Al fondo, los tres gorriones MARRONES con bufandas AMARILLAS miran el plato casi vacío desde la fuente helada.",
         "trama": {
-          "gl": "Lúa enche o prato azul de auga. Pero o camiño do xardín está xeado e esvaradío, e no medio hai un tronco baixo. Se vai rápido, a auga vaise derramar! Fai frío, así que… con moito coidado.",
-          "es": "Lúa llena el plato azul de agua. Pero el camino del jardín está helado y resbaladizo, y en medio hay un tronco bajo. Si va rápido, ¡el agua se va a derramar! Hace frío, así que… con mucho cuidado."
+          "gl": "Lúa enche o prato ata o bordo e bota a correr. Plis, plas! A auga salta por todas partes e o prato chega baleiro. Volve á xerra: desta vez irá con moito coidado.",
+          "es": "Lúa llena el plato hasta el borde y echa a correr. ¡Plis, plas! El agua salta por todas partes y el plato llega vacío. Vuelve a la jarra: esta vez irá con mucho cuidado."
         },
         "lua": {
           "onomatopeia": "Wobble, wobble!",
@@ -478,10 +478,10 @@
       },
       {
         "lamina": "microcuento_5_6_05_3",
-        "encargo": "Primer plano: Lúa de pie sobre el tronco bajo, un pie delante del otro, con los brazos estirados sosteniendo el plato AZUL; el agua forma una ola pequeña que no llega a salirse. Los tres gorriones MARRONES con bufandas AMARILLAS la miran con las alas en alto.",
+        "encargo": "Primer plano: Lúa camina por la raya de tiza BLANCA, un pie delante del otro, con los brazos estirados sosteniendo el plato AZUL, que lleva agua hasta la mitad; detrás, unas gotas en el suelo. Los tres gorriones MARRONES con bufandas AMARILLAS miran atentos.",
         "trama": {
-          "gl": "Lúa sobe ao tronco. Un pé, outro pé… A auga do prato móvese dun lado ao outro: plis, plas! Os paxariños nin respiran. Lúa respira fondo… e chega ao outro lado sen derramar nin unha pinga!",
-          "es": "Lúa se sube al tronco. Un pie, otro pie… El agua del plato se mueve de un lado a otro: ¡plis, plas! Los pajaritos ni respiran. Lúa respira hondo… ¡y llega al otro lado sin derramar ni una gota!"
+          "gl": "Outra vez ata o bordo, e agora amodiño, un pé diante do outro pola raia. A auga abanea: plis… plas! Chega só a metade. E se o enche menos?",
+          "es": "Otra vez hasta el borde, y ahora muy despacio, un pie delante del otro por la raya. El agua se mece: ¡plis… plas! Llega solo la mitad. ¿Y si lo llena menos?"
         },
         "lua": {
           "onomatopeia": "Splish… splosh!",
@@ -489,10 +489,10 @@
         },
         "triada": {
           "sinalar": {
-            "en": "Where is the log? Touch Lúa's balance beam!",
+            "en": "Where is the line? Touch Lúa's white line!",
             "axuda": {
-              "gl": "Pasa o dedo polo tronco e agarda.",
-              "es": "Pasa el dedo por el tronco y espera."
+              "gl": "Pasa o dedo pola raia de tiza e agarda.",
+              "es": "Pasa el dedo por la raya de tiza y espera."
             }
           },
           "imitar": {
@@ -514,15 +514,15 @@
           "silencio": {
             "en": "Look, Lúa balances. Step… step… balance!",
             "axuda": {
-              "gl": "Abre ti os brazos e fai que camiñas por un tronco.",
-              "es": "Abre tú los brazos y haz como que caminas por un tronco."
+              "gl": "Abre ti os brazos e fai que camiñas por unha raia.",
+              "es": "Abre tú los brazos y haz como que caminas por una raya."
             }
           },
           "sinala": {
-            "en": "Yes! The log! Lúa balances on the log!",
+            "en": "Yes! The line! Lúa walks on the line!",
             "axuda": {
-              "gl": "Asente e percorre o tronco co dedo.",
-              "es": "Asiente y recorre el tronco con el dedo."
+              "gl": "Asente e percorre a raia co dedo.",
+              "es": "Asiente y recorre la raya con el dedo."
             }
           },
           "linguaCasa": {
@@ -534,7 +534,7 @@
               "gl": "Si, que equilibrio!",
               "es": "¡Sí, qué equilibrio!"
             },
-            "en": "Balance! Lúa balances the plate on the log!"
+            "en": "Balance! Lúa balances the plate on the line!"
           },
           "unhaPalabra": {
             "di": "Balance!",
@@ -547,7 +547,7 @@
         },
         "casa": {
           "tipo": "recordar",
-          "en": "What did Lúa carry across the log?",
+          "en": "What did Lúa carry along the line?",
           "axuda": {
             "gl": "Se non se lembra, fai o xesto de levar un prato coas dúas mans e agarda: «A plate of water!».",
             "es": "Si no se acuerda, haz el gesto de llevar un plato con las dos manos y espera: «A plate of water!»."
@@ -556,10 +556,10 @@
       },
       {
         "lamina": "microcuento_5_6_05_4",
-        "encargo": "Lúa sentada en el suelo junto al plato AZUL, ya colocado al lado de la fuente helada. Los tres gorriones MARRONES con bufandas AMARILLAS beben del plato con el pico dentro del agua. Lúa sonríe con las manos en las rodillas.",
+        "encargo": "Lúa sentada junto al plato AZUL, al lado de la fuente helada. Dos gorriones MARRONES con bufanda AMARILLA beben; el tercero, con el pico abierto para cantar, deja caer un chorro de agua y pone cara de sorpresa. Lúa se ríe.",
         "trama": {
-          "gl": "Lúa pousa o prato ao lado da fonte. Os paxariños baixan voando e beben, glu, glu, glu. Que fresquiña está a auga! Despois cantan pío, pío, para darlle as grazas.",
-          "es": "Lúa deja el plato al lado de la fuente. Los pajaritos bajan volando y beben, glu, glu, glu. ¡Qué fresquita está el agua! Después cantan pío, pío, para darle las gracias."
+          "gl": "Medio prato e amodo: chega toda! Os paxariños beben, glu, glu. Un lambón enche o peteiro ata arriba, quere cantar e… chof! Bótaa toda. Tamén el o encheu de máis!",
+          "es": "Medio plato y despacio: ¡llega toda! Los pajaritos beben, glu, glu. Un glotón se llena el pico hasta arriba, quiere cantar y… ¡chof! La tira toda. ¡También él lo llenó demasiado!"
         },
         "lua": {
           "onomatopeia": "Glug, glug, tweet!",
@@ -632,7 +632,11 @@
           }
         }
       }
-    ]
+    ],
+    "ensina": {
+      "gl": "Con menos auga e máis amodo, non se derrama.",
+      "es": "Con menos agua y más despacio, no se derrama."
+    }
   },
   "criterio": "normativa.curso_5_6"
 }

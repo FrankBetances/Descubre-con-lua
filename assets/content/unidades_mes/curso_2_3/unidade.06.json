@@ -298,8 +298,8 @@
         "lamina": "microcuento_2_3_06_1",
         "encargo": "Paisaje helado muy simple: suelo blanco y mar azul oscuro al fondo. Un osito polar BLANCO con bufanda ROJA (el mismo de las láminas 2 y 3), sentado, mira hacia arriba. En el cielo, dos gaviotas BLANCAS Y GRISES vuelan con las alas abiertas. Lúa, con abrigo MORADO, a su lado, extiende los brazos como alas.",
         "trama": {
-          "gl": "No país do xeo vive un osiño polar branco cunha bufanda vermella. Todas as mañás mira as gaivotas voar por riba do mar. Que ben voan! Lúa abre os brazos coma ás e corre de puntas arredor del.",
-          "es": "En el país del hielo vive un osito polar blanco con una bufanda roja. Todas las mañanas mira a las gaviotas volar sobre el mar. ¡Qué bien vuelan! Lúa abre los brazos como alas y corre de puntillas a su alrededor."
+          "gl": "No país do xeo, un osiño polar cunha bufanda vermella mira as gaivotas. Que ben voan! El tamén quere voar. Lúa abre os brazos coma ás e o osiño fíxase moito: vai probar.",
+          "es": "En el país del hielo, un osito polar con una bufanda roja mira a las gaviotas. ¡Qué bien vuelan! Él también quiere volar. Lúa abre los brazos como alas y el osito se fija mucho: va a probar."
         },
         "lua": {
           "onomatopeia": "Kiaaa, kiaaa!",
@@ -376,8 +376,8 @@
         "lamina": "microcuento_2_3_06_2",
         "encargo": "El osito polar BLANCO con bufanda ROJA cae sentado sobre la nieve con los brazos abiertos; alrededor, una nube de nieve que salta. Lúa, con abrigo MORADO, se ríe con las manos en la boca. Las dos gaviotas BLANCAS Y GRISES miran desde una roca.",
         "trama": {
-          "gl": "O osiño tamén quere voar. Bate os brazos, corre, dá un salto… e pum! Cae sentado na neve. Pesa moito! Bate os pés no chan, pum, pum, e ri. Lúa ri con el.",
-          "es": "El osito también quiere volar. Bate los brazos, corre, da un salto… y ¡pum! Se cae sentado en la nieve. ¡Pesa mucho! Golpea el suelo con los pies, pum, pum, y se ríe. Lúa se ríe con él."
+          "gl": "O osiño bate os brazos, corre, dá un salto… e pum! Cae sentado na neve. Pesa moito! Bate os pés no chan, pum, pum, e ri. Entón as gaivotas convídano á súa festa.",
+          "es": "El osito bate los brazos, corre, da un salto… y ¡pum! Se cae sentado en la nieve. ¡Pesa mucho! Golpea el suelo con los pies, pum, pum, y se ríe. Entonces las gaviotas lo invitan a su fiesta."
         },
         "lua": {
           "onomatopeia": "Pum, pum!",
@@ -452,10 +452,10 @@
       },
       {
         "lamina": "microcuento_2_3_06_3",
-        "encargo": "Fiesta de Carnaval sobre el hielo: guirnaldas de colores muy simples arriba. El osito polar BLANCO con bufanda ROJA lleva unas alas de papel AZULES atadas a los brazos y se queda quieto como una estatua, con los brazos abiertos. Lúa, con abrigo MORADO y antifaz, y las gaviotas BLANCAS Y GRISES, también quietas en su postura.",
+        "encargo": "Fiesta de Carnaval sobre el hielo: guirnaldas de colores muy simples arriba, inclinadas por la brisa (líneas blancas). El osito polar BLANCO con bufanda ROJA y alas de papel AZULES atadas a los brazos está completamente quieto y muy satisfecho. Las dos gaviotas BLANCAS Y GRISES, torcidas y con las patas en el aire, se van de lado empujadas por la brisa. Lúa, con abrigo MORADO y antifaz, lo señala riéndose.",
         "trama": {
-          "gl": "As gaivotas teñen unha idea: unha festa de Entroido! Danlle ao osiño unhas ás de papel azuis. El bate as ás, baila con todos… e cando para a música, todos quedan quietos coma estatuas. Que Entroido máis bonito!",
-          "es": "Las gaviotas tienen una idea: ¡una fiesta de Carnaval! Le dan al osito unas alas de papel azules. Él bate las alas, baila con todos… y cuando para la música, todos se quedan quietos como estatuas. ¡Qué Carnaval más bonito!"
+          "gl": "Na festa do Entroido, o osiño leva unhas ás de papel azuis. Para a música: todos quietos! Pero chega a brisa e as gaivotas, que pesan pouco, vanse de lado. O osiño nin se menea. Gaña el!",
+          "es": "En la fiesta de Carnaval, el osito lleva unas alas de papel azules. Para la música: ¡todos quietos! Pero llega la brisa y las gaviotas, que pesan poco, se van de lado. El osito ni se menea. ¡Gana él!"
         },
         "lua": {
           "onomatopeia": "Tachán!",
@@ -528,7 +528,11 @@
           }
         }
       }
-    ]
+    ],
+    "ensina": {
+      "gl": "Pesar moito non serve para voar, pero si para quedar quieto.",
+      "es": "Pesar mucho no sirve para volar, pero sí para quedarse quieto."
+    }
   },
   "criterio": "normativa.curso_2_3"
 }

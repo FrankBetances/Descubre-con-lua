@@ -64,6 +64,9 @@ class ContoDialogado {
   final String unidade;
   final LocalizedString titulo;
   final String tituloEn;
+
+  /// Lo que aprende el niño, en los que se han rehecho; nulo en los demás.
+  final LocalizedString? ensina;
   final List<String> palabrasDiana;
   final FraseDoConto? fraseLua;
   final List<LaminaDoConto> laminas;
@@ -74,6 +77,7 @@ class ContoDialogado {
     required this.unidade,
     required this.titulo,
     required this.tituloEn,
+    this.ensina,
     required this.palabrasDiana,
     required this.fraseLua,
     required this.laminas,
@@ -99,6 +103,7 @@ class ContoDialogado {
         unidade: j['unidade'] as String? ?? '',
         titulo: _ls(j['titulo']) ?? LocalizedString(gl: j['id'], es: j['id']),
         tituloEn: ((j['titulo'] as Map?)?['en'] as String?) ?? '',
+        ensina: _ls(j['ensina']),
         palabrasDiana: [
           for (final p in (j['palabrasDiana'] as List? ?? const [])) '$p',
         ],

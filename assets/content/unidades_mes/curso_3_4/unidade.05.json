@@ -292,17 +292,17 @@
   "microcuento": {
     "id": "microcuento.curso_3_4.05",
     "titulo": {
-      "gl": "Lúa e o cadeliño sen chubasqueiro",
-      "es": "Lúa y el perrito sin chubasquero"
+      "gl": "Lúa, o cadeliño e o paraugas",
+      "es": "Lúa, el perrito y el paraguas"
     },
     "esperaSegundos": 5,
     "laminas": [
       {
         "lamina": "microcuento_3_4_05_1",
-        "encargo": "Calle sencilla con lluvia en rayas finas. Lúa con chubasquero AMARILLO y la capucha puesta, mirando al cielo con las palmas hacia arriba; las gotas rebotan en la capucha. Cerca, un charco redondo. Nada más.",
+        "encargo": "Calle sencilla con lluvia en rayas finas. Lúa con chubasquero AMARILLO y la capucha puesta, con un paraguas AZUL cerrado bajo el brazo, mira hacia un banco lejano donde asoma un rabo BLANCO. Cerca, un charco redondo.",
         "trama": {
-          "gl": "Plic, plic, plic… comeza a chover! Lúa pon o seu chubasqueiro amarelo e a carapucha. As pingas soan na carapucha coma un tambor: plic, plic, ploc! Lúa ri: gústalle moito a choiva.",
-          "es": "Plic, plic, plic… ¡empieza a llover! Lúa se pone su chubasquero amarillo y la capucha. Las gotas suenan en la capucha como un tambor: ¡plic, plic, ploc! Lúa se ríe: le gusta mucho la lluvia."
+          "gl": "Plic, plic, plic… comeza a chover! Lúa pon o chubasqueiro amarelo e colle o paraugas azul. As pingas soan coma un tambor. Pero que é ese «ai, ai» debaixo dun banco?",
+          "es": "Plic, plic, plic… ¡empieza a llover! Lúa se pone el chubasquero amarillo y coge el paraguas azul. Las gotas suenan como un tambor. Pero ¿qué es ese «ay, ay» debajo de un banco?"
         },
         "lua": {
           "onomatopeia": "Plic, plic, ploc!",
@@ -377,10 +377,10 @@
       },
       {
         "lamina": "microcuento_3_4_05_2",
-        "encargo": "Bajo un banco del parque, un perrito BLANCO con una oreja NEGRA, mojado y encogido, con gotas cayéndole. Lúa, con su chubasquero AMARILLO, inclina sobre él un paraguas AZUL abierto. Entre los dos, un charco.",
+        "encargo": "Junto a un banco del parque, Lúa, con su chubasquero AMARILLO, y un perrito BLANCO con una oreja NEGRA, muy pegados, mejilla con mejilla, los dos bajo el paraguas AZUL abierto. Llueve alrededor. Entre los dos, ninguna gota.",
         "trama": {
-          "gl": "Debaixo dun banco hai un cadeliño branco, mollado de todo. Non ten chubasqueiro e treme! Lúa abre o seu paraugas azul e pono enriba del. Xa non lle caen pingas: o cadeliño move o rabo.",
-          "es": "Debajo de un banco hay un perrito blanco, empapado. ¡No tiene chubasquero y tiembla! Lúa abre su paraguas azul y lo pone encima de él. Ya no le caen gotas: el perrito mueve la cola."
+          "gl": "É un cadeliño branco, mollado e a tremer. Lúa tápao co paraugas… pero agora móllanselle a ela os bigotes! Xúntanse ben, fociño con fociño, e caben os dous.",
+          "es": "Es un perrito blanco, mojado y temblando. Lúa lo tapa con el paraguas… ¡pero ahora se le mojan a ella los bigotes! Se juntan bien, hocico con hocico, y caben los dos."
         },
         "lua": {
           "onomatopeia": "Flap!",
@@ -455,10 +455,10 @@
       },
       {
         "lamina": "microcuento_3_4_05_3",
-        "encargo": "Lúa con su chubasquero AMARILLO y el perrito BLANCO de oreja NEGRA saltan a la vez dentro de un charco grande; las salpicaduras forman una corona. El paraguas AZUL, abierto en el suelo a un lado. Sigue lloviendo un poco.",
+        "encargo": "Lúa con chubasquero AMARILLO y el perrito BLANCO de oreja NEGRA saltan a la vez dentro de un charco grande, sosteniendo el paraguas AZUL abierto sobre sus cabezas. Las salpicaduras suben desde abajo, por debajo del paraguas, y les mojan las caras. Sigue lloviendo un poco.",
         "trama": {
-          "gl": "Xuntos chegan a unha poza enorme. Lúa mira o cadeliño… e o cadeliño mira a Lúa. Un, dous… e tres! Saltan á vez: chap, chap, chap! Saltan e saltan ao ritmo da choiva, mollados e moi contentos.",
-          "es": "Juntos llegan a un charco enorme. Lúa mira al perrito… y el perrito mira a Lúa. Un, dos… ¡y tres! Saltan a la vez: ¡chap, chap, chap! Saltan y saltan al ritmo de la lluvia, mojados y muy contentos."
+          "gl": "Secos os dous, chegan a unha poza enorme. Un, dous… e tres! Saltan: chap, chap, chap! O paraugas tapa por arriba, pero a auga sobe por abaixo. Mollados ata as orellas e mortos de risa!",
+          "es": "Secos los dos, llegan a un charco enorme. Un, dos… ¡y tres! Saltan: ¡chap, chap, chap! El paraguas tapa por arriba, pero el agua sube por abajo. ¡Mojados hasta las orejas y muertos de risa!"
         },
         "lua": {
           "onomatopeia": "Chap, chap, chap!",
@@ -531,7 +531,11 @@
           }
         }
       }
-    ]
+    ],
+    "ensina": {
+      "gl": "O paraugas tapa a choiva de arriba, pero non a poza de abaixo.",
+      "es": "El paraguas tapa la lluvia de arriba, pero no el charco de abajo."
+    }
   },
   "criterio": "normativa.curso_3_4"
 }

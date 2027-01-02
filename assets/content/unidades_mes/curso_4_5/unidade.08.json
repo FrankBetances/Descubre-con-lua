@@ -309,17 +309,17 @@
   "microcuento": {
     "id": "microcuento.curso_4_5.08",
     "titulo": {
-      "gl": "Lúa, a ovella perdida e o lobo con fame",
-      "es": "Lúa, la oveja perdida y el lobo con hambre"
+      "gl": "O lobo que rosmaba de fame",
+      "es": "El lobo que gruñía de hambre"
     },
     "esperaSegundos": 5,
     "laminas": [
       {
         "lamina": "microcuento_4_5_08_1",
-        "encargo": "Bosque al atardecer, con pocos troncos y luz naranja suave. En el centro, una oveja pequeña BLANCA con un lazo AZUL al cuello, sola, balando con la boca abierta. Una mariposa amarilla se aleja volando. Lúa, con una bolsa de tela VERDE al hombro, se acerca con los brazos abiertos.",
+        "encargo": "Bosque al atardecer, con pocos troncos y luz naranja suave. Una oveja pequeña BLANCA con un lazo AZUL al cuello y Lúa, con una bolsa de tela VERDE al hombro de la que asoma un pan AMARILLO, caminan juntas y se paran a escuchar. Detrás de un árbol, líneas de sonido.",
         "trama": {
-          "gl": "Unha ovella pequeniña ía detrás dunha bolboreta e perdeuse no bosque. Mee, mee! Onde está o rabaño? Lúa escóitaa e achégase amodo para levala á casa: «Come with me!». O prado das ovellas está ao outro lado do bosque.",
-          "es": "Una oveja pequeñita iba detrás de una mariposa y se ha perdido en el bosque. ¡Mee, mee! ¿Dónde está el rebaño? Lúa la oye y se acerca despacio para llevarla a casa: «Come with me!». El prado de las ovejas está al otro lado del bosque."
+          "gl": "Lúa e a súa amiga, a ovella pequeniña, van de visita polo bosque, cun pan de millo na bolsa. De súpeto óese: grrr! «É un lobo enfadado», pensan. E seguen con moito tino.",
+          "es": "Lúa y su amiga, la oveja pequeñita, van de visita por el bosque, con un pan de maíz en la bolsa. De repente se oye: ¡grrr! «Es un lobo enfadado», piensan. Y siguen con mucho cuidado."
         },
         "lua": {
           "onomatopeia": "Mee, mee!",
@@ -327,7 +327,7 @@
         },
         "triada": {
           "sinalar": {
-            "en": "Where is the lost sheep? Touch the little sheep!",
+            "en": "Where is the blue ribbon? Touch the little sheep!",
             "axuda": {
               "gl": "Sinala a ovella e agarda que a atope.",
               "es": "Señala la oveja y espera a que la encuentre."
@@ -357,7 +357,7 @@
             }
           },
           "sinala": {
-            "en": "Yes! The lost sheep! It has a blue ribbon!",
+            "en": "Yes! The little sheep! It has a blue ribbon!",
             "axuda": {
               "gl": "Asente e pon o teu dedo ao lado do seu.",
               "es": "Asiente y pon tu dedo al lado del suyo."
@@ -376,28 +376,28 @@
           },
           "unhaPalabra": {
             "di": "Sheep!",
-            "en": "Yes, a little lost sheep!"
+            "en": "Yes, a little white sheep!"
           },
           "formaTorcida": {
-            "di": "The sheep is lose!",
-            "en": "Yes, the sheep is lost!"
+            "di": "Sheep have ribbon!",
+            "en": "Yes, the sheep has a ribbon!"
           }
         },
         "casa": {
           "tipo": "abrir",
           "en": "What do you think the little sheep wants?",
           "axuda": {
-            "gl": "Agarda e acolle o que diga, na lingua que sexa, e devólvello nunha frase: «She wants her mummy!».",
-            "es": "Espera y acoge lo que diga, en la lengua que sea, y devuélveselo en una frase: «She wants her mummy!»."
+            "gl": "Agarda e acolle o que diga, na lingua que sexa, e devólvello nunha frase: «She wants to walk with Lúa!».",
+            "es": "Espera y acoge lo que diga, en la lengua que sea, y devuélveselo en una frase: «She wants to walk with Lúa!»."
           }
         }
       },
       {
         "lamina": "microcuento_4_5_08_2",
-        "encargo": "Camino del bosque. Debajo de un árbol, un lobo GRIS grande de hocico CLARO duerme enroscado, con los ojos cerrados y tres «z» saliendo de la boca. Por delante pasan de puntillas Lúa, con la bolsa VERDE, y la oveja BLANCA del lazo AZUL, con el dedo (o la pezuña) delante de la boca.",
+        "encargo": "Camino del bosque. Debajo de un árbol, un lobo GRIS grande de hocico CLARO duerme enroscado, con los ojos cerrados y tres «z» saliendo de la boca. Por delante pasa de puntillas Lúa, con la bolsa VERDE, un dedo delante de la boca y la otra mano llevando de la pata a la oveja BLANCA del lazo AZUL, que camina dormida, con los ojos cerrados.",
         "trama": {
-          "gl": "No medio do camiño, debaixo dunha árbore, dorme un lobo grande e gris. Rrrr… rrrr…, como ronca! Para non espertalo, Lúa e a ovella pasan de puntiñas, moi amodo, sen facer ningún ruído.",
-          "es": "En medio del camino, debajo de un árbol, duerme un lobo grande y gris. Rrrr… rrrr…, ¡cómo ronca! Para no despertarlo, Lúa y la oveja pasan de puntillas, muy despacio, sin hacer ningún ruido."
+          "es": "En medio del camino ronca un lobo grande y gris. Rrrr… rrrr… Con esa nana, ¡la oveja se duerme de pie! «Si el lobo se despierta, se va a enfadar», piensa Lúa. Y se la lleva de la pata, de puntillas, muy despacio.",
+          "gl": "No medio do camiño ronca un lobo grande e gris. Rrrr… rrrr… Con ese arrolo, a ovella dorme de pé! «Se o lobo esperta, vaise enfadar», pensa Lúa. E lévaa da pata, de puntiñas, moi amodo."
         },
         "lua": {
           "onomatopeia": "Rrrr… rrrr…",
@@ -472,10 +472,10 @@
       },
       {
         "lamina": "microcuento_4_5_08_3",
-        "encargo": "El mismo árbol. El lobo GRIS de hocico CLARO, todavía tumbado, abre un solo ojo; de su barriga salen líneas de ruido («grrr»). Bajo la pata de la oveja BLANCA del lazo AZUL, una rama seca partida. Lúa, con la bolsa VERDE, y la oveja, quietas como estatuas. El lobo tiene cara de sueño, no de enfado.",
+        "encargo": "El mismo árbol. El lobo GRIS de hocico CLARO, sentado, con un ojo abierto, se frota la barriga con la pata; de la barriga salen líneas de ruido («grrr»). Bajo la pata de la oveja BLANCA del lazo AZUL, una rama seca partida. Lúa, con la bolsa VERDE, quieta como una estatua; la oveja, a su lado, dormida de pie con los ojos cerrados. El lobo tiene cara de hambre, no de enfado.",
         "trama": {
-          "gl": "Crac! A ovella pisa unha póla seca. O lobo abre un ollo… e a súa barriga fai grrr, grrr! Lúa e a ovella quedan quietas coma pedras. Pero o lobo só bocexa e quéixase: «Ai, que fame teño!».",
-          "es": "¡Crac! La oveja pisa una rama seca. El lobo abre un ojo… ¡y su tripa hace grrr, grrr! Lúa y la oveja se quedan quietas como piedras. Pero el lobo solo bosteza y se queja: «¡Ay, qué hambre tengo!»."
+          "es": "¡Crac, una rama seca! El lobo abre un ojo… ¡grrr, grrr! Lúa se queda quieta como una piedra; la oveja sigue dormida. Pero él no enseña los dientes: se frota la tripa. Aquel grrr no era enfado, ¡era hambre!",
+          "gl": "Crac, unha póla seca! O lobo abre un ollo… grrr, grrr! Lúa queda quieta coma unha pedra; a ovella segue durmida. Pero el non ensina os dentes: frota a barriga. Aquel grrr non era enfado, era fame!"
         },
         "lua": {
           "onomatopeia": "Grrr, grrr!",
@@ -550,10 +550,10 @@
       },
       {
         "lamina": "microcuento_4_5_08_4",
-        "encargo": "Dos escenas en la misma lámina, separadas por un árbol. A la izquierda, el lobo GRIS de hocico CLARO, con la tripa llena, duerme sonriendo con un trozo de pan de maíz AMARILLO a medio comer; Lúa, con la bolsa VERDE abierta, lo mira tranquila. A la derecha, en un prado verde, la oveja BLANCA del lazo AZUL abraza a una oveja grande BLANCA, su madre.",
+        "encargo": "Bajo el mismo árbol, el lobo GRIS de hocico CLARO duerme hecho un ovillo con la oveja BLANCA del lazo AZUL, dormida sobre su lomo; al lado, migas de pan de maíz AMARILLO. Lúa, de pie, con la bolsa VERDE abierta y más pan dentro, se mira la barriga, de la que salen líneas de ruido, con cara de sorpresa y risa.",
         "trama": {
-          "gl": "Lúa saca da bolsa un bo anaco de broa e dállo ao lobo. Ñam, ñam! Coa barriga chea, o lobo sorrí, dá as grazas e volve durmir, tranquilo. E ao outro lado do bosque, a ovella pequeniña corre a abrazar a súa nai.",
-          "es": "Lúa saca de la bolsa un buen trozo de pan de maíz y se lo da al lobo. ¡Ñam, ñam! Con la tripa llena, el lobo sonríe, da las gracias y vuelve a dormirse, tranquilo. Y al otro lado del bosque, la oveja pequeñita corre a abrazar a su mamá."
+          "es": "Lúa le da pan. ¡Ñam, ñam! El lobo sonríe y se acurruca a dormir con la oveja. Y entonces… ¡grrr, grrr! ¿Otra vez el lobo? No, él duerme. ¡Es la tripa de Lúa! Menos mal que queda pan para la merienda.",
+          "gl": "Lúa dálle pan. Ñam, ñam! O lobo sorrí e enrodélase a durmir coa ovella. E entón… grrr, grrr! Outra vez o lobo? Non, el dorme. É a barriga de Lúa! Menos mal que queda pan para a merenda."
         },
         "lua": {
           "onomatopeia": "Ñam, ñam… zzz…",
@@ -591,22 +591,22 @@
             }
           },
           "sinala": {
-            "en": "Yes! The sheep and her mummy! A big hug!",
+            "en": "Yes! Grrr! Lúa is hungry too!",
             "axuda": {
-              "gl": "Asente e abrázate ti tamén.",
-              "es": "Asiente y abrázate tú también."
+              "gl": "Asente e frota a barriga.",
+              "es": "Asiente y frótate la barriga."
             }
           },
           "linguaCasa": {
             "di": {
-              "gl": "A súa mamá!",
-              "es": "¡Su mamá!"
+              "gl": "A barriga de Lúa!",
+              "es": "¡La tripa de Lúa!"
             },
             "acolle": {
-              "gl": "Si, a ovella atopou a súa nai!",
-              "es": "¡Sí, la oveja ha encontrado a su mamá!"
+              "gl": "Si, Lúa tamén ten fame!",
+              "es": "¡Sí, Lúa también tiene hambre!"
             },
-            "en": "Her mummy! The sheep and her mummy, together!"
+            "en": "Oh! Lúa's tummy! Lúa is hungry too!"
           },
           "unhaPalabra": {
             "di": "Calm!",
@@ -621,12 +621,16 @@
           "tipo": "abrir",
           "en": "How does the little sheep feel at the end?",
           "axuda": {
-            "gl": "Agarda moito. Diga o que diga, devólvello nunha frase: «Happy! She is with her mummy!».",
-            "es": "Espera mucho. Diga lo que diga, devuélveselo en una frase: «Happy! She is with her mummy!»."
+            "gl": "Agarda moito. Diga o que diga, devólvello nunha frase: «Sleepy! She sleeps next to the wolf!».",
+            "es": "Espera mucho. Diga lo que diga, devuélveselo en una frase: «Sleepy! She sleeps next to the wolf!»."
           }
         }
       }
-    ]
+    ],
+    "ensina": {
+      "gl": "O lobo non estaba enfadado: era a barriga, que tiña fame.",
+      "es": "El lobo no estaba enfadado: era la tripa, que tenía hambre."
+    }
   },
   "criterio": "normativa.curso_4_5"
 }

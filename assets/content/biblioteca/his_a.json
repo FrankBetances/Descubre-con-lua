@@ -4,20 +4,20 @@
     "cohorte": "2_3",
     "unidade": "T2.U1",
     "titulo": {
-      "gl": "Lúa e o peixiño azul",
-      "es": "Lúa y el pececito azul",
-      "en": "Lúa and the Little Blue Fish"
+      "gl": "O peixe que contaba burbullas",
+      "es": "El pez que contaba burbujas",
+      "en": "The Fish Who Counted Bubbles"
     },
     "parametros": {
       "escenario": "ESC-06",
       "desafio": {
-        "gl": "Perda e busca: algo se move entre as pedras do fondo do mar e Lúa busca o peixiño ata atopalo.",
-        "es": "Pérdida y búsqueda: algo se mueve entre las piedras del fondo del mar y Lúa busca al pececito hasta encontrarlo."
+        "gl": "Perda e busca: un peixiño agóchase entre as pedras e só sae cando ve as burbullas de Lúa, que cre que son outros peixes.",
+        "es": "Pérdida y búsqueda: un pececito se esconde entre las piedras y solo sale cuando ve las burbujas de Lúa, que cree que son otros peces."
       },
       "accion": "ACT-01",
       "resolucion": {
-        "gl": "Aperta ou contacto de apego: Lúa e o peixiño rozan os narices e despídense contentos.",
-        "es": "Abrazo o contacto de apego: Lúa y el pececito se rozan la nariz y se despiden contentos."
+        "gl": "Aperta ou contacto de apego: o peixiño toca co nariz o nariz de Lúa, que non fai pop, e despídense contentos.",
+        "es": "Abrazo o contacto de apego: el pececito toca con la nariz la nariz de Lúa, que no hace pop, y se despiden contentos."
       }
     },
     "palabrasDiana": [
@@ -33,12 +33,12 @@
       {
         "papel": "planteamento",
         "dibujo": {
-          "gl": "Fondo mariño en azul cobalto de textura uniforme, sen adornos. No centro flotan grandes burbullas transparentes con reflexos de luz sinxelos. Na esquina inferior dereita asoma timidamente a aleta ondulante dun peixe azul celeste, máis claro ca o fondo e con contorno branco.",
-          "es": "Fondo marino en azul cobalto de textura uniforme, sin recargos ornamentales. En la zona central flotan grandes burbujas transparentes con reflejos de luz sencillos. En la esquina inferior derecha asoma tímidamente la aleta ondulante de un pez azul celeste, más claro que el fondo y con contorno blanco."
+          "gl": "Fondo mariño azul cobalto sen adornos. Lúa, con gafas de mergullo, mira arredor; da súa boca sae unha burbulla grande e redonda. Na esquina inferior dereita, entre dúas pedras, asoma a aleta dun peixe azul celeste con contorno branco.",
+          "es": "Fondo marino azul cobalto sin adornos. Lúa, con gafas de buceo, mira a su alrededor; de su boca sale una burbuja grande y redonda. En la esquina inferior derecha, entre dos piedras, asoma la aleta de un pez azul celeste con contorno blanco."
         },
         "narracion": {
-          "gl": "Hoxe Lúa pon as súas gafas de mergullo e mergúllase ata o fondo do mar. A auga está fresquiña e moi limpa. Todo ao redor é dunha fermosa cor azul! De socato, entre dúas pedras moi grandes, algo se move producindo un brillo especial. Lúa abre moito os ollos, bate as mans con entusiasmo e exclama:",
-          "es": "Hoy Lúa se pone sus gafas de buceo y se sumerge hasta el fondo del mar. El agua está fresquita y muy limpia. ¡Todo alrededor es de un precioso color azul! De repente, entre dos piedras muy grandes, algo se mueve y hace un brillo especial. Lúa abre mucho los ojos, da palmas con entusiasmo y exclama:"
+          "gl": "Hoxe Lúa pon as gafas de mergullo e baixa ata o fondo do mar. A auga está fresquiña e todo arredor é azul. Entre dúas pedras asoma unha aleta… e escóndese! Lúa quere ver quen é. Mentres, mira arredor, e da boca escápaselle unha burbulla. Di:",
+          "es": "Hoy Lúa se pone las gafas de buceo y baja hasta el fondo del mar. El agua está fresquita y todo alrededor es azul. Entre dos piedras asoma una aleta… ¡y se esconde! Lúa quiere ver quién es. Mientras, mira alrededor, y de la boca se le escapa una burbuja. Dice:"
         },
         "lua": {
           "en": "Look! The sea! The blue sea!",
@@ -101,12 +101,12 @@
       {
         "papel": "nó",
         "dibujo": {
-          "gl": "No centro do plano aparece un peixe azul de ollos grandes e redondos que nada en zigzag. Da súa boca sobe unha liña diagonal e limpa de tres burbullas esféricas.",
-          "es": "En el centro del plano aparece un pez azul con ojos grandes y circulares que nada en zigzag. De su boca asciende una línea diagonal y limpia de tres burbujas esféricas."
+          "gl": "No centro, un peixe azul de ollos grandes toca co nariz unha burbulla que estoupa en risquiños («pop»). Pon cara de sorpresa. Lúa, ao lado, sopra outra burbulla.",
+          "es": "En el centro, un pez azul de ojos grandes toca con la nariz una burbuja que estalla en rayitas («pop»). Pone cara de sorpresa. Lúa, al lado, sopla otra burbuja."
         },
         "narracion": {
-          "gl": "Mirade con atención quen sae a saudar por entre as algas! É un animal moi pequeniño que move a súa cola sen parar a un lado e a outro. Glu, glu, glu! Lúa achégase con moita cautela para non asustalo e estende os brazos. Lúa dille cun sorriso moi doce:",
-          "es": "¡Mirad con atención quién sale a saludar entre las algas! Es un animal muy pequeñito que mueve la cola sin parar a un lado y a otro. ¡Glu, glu, glu! Lúa se acerca con mucho cuidado para no asustarlo y extiende los brazos. Lúa le dice con una sonrisa muy dulce:"
+          "gl": "O peixiño ve a burbulla e sae disparado: cre que é outro peixe! Movendo a cola sen parar, quere saudalo e dálle co nariz… pop! Xa non está. Lúa ri, sopra outra burbulla e dille ao peixiño:",
+          "es": "El pececito ve la burbuja y sale disparado: ¡cree que es otro pez! Moviendo la cola sin parar, quiere saludarlo y le da con la nariz… ¡pop! Ya no está. Lúa se ríe, sopla otra burbuja y le dice al pececito:"
         },
         "lua": {
           "en": "Hello, little fish! Swim, swim, little fish!",
@@ -169,12 +169,12 @@
       {
         "papel": "desenlace",
         "dibujo": {
-          "gl": "Lúa e o peixiño aparecen fronte a fronte no plano principal, rozando con cariño os narices. Do punto de contacto saen pequenas burbullas que enmarcan a complicidade entre os dous.",
-          "es": "Lúa y el pececillo aparecen frente a frente en el plano principal, rozando afectuosamente sus narices. Del punto de contacto emergen pequeñas burbujas decorativas que enmarcan la complicidad afectiva entre ambos."
+          "gl": "Lúa e o peixiño fronte a fronte, co nariz do peixe apoiado no nariz de Lúa. O peixe abre moitísimo os ollos. Arredor, tres estrelliñas de burbullas estouradas.",
+          "es": "Lúa y el pececito frente a frente, con la nariz del pez apoyada en la nariz de Lúa. El pez abre muchísimo los ojos. Alrededor, tres estrellitas de burbujas estalladas."
         },
         "narracion": {
-          "gl": "Que inmensa ledicia! O peixiño perdeu todo o medo e nada en círculos ao redor das mans de Lúa. Lúa dálle un biquiño suave na punta do nariz. Ambos fan pequenas ondas na auga e rin con moita forza antes de despedirse. Lúa move a man no aire e di feliz:",
-          "es": "¡Qué alegría tan grande! El pececito ha perdido todo el miedo y nada en círculos alrededor de las manos de Lúa. Lúa le da un besito suave en la punta de la nariz. Los dos hacen pequeñas olas en el agua y se ríen mucho antes de despedirse. Lúa mueve la mano en el aire y dice feliz:"
+          "gl": "O peixiño perdeu todo o medo. Lúa sopra tres burbullas e o peixiño cóntaas co nariz: unha, pop; dúas, pop; tres, pop! Despois toca o nariz de Lúa… e non fai pop! Que sorpresa! Rin os dous e Lúa di:",
+          "es": "El pececito ha perdido todo el miedo. Lúa sopla tres burbujas y el pececito las cuenta con la nariz: una, ¡pop!; dos, ¡pop!; tres, ¡pop! Después toca la nariz de Lúa… ¡y no hace pop! ¡Qué sorpresa! Los dos se ríen y Lúa dice:"
         },
         "lua": {
           "en": "Bye-bye, sweet fish! Splash, splash! Happy fish!",
@@ -235,7 +235,11 @@
         "imaxe": "assets/brand/contos/his001_3.png"
       }
     ],
-    "fonte": "biblioteca-cuentos-dialogicos-bilingues.txt:354-389"
+    "fonte": "biblioteca-cuentos-dialogicos-bilingues.txt:354-389",
+    "ensina": {
+      "es": "Una burbuja hace pop cuando la tocas; un pez o una nariz, no.",
+      "gl": "Unha burbulla fai pop cando a tocas; un peixe ou un nariz, non."
+    }
   },
   {
     "id": "HIS-002",
@@ -3102,13 +3106,13 @@
     "parametros": {
       "escenario": "ESC-04",
       "desafio": {
-        "gl": "Descubrimento inesperado: unha folla cae de súpeto enriba da cabeza de Lúa.",
-        "es": "Descubrimiento inesperado: una hoja cae de repente encima de la cabeza de Lúa."
+        "gl": "Descubrimento inesperado: Lúa quere un asento brando e cunha folla, ou con dúas, o chan segue duro.",
+        "es": "Descubrimiento inesperado: Lúa quiere un asiento blando y con una hoja, o con dos, el suelo sigue duro."
       },
       "accion": "ACT-06",
       "resolucion": {
-        "gl": "Paso ao repouso e á calma: o vento cala e Lúa descansa nun monte de follas.",
-        "es": "Transición al reposo y a la calma: el viento se calma y Lúa descansa en un montón de hojas."
+        "gl": "Paso ao repouso e á calma: Lúa xunta moitas follas, húndese no montón brando e descansa.",
+        "es": "Transición al reposo y a la calma: Lúa junta muchas hojas, se hunde en el montón blando y descansa."
       }
     },
     "palabrasDiana": [
@@ -3124,12 +3128,12 @@
       {
         "papel": "planteamento",
         "dibujo": {
-          "gl": "Céspede verde e unha árbore grande con follas laranxas. Lúa no centro, cunha folla laranxa grande enriba da cabeza e os ollos mirando para arriba.",
-          "es": "Césped verde y un árbol grande con hojas naranjas. Lúa en el centro, con una hoja naranja grande encima de la cabeza y los ojos mirando hacia arriba."
+          "gl": "Céspede e terra, e unha árbore grande con follas laranxas. Lúa sentada no chan sobre unha soa folla laranxa, con cara de que está duro.",
+          "es": "Césped y tierra, y un árbol grande con hojas naranjas. Lúa sentada en el suelo sobre una sola hoja naranja, con cara de que está duro."
         },
         "narracion": {
-          "gl": "É outono no parque. Lúa pasea debaixo dunha árbore grande. De súpeto, algo cae enriba da súa cabeza: unha folla!",
-          "es": "Es otoño en el parque. Lúa pasea debajo de un árbol grande. De repente, algo le cae encima de la cabeza: ¡una hoja!"
+          "gl": "É outono no parque. Lúa quere sentar, pero o chan está duro. De súpeto cáelle unha folla na cabeza! Pona no chan e senta nela: ai!, segue duro. Lúa di:",
+          "es": "Es otoño en el parque. Lúa quiere sentarse, pero el suelo está duro. ¡De repente le cae una hoja en la cabeza! La pone en el suelo y se sienta encima: ¡ay!, sigue duro. Lúa dice:"
         },
         "lua": {
           "en": "Oh! A leaf! Drop!",
@@ -3192,12 +3196,12 @@
       {
         "papel": "nó",
         "dibujo": {
-          "gl": "Liñas brancas de vento. Cinco follas laranxas no aire, en curva. Lúa cos brazos abertos e o corpo xirando.",
-          "es": "Líneas blancas de viento. Cinco hojas naranjas en el aire, en curva. Lúa con los brazos abiertos y el cuerpo girando."
+          "gl": "Liñas brancas de vento. Follas laranxas caendo en curva. Lúa cos brazos abertos arrastra follas ata un montón que vai medrando.",
+          "es": "Líneas blancas de viento. Hojas naranjas cayendo en curva. Lúa con los brazos abiertos arrastra hojas hasta un montón que va creciendo."
         },
         "narracion": {
-          "gl": "Sopra o vento: whoosh, whoosh! Da árbore caen moitas follas, unha, outra e outra. Lúa abre os brazos e as follas bailan ao seu redor.",
-          "es": "Sopla el viento: ¡whoosh, whoosh! Del árbol caen muchas hojas, una, otra y otra. Lúa abre los brazos y las hojas bailan a su alrededor."
+          "gl": "Lúa pon dúas follas e senta: duro! Entón sopra o vento: fuuu! Caen moitas, unha, outra e outra. Lúa abre os brazos e comeza a xuntalas todas nun montón. Di:",
+          "es": "Lúa pone dos hojas y se sienta: ¡duro! Entonces sopla el viento: ¡fuuu! Caen muchas, una, otra y otra. Lúa abre los brazos y empieza a juntarlas todas en un montón. Dice:"
         },
         "lua": {
           "en": "Whoosh! The leaves drop, drop!",
@@ -3260,12 +3264,12 @@
       {
         "papel": "desenlace",
         "dibujo": {
-          "gl": "Monte de follas laranxas no chan. Lúa deitada enriba, cos ollos medio pechados. Unha folla pequena baixando nunha liña curva.",
-          "es": "Montón de hojas naranjas en el suelo. Lúa tumbada encima, con los ojos medio cerrados. Una hoja pequeña bajando en una línea curva."
+          "gl": "Montón grande de follas laranxas do que só saen as orellas e o rabo de Lúa. Unha folliña baixa nunha liña curva e pousa nunha orella.",
+          "es": "Montón grande de hojas naranjas del que solo salen las orejas y el rabo de Lúa. Una hojita baja en una línea curva y se posa en una oreja."
         },
         "narracion": {
-          "gl": "O vento cala. A última folla baixa amodo, amodo, e pousa no chan. Lúa déitase nun monte de follas brandas e descansa.",
-          "es": "El viento se calma. La última hoja baja despacio, despacio, y se posa en el suelo. Lúa se tumba en un montón de hojas blandas y descansa."
+          "gl": "Lúa senta no montón e… plof! Que brando! Afúndese tanto que só se lle ven as orellas e o rabo. Unha folliña baixa amodo e pousa xusto na punta dunha orella. Lúa di:",
+          "es": "Lúa se sienta en el montón y… ¡plof! ¡Qué blandito! Se hunde tanto que solo se le ven las orejas y el rabo. Una hojita baja despacio y se posa justo en la punta de una oreja. Lúa dice:"
         },
         "lua": {
           "en": "Shhh... Drop, little leaf.",
@@ -3326,7 +3330,11 @@
         "imaxe": "assets/brand/contos/his019_3.png"
       }
     ],
-    "fonte": "biblioteca-cuentos-dialogicos-bilingues.txt:13-57,107-151,158-162"
+    "fonte": "biblioteca-cuentos-dialogicos-bilingues.txt:13-57,107-151,158-162",
+    "ensina": {
+      "es": "Una hoja sola no ablanda el suelo; muchas juntas, sí.",
+      "gl": "Unha folla soa non fai brando o chan; moitas xuntas, si."
+    }
   },
   {
     "id": "HIS-020",

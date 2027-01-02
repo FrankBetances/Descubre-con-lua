@@ -20,6 +20,9 @@ class Microcuento {
   final String id;
   final LocalizedString titulo;
 
+  /// Lo que aprende el niño, en los que se han rehecho; nulo en los demás.
+  final LocalizedString? ensina;
+
   /// El primer tiempo de la espera (apartado 7): callar de 3 a 5 s.
   final int esperaSegundos;
   final List<LaminaMicrocuento> laminas;
@@ -27,6 +30,7 @@ class Microcuento {
   const Microcuento({
     required this.id,
     required this.titulo,
+    this.ensina,
     this.esperaSegundos = 5,
     required this.laminas,
   });
@@ -34,6 +38,7 @@ class Microcuento {
   factory Microcuento.fromJson(Map<String, dynamic> json) => Microcuento(
         id: json['id']?.toString() ?? '',
         titulo: _texto(json['titulo']),
+        ensina: json['ensina'] is Map ? _texto(json['ensina']) : null,
         esperaSegundos: (json['esperaSegundos'] as num?)?.toInt() ?? 5,
         laminas: [
           for (final e in (json['laminas'] as List? ?? const []))
