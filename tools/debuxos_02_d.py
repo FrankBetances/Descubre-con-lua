@@ -79,12 +79,13 @@ def conto_022_s2_2():
 
 
 def conto_022_s2_3():
-    f = aula22() + puf(34, 96, .92, -1) + puf(126, 96, .92, 1)
-    f += adulta(CARME, 80, 98, 100, ((62, 58), (44, 70)), ((98, 58), (116, 70)), cadeira=(80, 72), sin_pernas=True, mira=(0, .4), boca="aberta")
-    f += xiro_formas(tome(34, 82, 44, boca="o", ollos="grandes"), -22, 34, 80)
-    f += xiro_formas(tome(126, 82, 44, boca="o", ollos="grandes"), 22, 126, 80)
-    f += lua_icona(80, 98, 38, ollos="abertos", cabeza=12)
-    f += frecha("M20 24 Q10 30 8 42", [(7, 47), (4, 39), (12, 40)], "#6b4bb0", 2.2) + frecha("M140 24 Q150 30 152 42", [(153, 47), (148, 40), (156, 39)], "#6b4bb0", 2.2)
+    f = aula22() + puf(68, 96, 1.0, -1)
+    f += carme_xeonllos(124, ((102, 68), (86, 68)), ((132, 70), (112, 74)), mira=(-1, .3), boca="aberta", ollos="risa")
+    f += xiro_formas(tome(68, 82, 48, boca="o", ollos="grandes", mira=(0, .1), man_e=(50, 74), man_d=(86, 74)), -16, 68, 80)
+    f += lua_icona(20, 96, 36, ollos="abertos", cabeza=14)
+    f += nota_m(112, 14)
+    f += frecha("M42 36 Q32 42 30 54", [(29, 59), (26, 51), (34, 52)], "#6b4bb0", 2.2)
+    f += frecha("M92 36 Q102 42 104 54", [(105, 59), (100, 52), (108, 51)], "#6b4bb0", 2.2)
     return f
 
 
@@ -211,8 +212,8 @@ def conto_023_s3_5():
     f += pai_luz(108, 97, 80, ((90, 60), (86, 72)), ((126, 60), (130, 72)), boca="aberta", ollos="grandes", mira=(-1, .2))
     f += tubiño("M99 48 Q108 55 117 48", MANTA, 6)
     f += oso(108, 16, .6)
-    f += luz(38, 96, 46, mira=(1, -.6), boca="aberta", ollos="risa", man_d=(66, 40), man_e=(20, 82), braco=1.4, brazos="arriba")
-    f += dedo((66, 40), (72, 33), LUZ["pel"], 4)
+    f += luz(38, 96, 46, mira=(1, -.6), boca="aberta", ollos="risa", man_d=(56, 58), man_e=(20, 82), braco=1.4, brazos="arriba")
+    f += dedo((56, 58), (63, 49), LUZ["pel"], 3.8)
     return f
 
 
@@ -292,14 +293,14 @@ def conto_024_s4_4():
 
 def conto_024_s4_5():
     f = aula24()
-    f += adulta(CARME, 106, 100, 118, ((84, 78), (88, 90)), ((134, 78), (128, 90)), cadeira=(106, 84), sin_pernas=True, ollos="grandes", boca="o", mira=(-1, .1))
+    f += adulta(CARME, 118, 100, 104, ((98, 78), (100, 90)), ((140, 78), (136, 90)), cadeira=(118, 86), inclina=-8, sin_pernas=True, ollos="grandes", boca="o", mira=(-1, .1))
     for l in (-1, 1):
-        f += [elipse(106 + l * 10.5, 36, 7, 6, f=CARME["pel"], s=LIÑA, sw=1.6), elipse(106 + l * 10, 35, 4, 3, f="#f48fb1aa")]
-    f += xeonllos(106, 82, chan=96, w=18)
-    f += paulo(56, 96, 54, boca="aberta", ollos="risa", mira=(1, -.4), man_d=(86, 38), man_e=(34, 82), braco=2.0, brazos="arriba")
-    f += dedo((86, 38), (103, 30), PAULO["pel"], 4.4)
-    f += tambor(142, 80, 26, 14)
-    f += liñas("M134 20 l8 -6 M138 30 l11 -2 M136 40 l9 5", "#e2574c", 2.4) + nota_m(74, 10, "#e2574c")
+        f += [elipse(110 + l * 8.5, 43.5, 4.8, 4.0, f=CARME["pel"], s=LIÑA, sw=1.5), elipse(110 + l * 8.2, 43, 3.0, 2.4, f="#f48fb1aa")]
+    f += xeonllos(118, 84, chan=96, w=18)
+    f += paulo(78, 94, 56, boca="aberta", ollos="risa", mira=(1, -.4), man_d=(96, 45.5), man_e=(56, 82), braco=1.35, brazos="arriba")
+    f += dedo((96, 45.5), (104, 41.5), PAULO["pel"], 3.4)
+    f += tambor(146, 80, 24, 13)
+    f += liñas("M134 22 l8 -6 M138 32 l11 -2 M136 42 l9 5", "#e2574c", 2.4) + nota_m(74, 10, "#e2574c")
     return f
 
 
@@ -725,15 +726,15 @@ def conto_028_s4_4():
 
 
 def conto_028_s4_5():
-    f = cocina28() + trona(46)
-    f += avoa28(112, ((94, 74), (92, 80)), ((142, 66), (136, 58)), alto=112, chan=100, cadeira=(112, 82), inclina=-6, ollos="pechados", boca="o",
-                pe_e=(98, 96), pe_d=(134, 96))
-    e = 112 / 130
-    ex, ey, R = 106, 82 - 60 * e, 17 * e
-    f += engurras(ex, ey, R) + lentes28(ex, ey + 2, e, 18)
-    f += limon(137, 51, 1.05) + mh((135, 60), AVOA28["pel"], 5)
-    f += marina(46, ollos="abertos", boca="recta", mira=(1, -.3), man_d=(80, 42), braco=1.6, brazos="arriba")
-    f += bandexa(46, 62) + pexego(ex - 13, ey + R * .62, 1.05, -15) + mh((80, 43), MARINA["pel"], 4.6)
+    f = cocina28() + trona(44)
+    f += avoa28(118, ((98, 72), (96, 80)), ((138, 66), (143, 66)), alto=104, chan=100, cadeira=(118, 82), inclina=-4, ollos="pechados", boca="o",
+                pe_e=(104, 96), pe_d=(138, 96))
+    e = 104 / 130
+    ex, ey, R = 114, 82 - 60 * e, 17 * e
+    f += engurras(ex, ey, R) + boca_frunce(ex, ey, R) + lentes28(ex, ey + 1, e, 16)
+    f += limon(145, 62, .95) + mh((141, 66), AVOA28["pel"], 4.6)
+    f += marina(44, ollos="abertos", boca="recta", mira=(1, .1), man_d=(78, 56), braco=1.45, brazos="arriba")
+    f += bandexa(44, 62) + pexego(85, 55, 1.0, -10) + mh((78, 56), MARINA["pel"], 4.4)
     return f
 
 
