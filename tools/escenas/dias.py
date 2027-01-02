@@ -106,7 +106,7 @@ def _json(curso: str) -> dict:
 
 def _semanas(curso: str) -> dict[str, dict]:
     out = {}
-    for f in (RAIZ / "assets/content/tpr" / curso).glob("tpr.*.json"):
+    for f in sorted((RAIZ / "assets/content/tpr" / curso).glob("tpr.*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
         for s in d["semanas"]:
             for w in s["palabras"]:

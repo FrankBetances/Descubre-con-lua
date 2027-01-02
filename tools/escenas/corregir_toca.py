@@ -26,7 +26,7 @@ NOMINAL = {"tall tower", "busy port", "friends in a circle"}
 
 def categorias() -> dict[str, str]:
     cat: dict[str, str] = {}
-    for f in (RAIZ / "assets" / "content" / "tpr").glob("curso_*/tpr.*.json"):
+    for f in sorted((RAIZ / "assets" / "content" / "tpr").glob("curso_*/tpr.*.json")):
         for s in json.loads(f.read_text(encoding="utf-8"))["semanas"]:
             for w in s["palabras"]:
                 cat.setdefault(w["en"].lower().strip(" !?.,"), w["category"])

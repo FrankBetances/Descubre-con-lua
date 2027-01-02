@@ -1196,6 +1196,24 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20270102-1 · Todas las edades terminadas y un único build al final
+Estado: abierta
+> (02/01/2027) «Termina todas las edades, solo se puede enviar un único build cuando todo esté listo»
+
+Las demás edades ya no esperan a que Frank dé por buena la de 3 a 4 años. El estilo es el de los cinco primeros cuentos, el que ya tiene su sí (O-20270101-3). No sale ningún build, ni se toca main, mientras quede un cuento, un defecto o un criterio sin cerrar; entonces Frank ve la captura y sale un solo lanzamiento para iPhone y Android.
+Fuente: docs/PLAN_CUENTOS_FICHAS.md (las fichas de las cinco edades y los 43 cuentos sueltos que se rehacen) y docs/PLAN_CUENTOS_Y_NIVEL.md, apartados 4, 5 y 10; como modelo, los cinco cuentos ya rehechos en assets/content/cuentos/historias_progresivas.json.
+
+Dónde se ve: Inicio, En casa, un niño de cada edad, Hoy, el cuento de la semana; y los cuentos sueltos, en la biblioteca, el banco y las unidades del mes.
+- [ ] Los 40 cuentos de la semana de 0 a 2 años están rehechos en gallego y castellano, con su dibujo por página, y pasan tools/check_contos_refeitos.py · evidencia:
+- [ ] Los 40 cuentos de la semana de 2 a 3 años, igual · evidencia:
+- [ ] Los 40 cuentos de la semana de 3 a 4 años, igual · evidencia:
+- [ ] Los 40 cuentos de la semana de 4 a 5 años, igual · evidencia:
+- [ ] Los 40 cuentos de la semana de 5 a 6 años, igual · evidencia:
+- [ ] Los 43 cuentos sueltos que no se siguen o no enseñan nada están rehechos, sin escenas que un niño pueda imitar con riesgo · evidencia:
+- [ ] Ninguna de las 3569 palabras de 2 a 6 años se queda sin su cuento, su gesto, su lámina, su escena, su pregunta ni su lección · evidencia:
+- [ ] Frank ve capturas de la app de las cinco edades, en gallego y en castellano, antes del build · evidencia:
+- [ ] Con todo lo anterior cerrado y sin defectos abiertos, sale un único build para iPhone y Android · evidencia:
+
 ## O-20270101-3 · El sí al estilo de los cuentos nuevos: los de 3 a 4 años y subir los cinco primeros
 Estado: abierta
 > (01/01/2027) «Ok continúa»

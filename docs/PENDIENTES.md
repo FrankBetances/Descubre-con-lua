@@ -23,6 +23,9 @@ En curso: O-20261221-12
 16. Reciclar lo que ya hay, no rehacer.
 17. El AAB de Android por debajo de 500 MB en el módulo base.
     Trabajo ya hecho: 394f4b587 y d583adf22.
+17b. Los cuentos de todas las edades, el nivel de cada niño y lo que se repite (O-20270102-1, O-20270101-1, O-20270101-2 y O-20270101-3).
+    Trabajo ya hecho: 46c0a8455, 1e08df11b y c7ee2add8.
+17c. El manual y el readme al día en main (O-20261228-5).
 18. Build de Android y de iOS con todos los cambios, solo al final.
 19. Subir a main, solo al final.
 

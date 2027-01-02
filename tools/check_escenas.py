@@ -49,7 +49,7 @@ def tiempo(texto: str, t: str) -> bool:
 
 def _categorias() -> dict[str, str]:
     cat: dict[str, str] = {}
-    for f in (RAIZ / "assets" / "content" / "tpr").glob("curso_*/tpr.*.json"):
+    for f in sorted((RAIZ / "assets" / "content" / "tpr").glob("curso_*/tpr.*.json")):
         for s in json.loads(f.read_text(encoding="utf-8"))["semanas"]:
             for w in s["palabras"]:
                 cat.setdefault(w["en"].lower().strip(" !?.,"), w["category"])
@@ -75,7 +75,7 @@ def primera_vez() -> dict[str, tuple[int, int, int, int]]:
     pos: dict[str, tuple[int, int, int, int]] = {}
     for ci, c in enumerate(CURSOS):
         for mi, m in enumerate(MESES):
-            for f in (RAIZ / "assets" / "content" / "tpr" / c).glob(f"tpr.*.{MES_ID[m]}.json"):
+            for f in sorted((RAIZ / "assets" / "content" / "tpr" / c).glob(f"tpr.*.{MES_ID[m]}.json")):
                 for si, s in enumerate(json.loads(f.read_text(encoding="utf-8"))["semanas"]):
                     for i, x in enumerate(s["palabras"]):
                         k = (x.get("en") if isinstance(x, dict) else x).lower()

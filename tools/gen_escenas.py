@@ -236,7 +236,7 @@ def solo_de_su_edad(esc: dict, entradas) -> dict:
 
 def semana_oficial(curso: str, mes: int, semana: int) -> list[str]:
     """Las palabras de la lista de esa semana (ya solo de su edad), en orden."""
-    for f in (TPR_DIR / curso).glob("tpr.*.json"):
+    for f in sorted((TPR_DIR / curso).glob("tpr.*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
         if d["mesCalendario"] == mes:
             for s in d["semanas"]:
@@ -247,7 +247,7 @@ def semana_oficial(curso: str, mes: int, semana: int) -> list[str]:
 
 def semana_tpr(curso: str, mes: int, semana: int) -> list[dict]:
     """Las palabras de la lista TPR de esa semana, enteras y en su orden."""
-    for f in (TPR_DIR / curso).glob("tpr.*.json"):
+    for f in sorted((TPR_DIR / curso).glob("tpr.*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
         if d["mesCalendario"] == mes:
             for s in d["semanas"]:
