@@ -458,6 +458,11 @@ void main() {
       ComoFuncionaOConto.olvidar();
     });
 
+    // Os 200 da semana levan misións; sen elas, o conto marca as do día.
+    Cuento senMisions() => Cuento.fromJson(p.contoDaSemana.toJson()
+      ..remove('misions')
+      ..remove('ensina'));
+
     String paso(CandoPaso cando, AppLanguage lang) => p.comoFunciona.pasos
         .firstWhere((x) => x.cando == cando)
         .texto
@@ -489,9 +494,17 @@ void main() {
     }
 
     for (final lang in AppLanguage.deInterfaz) {
-      testWidgets('desde un día: os pasos do día (${lang.code})',
+      testWidgets('o da semana: as súas misións (${lang.code})',
           (tester) async {
         await abrir(tester, p.contoDaSemana, lang, dia: 2);
+        expect(find.text(paso(CandoPaso.conMisions, lang)), findsOneWidget);
+        expect(find.text(paso(CandoPaso.conDia, lang)), findsNothing);
+        expect(find.text(paso(CandoPaso.senDia, lang)), findsNothing);
+      });
+
+      testWidgets('sen misións, desde un día: os pasos do día (${lang.code})',
+          (tester) async {
+        await abrir(tester, senMisions(), lang, dia: 2);
         expect(find.byKey(const ValueKey('como_funciona_o_conto')),
             findsOneWidget);
         expect(find.text(paso(CandoPaso.sempre, lang)), findsOneWidget);
@@ -500,9 +513,10 @@ void main() {
         expect(find.text(paso(CandoPaso.senDia, lang)), findsNothing);
       });
 
-      testWidgets('desde a biblioteca: as vinte da semana (${lang.code})',
+      testWidgets(
+          'sen misións, desde a biblioteca: as vinte da semana (${lang.code})',
           (tester) async {
-        await abrir(tester, p.contoDaSemana, lang);
+        await abrir(tester, senMisions(), lang);
         expect(find.text(paso(CandoPaso.senDia, lang)), findsOneWidget);
         expect(find.text(paso(CandoPaso.conDia, lang)), findsNothing);
       });

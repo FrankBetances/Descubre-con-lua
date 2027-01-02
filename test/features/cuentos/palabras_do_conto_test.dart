@@ -24,6 +24,10 @@ void main() {
   late List<Cuento> semanais;
   late List<Cuento> banco;
 
+  /// Os mesmos contos sen misións nin «que ensina»: a cabeceira das palabras é
+  /// para os que non as levan, e os 200 da semana xa as levan todos.
+  late List<Cuento> senMisions;
+
   setUpAll(() async {
     // Do disco AQUÍ, non dentro de testWidgets: alí o reloxo é falso e unha
     // lectura de disco de verdade non remata.
@@ -35,6 +39,14 @@ void main() {
             .map((e) => Cuento.fromJson(Map<String, dynamic>.from(e as Map)))
             .toList();
     semanais = ler('assets/content/cuentos/historias_progresivas.json')
+        .where((c) => c.paginas.any((p) => p.palabras.isNotEmpty))
+        .toList();
+    senMisions = (jsonDecode(
+            File('assets/content/cuentos/historias_progresivas.json')
+                .readAsStringSync()) as List)
+        .map((e) => Cuento.fromJson(Map<String, dynamic>.from(e as Map)
+          ..remove('misions')
+          ..remove('ensina')))
         .where((c) => c.paginas.any((p) => p.palabras.isNotEmpty))
         .toList();
     banco = ler('assets/content/cuentos/banco100_cuentos.json');
@@ -121,7 +133,7 @@ void main() {
       late SemanaTpr semana;
       late List<({TprWord palabra, int paxina})> deHoxe;
       var atopado = false;
-      for (final cand in semanais) {
+      for (final cand in senMisions) {
         final s = semanaDe(cand);
         final pnc = PalabrasNoConto(cuento: cand, semana: s, dia: 1);
         final lista = pnc.conPaxina();
@@ -193,7 +205,19 @@ void main() {
     testWidgets(
         'dende a biblioteca (${lang.code}): as palabras da semana, pechadas ata '
         'que se pide', (tester) async {
-      final c = semanais.firstWhere((c) => c.cursoId == 'curso_0_2');
+      // Un conto coas palabras de toda a semana na primeira páxina.
+      final base = (jsonDecode(
+                  File('assets/content/cuentos/historias_progresivas.json')
+                      .readAsStringSync()) as List)
+              .firstWhere((e) => (e as Map)['id'] == senMisions.first.id)
+          as Map<String, dynamic>;
+      final daSemana = semanaDe(senMisions.first).palabras;
+      (base['paginas'] as List).first['palabras'] = [
+        for (final p in daSemana) p.en
+      ];
+      final c = Cuento.fromJson(base
+        ..remove('misions')
+        ..remove('ensina'));
       final semana = semanaDe(c);
       final total =
           PalabrasNoConto(cuento: c, semana: semana).conPaxina().length;
@@ -229,7 +253,7 @@ void main() {
         (tester) async {
       Cuento? achado;
       var longa = '';
-      for (final conto in semanais) {
+      for (final conto in senMisions) {
         final semana = semanaDe(conto);
         for (final item
             in PalabrasNoConto(cuento: conto, semana: semana).conPaxina()) {

@@ -63,7 +63,7 @@ void main() {
   });
 
   testWidgets(
-      'outubro de 0-2, semana 1, xoves: o conto da semana e a cabeceira',
+      'outubro de 0-2, semana 1, xoves: o conto da semana e a súa misión',
       (tester) async {
     tester.view.physicalSize = const Size(400, 900);
     tester.view.devicePixelRatio = 1.0;
@@ -95,6 +95,7 @@ void main() {
         tester.widget<CuentoViewerScreen>(find.byType(CuentoViewerScreen));
     expect(visor.dia, 4);
     expect(visor.semanaTpr?.semana, 1);
-    expect(find.byKey(const Key('palabras_do_conto')), findsOneWidget);
+    // O conto refeito abre coa misión dese día e as súas palabras.
+    expect(find.byKey(const ValueKey('mision_de_hoxe')), findsOneWidget);
   });
 }
