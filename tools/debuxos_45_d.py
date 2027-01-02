@@ -203,7 +203,7 @@ def conto_138_s2_5():
     f += cr4(TOME129, 80, 74, 58, man_e=(54, 48), man_d=(106, 48), mira=(0, 0), boca="aberta", ollos="risa", brazos="arriba")
     f += cr4(LEO138, 26, 94, 54, boca="aberta", ollos="risa")
     f += cr4(NOA44, 134, 94, 54, boca="aberta", ollos="risa")
-    f += lua_pano(146, 92, 20, pose="tumbada", ollos="abertos")
+    f += lua_pano(146, 92, 20, pose="durmida", ollos="abertos")
     return f
 
 
