@@ -180,14 +180,14 @@ def b033_2():
 
 def b033_3():
     f = macieira_033() + cr(MARTINO033, 46, 94, 52, boca="sorriso", man_d=(62, 58))
-    f += adulta(AVOA033, 128, 94, 84, boca="sorriso", ba=(114, 56, (94, 56)))
+    f += adulta(AVOA033, 128, 94, 84, boca="sorriso", ba=((114, 56), (94, 56)))
     f += angazo(58, 60, 86, 44)
     return f
 
 
 def b033_4():
     f = macieira_033(maz=False) + cr(MARTINO033, 38, 94, 52, boca="aberta") + angazo(48, 62, 82, 40)
-    f += adulta(AVOA033, 118, 94, 84, boca="sorriso", ba=(104, 58, (96, 66)), bd=(132, 58, (124, 66)))
+    f += adulta(AVOA033, 118, 94, 84, boca="sorriso", ba=((104, 58), (96, 66)), bd=((132, 58), (124, 66)))
     f += [rrect(94, 64, 32, 16, 4, f=BRANCO, s=LIÑA, sw=1.0), elipse(108, 62, 5.5, 5, f="#ef4444", s=LIÑA, sw=.9)]
     return f
 
@@ -205,7 +205,7 @@ def b033_6():
     f = fondo("#bae6fd") + chao(74, "#4ade80", "#16a34a") + angazo(36, 68, 72, 84)
     f += [elipse(78, 86, 5.5, 5.5, f="#3b82f6", s=LIÑA, sw=.9), rrect(88, 84, 12, 6, 2, f="#78350f", s=LIÑA, sw=.9)]
     f += cr(MARTINO033, 28, 94, 52, boca="aberta", man_d=(44, 72))
-    f += adulta(AVOA033, 126, 94, 84, boca="aberta", ba=(112, 54, (104, 42)))
+    f += adulta(AVOA033, 126, 94, 84, boca="aberta", ba=((112, 54), (104, 42)))
     f += [ruta("M104 42 L104 32", s="#94a3b8", sw=2.0), elipse(104, 30, 3.2, 2.2, f="#94a3b8", s=LIÑA, sw=.7)]
     return f
 
@@ -374,7 +374,7 @@ def b046_6():
     f = cuarto("#e0f2fe", "#c9a87c", "#8a623c", y=68) + mesa(80, 95, 68, 22)
     f += [rrect(72, 64, 16, 8, 3, f="#fde68a", s=LIÑA, sw=.9)]
     f += reloxo_p(114, 24, 13, 150)
-    f += adulta(AVO046, 124, 94, 86, boca="sorriso", ba=(110, 48, (114, 28)))
+    f += adulta(AVO046, 124, 94, 86, boca="sorriso", ba=((110, 48), (114, 28)))
     f += c34(MARTINO046, 38, 94, 54, boca="aberta", man_d=(58, 48))
     return f
 
