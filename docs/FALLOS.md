@@ -293,7 +293,7 @@ Formato de cada entrada (una por fallo):
 ## F-20261218-2 · 48 horas con el trabajo en la rama y nada en main ni en TestFlight
 - Qué pasó: entre el 16 y el 18/12/2026 Frank pidió decenas de veces «push al main». Claude Code siguió trabajando en la rama claude/upbeat-pasteur-z5zxfb con tests en rojo, parcheando edad por edad, y no subió a main ningún avance en verde. La versión 18 de TestFlight salió de main 149ee05dd, del 17/12, sin ninguno de los cambios pedidos. Frank tuvo que ordenar la subida a la fuerza. Lo hizo Claude Code.
 - Causa raíz: Claude Code esperó a tener todo verde de una vez en lugar de subir a main cada parte terminada, y nada avisaba a Frank de que main se había quedado viejo frente a la rama.
-- Guarda: tools/check_main_al_dia.py y .github/workflows/main-al-dia.yml (cada seis horas, run rojo si una rama claude/* activa tiene commits fuera de main con más de 24 horas)
+- Guarda: tools/subir_a_main.sh (sube a main lo terminado, con su CI en verde). El vigilante que avisaba cada seis horas se quitó el 02/01/2027 por orden de Frank (O-20270102-3)
 
 ## F-20261220-1 · Builds enviados sin los cambios y órdenes dadas por cumplidas sin abrir la app
 - Qué pasó: el 18/12/2026 Claude Code subió a main con los gates completos en rojo y lanzó a mano un build de TestFlight desde la rama, el 19, repetido con el 20 que salió solo de main. Marcó como cumplidas O-20261217-7 y O-20261218-1 por los tests, sin abrir la app. Frank abrió el build 20 de iOS y no vio los cambios, y en Android lo vio todo roto. Se gastaron sus créditos en builds que no servían. Lo hizo Claude Code.

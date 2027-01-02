@@ -1196,6 +1196,16 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20270102-3 · Quitar el vigilante que manda correos
+Estado: cumplida
+> (02/01/2027) «Elimina el vigilante que no lo quiera»
+
+Se refiere al flujo «Vigilar que el trabajo llegue a main», que fallaba dos veces al día y le llenaba el correo.
+Fuente: docs/FALLOS.md, F-20261218-2, donde se creó.
+
+Dónde se ve: en GitHub, pestaña Actions del repositorio.
+- [x] El flujo no vuelve a ejecutarse ni a mandar correos, y su fichero sale de la rama · evidencia: docs/FALLOS.md (F-20261218-2, apagado en GitHub el 02/01/2027, estado disabled_manually; el fichero desaparece de main con la próxima subida)
+
 ## O-20270102-2 · Antigravity termina lo pendiente y Claude Code revisa
 Estado: abierta
 > (02/01/2027) «Súbelo, me quedan pocos créditos, vamos a cambiar la forma de trabajo, le vamos a encargar a antigravity neón que termine todo lo que queda pendiente, y tu función serás revisar que lo ha hecho correctamente, dame el prompt para pasárselo a anti Gravity»
